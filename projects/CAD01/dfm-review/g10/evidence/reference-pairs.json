@@ -1,0 +1,102 @@
+[
+  {
+    "sha256": "9c158813bc6e85e0188974674223eeb4401e460ac57971edb091df9c2f3dd9b7",
+    "ids": [
+      1,
+      13
+    ],
+    "id_rule": "1-based import ordinals for exact source SHA-256",
+    "section_plane": "X",
+    "section_position_mm": 590,
+    "coincident_material_area_mm2": 429.925897,
+    "closest_distance_mm": 0.0,
+    "volume_overlap_mm3": 0.0,
+    "weld_bead_or_process_verified": false,
+    "kind": "planar butt seat",
+    "nominal_normal_engagement_mm": 0
+  },
+  {
+    "sha256": "475adcfb592d728c6ebc528affd83ec0ac5341cf9e13fc381e5c3956eb4f4251",
+    "ids": [
+      1,
+      2
+    ],
+    "id_rule": "1-based import ordinals for exact source SHA-256",
+    "section_plane": "Y",
+    "section_position_mm": 36,
+    "coincident_material_area_mm2": 1360.0,
+    "closest_distance_mm": 0.0,
+    "volume_overlap_mm3": 0.0,
+    "weld_bead_or_process_verified": false,
+    "kind": "planar butt seat",
+    "nominal_normal_engagement_mm": 0
+  },
+  {
+    "sha256": "c7bd83edf357e344f9224dfaf1d8519da30171ad4e4fcddc5428cbd4a52e7894",
+    "ids": [
+      88,
+      67
+    ],
+    "id_rule": "1-based import ordinals for exact source SHA-256",
+    "section_plane": "Y",
+    "section_position_mm": 185,
+    "coincident_material_area_mm2": 0.0,
+    "closest_distance_mm": 0.0,
+    "volume_overlap_mm3": 0.0,
+    "weld_bead_or_process_verified": false,
+    "kind": "through plate in both tube walls",
+    "walls": [
+      {
+        "Y_mm": 185,
+        "window_XZ_mm": [
+          4.1,
+          34.2
+        ],
+        "mate_XZ_mm": [
+          4.0,
+          34.0
+        ],
+        "edge_gaps_Xminus_Xplus_Zminus_Zplus_mm": [
+          0.0,
+          0.1,
+          0.1,
+          0.1
+        ]
+      },
+      {
+        "Y_mm": 225,
+        "window_XZ_mm": [
+          4.1,
+          34.2
+        ],
+        "mate_XZ_mm": [
+          4.0,
+          34.0
+        ],
+        "edge_gaps_Xminus_Xplus_Zminus_Zplus_mm": [
+          0.0,
+          0.1,
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "mate_extent_through_Y_mm": 40.0
+  },
+  {
+    "sha256": "07de1af93a55d2742f3df940ff304dd7154f009dd929bec8ab8d0af0066f8e76",
+    "ids": [
+      1,
+      56
+    ],
+    "id_rule": "1-based import ordinals for exact source SHA-256",
+    "section_plane": "Y",
+    "section_position_mm": 480,
+    "coincident_material_area_mm2": 171.0,
+    "closest_distance_mm": 0.0,
+    "volume_overlap_mm3": 0.0,
+    "weld_bead_or_process_verified": false,
+    "kind": "planar butt seat",
+    "nominal_normal_engagement_mm": 0
+  }
+]

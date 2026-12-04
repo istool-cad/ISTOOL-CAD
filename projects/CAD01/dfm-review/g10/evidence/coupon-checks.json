@@ -1,0 +1,166 @@
+[
+  {
+    "coupon": "P01",
+    "part_ids": [
+      "A/T033",
+      "A/SupportShelf00_front_left"
+    ],
+    "step_round_trip": "PASS",
+    "section_bounds_mm": [
+      [
+        467.0,
+        0.0,
+        2000.0,
+        567.0,
+        30.0,
+        2030.0
+      ],
+      [
+        507.0,
+        0.0,
+        2012.0,
+        527.0,
+        50.0,
+        2014.0
+      ]
+    ],
+    "sampled_trajectory": [
+      {
+        "stage": "Ввод ушка с внутренней стороны",
+        "moving": "A/SupportShelf00_front_left",
+        "fixed": [
+          "A/T033"
+        ],
+        "steps": 103,
+        "travel_mm": 51,
+        "max_overlap_mm3": 0
+      }
+    ]
+  },
+  {
+    "coupon": "P02",
+    "part_ids": [
+      "A/T038",
+      "A/insert_T038_T050",
+      "A/spacer_T038_T050",
+      "B/T050"
+    ],
+    "step_round_trip": "PASS",
+    "section_bounds_mm": [
+      [
+        1700.0,
+        0.0,
+        1565.0,
+        1730.0,
+        30.0,
+        1665.0
+      ],
+      [
+        1700.0,
+        5.0,
+        1605.0,
+        1850.0,
+        25.0,
+        1625.0
+      ],
+      [
+        1730.0,
+        25.0,
+        1603.0,
+        1850.0,
+        28.0,
+        1627.0
+      ],
+      [
+        1730.0,
+        0.0,
+        1600.0,
+        1855.0,
+        30.0,
+        1630.0
+      ]
+    ],
+    "sampled_trajectory": [
+      {
+        "stage": "Ввод закладной до установки продольной трубы",
+        "moving": "A/insert_T038_T050",
+        "fixed": [
+          "A/T038"
+        ],
+        "steps": 71,
+        "travel_mm": 35,
+        "max_overlap_mm3": 0
+      },
+      {
+        "stage": "Подвод ответной трубы к закладной и проставке",
+        "moving": "B/T050",
+        "fixed": [
+          "A/T038",
+          "A/insert_T038_T050",
+          "A/spacer_T038_T050"
+        ],
+        "steps": 243,
+        "travel_mm": 121,
+        "max_overlap_mm3": 0
+      }
+    ]
+  },
+  {
+    "coupon": "P03",
+    "part_ids": [
+      "A/T004",
+      "A/T002",
+      "A/T005"
+    ],
+    "step_round_trip": "PASS",
+    "section_bounds_mm": [
+      [
+        0.0,
+        0.0,
+        365.0,
+        30.0,
+        30.0,
+        465.0
+      ],
+      [
+        0.0,
+        28.0,
+        400.0,
+        30.0,
+        522.0,
+        430.0
+      ],
+      [
+        0.0,
+        520.0,
+        365.0,
+        30.0,
+        550.0,
+        465.0
+      ]
+    ],
+    "sampled_trajectory": [
+      {
+        "stage": "Подвод первой стойки",
+        "moving": "A/T004",
+        "fixed": [
+          "A/T002"
+        ],
+        "steps": 11,
+        "travel_mm": 5,
+        "max_overlap_mm3": 0
+      },
+      {
+        "stage": "Подвод второй стойки",
+        "moving": "A/T005",
+        "fixed": [
+          "A/T004",
+          "A/T002"
+        ],
+        "steps": 11,
+        "travel_mm": 5,
+        "max_overlap_mm3": 0
+      }
+    ]
+  }
+]

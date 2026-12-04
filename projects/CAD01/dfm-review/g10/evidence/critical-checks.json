@@ -1,0 +1,841 @@
+{
+  "counts": {
+    "terminal transverse tube": 18,
+    "weld staged approach": 12,
+    "short T joint": 8,
+    "shelf tab exception": 22
+  },
+  "exceptions": [
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "B/SupportShelf02_front_left",
+        "B/T052"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "A/insert_T038_T052",
+          160.0
+        ],
+        [
+          "A/spacer_T038_T052",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "B/SupportShelf02_rear_left",
+        "B/T053"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "A/insert_T039_T053",
+          160.0
+        ],
+        [
+          "A/spacer_T039_T053",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "B/SupportShelf13_front_left",
+        "B/T050"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "A/insert_T038_T050",
+          160.0
+        ],
+        [
+          "A/spacer_T038_T050",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "B/SupportShelf13_rear_left",
+        "B/T051"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "A/insert_T039_T051",
+          160.0
+        ],
+        [
+          "A/spacer_T039_T051",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "B/SupportShelf16_front_left",
+        "B/T048"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "A/insert_T038_T048",
+          160.0
+        ],
+        [
+          "A/spacer_T038_T048",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "B/SupportShelf16_rear_left",
+        "B/T049"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "A/insert_T039_T049",
+          160.0
+        ],
+        [
+          "A/spacer_T039_T049",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "B/SupportShelf17_front_left",
+        "B/T046"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "A/insert_T038_T046",
+          160.0
+        ],
+        [
+          "A/spacer_T038_T046",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "B/SupportShelf17_rear_left",
+        "B/T047"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "A/insert_T039_T047",
+          160.0
+        ],
+        [
+          "A/spacer_T039_T047",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "B/SupportShelf25_front_left",
+        "B/T044"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "A/insert_T038_T044",
+          160.0
+        ],
+        [
+          "A/spacer_T038_T044",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "B/SupportShelf25_rear_left",
+        "B/T045"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "A/insert_T039_T045",
+          160.0
+        ],
+        [
+          "A/spacer_T039_T045",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "B/SupportShelf31_front_left",
+        "B/T042"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "A/insert_T038_T042",
+          160.0
+        ],
+        [
+          "A/spacer_T038_T042",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "B/SupportShelf31_rear_left",
+        "B/T043"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "A/insert_T039_T043",
+          160.0
+        ],
+        [
+          "A/spacer_T039_T043",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "C/SupportShelf07_front_left",
+        "C/T100"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "B/insert_T088_T100",
+          160.0
+        ],
+        [
+          "B/spacer_T088_T100",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "C/SupportShelf07_rear_left",
+        "C/T101"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "B/insert_T089_T101",
+          160.0
+        ],
+        [
+          "B/spacer_T089_T101",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "C/SupportShelf11_front_left",
+        "C/T098"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "B/insert_T088_T098",
+          160.0
+        ],
+        [
+          "B/spacer_T088_T098",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "C/SupportShelf11_rear_left",
+        "C/T099"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "B/insert_T089_T099",
+          160.0
+        ],
+        [
+          "B/spacer_T089_T099",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "C/SupportShelf21_front_left",
+        "C/T096"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "B/insert_T088_T096",
+          160.0
+        ],
+        [
+          "B/spacer_T088_T096",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "C/SupportShelf21_rear_left",
+        "C/T097"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "B/insert_T089_T097",
+          160.0
+        ],
+        [
+          "B/spacer_T089_T097",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "C/SupportShelf26_front_left",
+        "C/T094"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "B/insert_T088_T094",
+          160.0
+        ],
+        [
+          "B/spacer_T088_T094",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "C/SupportShelf26_rear_left",
+        "C/T095"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "B/insert_T089_T095",
+          160.0
+        ],
+        [
+          "B/spacer_T089_T095",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "C/SupportShelf32_front_left",
+        "C/T092"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "B/insert_T088_T092",
+          160.0
+        ],
+        [
+          "B/spacer_T088_T092",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "shelf tab exception",
+      "ids": [
+        "C/SupportShelf32_rear_left",
+        "C/T093"
+      ],
+      "pierce_conflicts_mm3": [
+        [
+          "B/insert_T089_T093",
+          160.0
+        ],
+        [
+          "B/spacer_T089_T093",
+          120.0
+        ]
+      ]
+    },
+    {
+      "family": "short T joint",
+      "ids": [
+        "A/insert_T038_T052",
+        "A/T038",
+        "B/T052",
+        "A/spacer_T038_T052"
+      ],
+      "uncut_terminal_ligament_if_same_slot_mm": 4.6,
+      "projection_into_receiver_mm": 120.0
+    },
+    {
+      "family": "short T joint",
+      "ids": [
+        "A/insert_T038_T042",
+        "A/T038",
+        "B/T042",
+        "A/spacer_T038_T042"
+      ],
+      "uncut_terminal_ligament_if_same_slot_mm": 4.6,
+      "projection_into_receiver_mm": 120.0
+    },
+    {
+      "family": "short T joint",
+      "ids": [
+        "A/insert_T039_T053",
+        "A/T039",
+        "B/T053",
+        "A/spacer_T039_T053"
+      ],
+      "uncut_terminal_ligament_if_same_slot_mm": 4.6,
+      "projection_into_receiver_mm": 120.0
+    },
+    {
+      "family": "short T joint",
+      "ids": [
+        "A/insert_T039_T043",
+        "A/T039",
+        "B/T043",
+        "A/spacer_T039_T043"
+      ],
+      "uncut_terminal_ligament_if_same_slot_mm": 4.6,
+      "projection_into_receiver_mm": 120.0
+    },
+    {
+      "family": "short T joint",
+      "ids": [
+        "B/insert_T088_T100",
+        "B/T088",
+        "C/T100",
+        "B/spacer_T088_T100"
+      ],
+      "uncut_terminal_ligament_if_same_slot_mm": 4.6,
+      "projection_into_receiver_mm": 120.0
+    },
+    {
+      "family": "short T joint",
+      "ids": [
+        "B/insert_T088_T092",
+        "B/T088",
+        "C/T092",
+        "B/spacer_T088_T092"
+      ],
+      "uncut_terminal_ligament_if_same_slot_mm": 4.6,
+      "projection_into_receiver_mm": 120.0
+    },
+    {
+      "family": "short T joint",
+      "ids": [
+        "B/insert_T089_T101",
+        "B/T089",
+        "C/T101",
+        "B/spacer_T089_T101"
+      ],
+      "uncut_terminal_ligament_if_same_slot_mm": 4.6,
+      "projection_into_receiver_mm": 120.0
+    },
+    {
+      "family": "short T joint",
+      "ids": [
+        "B/insert_T089_T093",
+        "B/T089",
+        "C/T093",
+        "B/spacer_T089_T093"
+      ],
+      "uncut_terminal_ligament_if_same_slot_mm": 4.6,
+      "projection_into_receiver_mm": 120.0
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "A/T001"
+      ],
+      "z_limits_mm": [
+        0.0,
+        30.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "A/T007"
+      ],
+      "z_limits_mm": [
+        2000.0,
+        2030.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "A/T018"
+      ],
+      "z_limits_mm": [
+        0.0,
+        30.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "A/T024"
+      ],
+      "z_limits_mm": [
+        2000.0,
+        2030.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "A/T035"
+      ],
+      "z_limits_mm": [
+        0.0,
+        30.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "A/T041"
+      ],
+      "z_limits_mm": [
+        2000.0,
+        2030.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "B/T054"
+      ],
+      "z_limits_mm": [
+        0.0,
+        30.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "B/T059"
+      ],
+      "z_limits_mm": [
+        2000.0,
+        2030.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "B/T068"
+      ],
+      "z_limits_mm": [
+        0.0,
+        30.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "B/T074"
+      ],
+      "z_limits_mm": [
+        2000.0,
+        2030.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "B/T085"
+      ],
+      "z_limits_mm": [
+        0.0,
+        30.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "B/T091"
+      ],
+      "z_limits_mm": [
+        2000.0,
+        2030.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "C/T102"
+      ],
+      "z_limits_mm": [
+        0.0,
+        30.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "C/T108"
+      ],
+      "z_limits_mm": [
+        2000.0,
+        2030.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "C/T117"
+      ],
+      "z_limits_mm": [
+        0.0,
+        30.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "C/T122"
+      ],
+      "z_limits_mm": [
+        2000.0,
+        2030.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "C/T131"
+      ],
+      "z_limits_mm": [
+        0.0,
+        30.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "terminal transverse tube",
+      "ids": [
+        "C/T136"
+      ],
+      "z_limits_mm": [
+        2000.0,
+        2030.0
+      ],
+      "material_to_end_for_ported_slot_mm": -0.3
+    },
+    {
+      "family": "weld staged approach",
+      "ids": [
+        "A/T038",
+        "A/insert_T038_T050"
+      ],
+      "obstruction_removed_by_order": [
+        "A/T031"
+      ],
+      "remaining_screen_hits": []
+    },
+    {
+      "family": "weld staged approach",
+      "ids": [
+        "A/T038",
+        "A/insert_T038_T046"
+      ],
+      "obstruction_removed_by_order": [
+        "A/T029"
+      ],
+      "remaining_screen_hits": []
+    },
+    {
+      "family": "weld staged approach",
+      "ids": [
+        "A/T038",
+        "A/insert_T038_T044"
+      ],
+      "obstruction_removed_by_order": [
+        "A/T027"
+      ],
+      "remaining_screen_hits": []
+    },
+    {
+      "family": "weld staged approach",
+      "ids": [
+        "A/T039",
+        "A/insert_T039_T051"
+      ],
+      "obstruction_removed_by_order": [
+        "A/T032"
+      ],
+      "remaining_screen_hits": []
+    },
+    {
+      "family": "weld staged approach",
+      "ids": [
+        "A/T039",
+        "A/insert_T039_T047"
+      ],
+      "obstruction_removed_by_order": [
+        "A/T030"
+      ],
+      "remaining_screen_hits": []
+    },
+    {
+      "family": "weld staged approach",
+      "ids": [
+        "A/T039",
+        "A/insert_T039_T045"
+      ],
+      "obstruction_removed_by_order": [
+        "A/T028"
+      ],
+      "remaining_screen_hits": []
+    },
+    {
+      "family": "weld staged approach",
+      "ids": [
+        "B/T088",
+        "B/insert_T088_T098"
+      ],
+      "obstruction_removed_by_order": [
+        "B/T081"
+      ],
+      "remaining_screen_hits": []
+    },
+    {
+      "family": "weld staged approach",
+      "ids": [
+        "B/T088",
+        "B/insert_T088_T096"
+      ],
+      "obstruction_removed_by_order": [
+        "B/T079"
+      ],
+      "remaining_screen_hits": []
+    },
+    {
+      "family": "weld staged approach",
+      "ids": [
+        "B/T088",
+        "B/insert_T088_T094"
+      ],
+      "obstruction_removed_by_order": [
+        "B/T077"
+      ],
+      "remaining_screen_hits": []
+    },
+    {
+      "family": "weld staged approach",
+      "ids": [
+        "B/T089",
+        "B/insert_T089_T099"
+      ],
+      "obstruction_removed_by_order": [
+        "B/T082"
+      ],
+      "remaining_screen_hits": []
+    },
+    {
+      "family": "weld staged approach",
+      "ids": [
+        "B/T089",
+        "B/insert_T089_T097"
+      ],
+      "obstruction_removed_by_order": [
+        "B/T080"
+      ],
+      "remaining_screen_hits": []
+    },
+    {
+      "family": "weld staged approach",
+      "ids": [
+        "B/T089",
+        "B/insert_T089_T095"
+      ],
+      "obstruction_removed_by_order": [
+        "B/T078"
+      ],
+      "remaining_screen_hits": []
+    }
+  ],
+  "vertical_panel_fixing_axes": 64,
+  "ceiling": [
+    {
+      "id": "T137",
+      "length_mm": 1110,
+      "guide_engagement_at_3406_mm": 148,
+      "bare_installation_overhead_at_minimum_reported_height_mm": 47
+    },
+    {
+      "id": "T138",
+      "length_mm": 1110,
+      "guide_engagement_at_3406_mm": 148,
+      "bare_installation_overhead_at_minimum_reported_height_mm": 47
+    },
+    {
+      "id": "T139",
+      "length_mm": 1110,
+      "guide_engagement_at_3406_mm": 148,
+      "bare_installation_overhead_at_minimum_reported_height_mm": 47
+    },
+    {
+      "id": "T140",
+      "length_mm": 1110,
+      "guide_engagement_at_3406_mm": 148,
+      "bare_installation_overhead_at_minimum_reported_height_mm": 47
+    },
+    {
+      "id": "T141",
+      "length_mm": 1110,
+      "guide_engagement_at_3406_mm": 148,
+      "bare_installation_overhead_at_minimum_reported_height_mm": 47
+    },
+    {
+      "id": "T142",
+      "length_mm": 1110,
+      "guide_engagement_at_3406_mm": 148,
+      "bare_installation_overhead_at_minimum_reported_height_mm": 47
+    }
+  ]
+}
