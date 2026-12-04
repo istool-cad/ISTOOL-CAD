@@ -1,0 +1,24 @@
+{
+  "revision": "V1.3 REVIEW - NOT FOR PRODUCTION",
+  "baseline_step_sha256": "6cb18d77da724dd09bf052039385c17194d3171efdef8b7c7ac5e9bffc51da1b",
+  "frame_top_z_mm": 2030,
+  "orientation": "X length, Y depth, Z up, frame bottom is zero",
+  "ceiling_measurements_mm_unmapped": [3417, 3406, 3397],
+  "review_reference_height_mm": 3406,
+  "estimated_frame_lift_mm": 10,
+  "lower_insert": {"outer_mm": 25, "length_mm": 400, "wall_mm_review_only": 2, "engagement_in_frame_mm": 200},
+  "upper_guide": {"outer_mm": 25, "length_mm": 400, "wall_mm_review_only": 2},
+  "plate": {"width_mm": 80, "thickness_mm": 4},
+  "drive_axes": {
+    "T137": [15, 15], "T138": [15, 535], "T139": [2140, 535],
+    "T140": [2565, 535], "T141": [4690, 15], "T142": [4690, 535]
+  },
+  "point_heights_mm": {},
+  "parameters_to_confirm": [
+    "actual elevations on all six axes and finished-floor datum",
+    "guide/insert material, wall, radii, seam, coating and actual clearance",
+    "overlap minima, stop, fixing, available installation stroke",
+    "welding sequence, access, distortion and finish",
+    "anchor pattern, substrate, communications, loads and stability"
+  ]
+}
