@@ -1,0 +1,9 @@
+{
+  "check": "PASS XML hierarchy, part geometry references, indices and world bounds",
+  "model_units": "millimeter",
+  "Z_up": true,
+  "parts": 420,
+  "groups": 6,
+  "triangles": 171248,
+  "SketchUp_GUI_import": "not tested"
+}

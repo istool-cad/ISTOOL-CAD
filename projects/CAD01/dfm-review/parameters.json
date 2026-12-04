@@ -1,0 +1,11 @@
+{
+  "baseline_step_sha256": "05fbb4b02bd07e466f1f211dae0e6cbc26f0dc57f5e39cd1c5507e54dbb54a8a",
+  "tab_slot_side_mm": 0.25,
+  "tab_slot_top_mm": 0.30,
+  "tab_corner_setback_mm": 3.0,
+  "stand_slot_side_mm": 0.30,
+  "stand_slot_top_mm": 0.40,
+  "rung_tongue_width_mm": 10.0,
+  "rung_tongue_depth_mm": 2.0,
+  "rung_slot_side_mm": 0.30
+}

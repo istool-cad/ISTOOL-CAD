@@ -1,0 +1,31 @@
+{
+  "status": "REVIEW \u2013 NOT FOR PRODUCTION",
+  "bodies": 420,
+  "modified": 272,
+  "added": 0,
+  "transport_sections_mm": {
+    "A": [
+      1850.0,
+      550.0,
+      2030.0
+    ],
+    "B": [
+      1395.0,
+      550.0,
+      2030.0
+    ],
+    "C": [
+      1700.0,
+      550.0,
+      2030.0
+    ]
+  },
+  "roundtrip": "PASS",
+  "positive_collisions": 0,
+  "shelf_tabs_through": 140,
+  "T_joint_two_wall": 14,
+  "transverse_keyed": 24,
+  "slots": 404,
+  "vertical_fixing_positions_reviewed": 64,
+  "vertical_fixing_positions_with_panel_edge": 64
+}
