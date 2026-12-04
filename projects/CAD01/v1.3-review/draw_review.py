@@ -59,11 +59,13 @@ def draw(output, parameters):
         plate = parameters["plate"]
         point = checks["nodes"]["T137"]
         top = parameters["frame_top_z_mm"]
+        extension_length = checks["extension_length_mm"]
+        z_extension = top + extension_length
         z_roof = point["assumed_floor_to_ceiling_mm"] - parameters["estimated_frame_lift_mm"]
         # The two visible walls depict an axial section, not an exterior view.
         for start, stop, outer, wall, color in [
             (top - 260, top, 30, 2, "#325785"),
-            (top, top + 1160, 30, 2, "#64748b"),
+            (top, z_extension, 30, 2, "#64748b"),
             (top - insert["engagement_in_frame_mm"], top + insert["length_mm"] - insert["engagement_in_frame_mm"],
              insert["outer_mm"], insert["wall_mm_review_only"], "#dc8b1c"),
             (z_roof - plate["thickness_mm"] - guide["length_mm"], z_roof - plate["thickness_mm"],
@@ -73,23 +75,23 @@ def draw(output, parameters):
                 rect(joint, x, start, wall, stop - start, color)
         rect(joint, -plate["width_mm"] / 2, z_roof - plate["thickness_mm"], plate["width_mm"],
              plate["thickness_mm"], "#b12432")
-        for z, label in [(top, "стык стойки и удлинителя"), (top + 1160, "торец удлинителя"),
+        for z, label in [(top, "стык стойки и удлинителя"), (z_extension, "торец удлинителя"),
                          (z_roof, "верх пластины")]:
             joint.axhline(z, color="#444444", linestyle="--", linewidth=0.7)
             joint.text(24, z + 12, label, fontsize=8)
         joint.set(xlim=(-65, 112), ylim=(1730, 3450), xlabel="местная X, мм", ylabel="Z, мм",
                   title="Осевое сечение T137, масштабы осей различаются")
         notes.axis("off")
-        notes.text(0, 0.97, """Номинальная сборка REVIEW
+        notes.text(0, 0.97, f"""Номинальная сборка REVIEW
 Каркас 4705 × 550 × 2030 мм без опор.
-Удлинители 30 × 30 × 2, L1160, 6 шт.
+Удлинители 30 × 30 × 2, L{extension_length:g}, 6 шт.
 Вкладыши и направляющие 25 × 25, L400, по 6 шт.
 Стенка 2 мм для проверки геометрии.
 Пластины 80 × 80 × 4, 6 шт., без отверстий.
 
-Пример при отметке 3406 мм и подъёме рамы 10 мм
+Пример при отметке {point["assumed_floor_to_ceiling_mm"]:g} мм и подъёме рамы {parameters["estimated_frame_lift_mm"]:g} мм
 Нижний вкладыш 200 + 200 мм.
-Выход направляющей 202 мм, заход 198 мм.
+Выход направляющей {point["guide_exposed_mm"]:g} мм, заход {point["guide_engagement_mm"]:g} мм.
 Подтвердить ход, стопор, шов, опоры и анкеровку.
 
 Транспортные огибающие A / B / C

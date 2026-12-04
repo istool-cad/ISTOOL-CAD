@@ -156,14 +156,34 @@ def build(source, config, output):
     assert 0 < lower["engagement_in_frame_mm"] < lower["length_mm"]
     assert 0 < lower["outer_mm"] < 26 and 0 < upper["outer_mm"] < 26
 
+    extension_config = config["extension"]
+    baseline_length = extension_config["baseline_length_mm"]
+    shortening = extension_config["shorten_from_top_mm"]
+    assert 0 <= shortening < baseline_length
+    extension_length = baseline_length - shortening
+    z_top = frame_top + extension_length
+    extension_group = original.objects["Ceiling_extensions"]
+
     nodes = {}
     hardware = cq.Assembly(name="Ceiling_REVIEW")
     for extension, (x, y) in config["drive_axes"].items():
-        extension_box = limits(base[f"Ceiling_extensions/{extension}"])
+        extension_key = f"Ceiling_extensions/{extension}"
+        original_extension = base[extension_key]
+        extension_box = limits(original_extension)
         assert all(math.isclose(actual, expected, abs_tol=LINEAR_EPS) for actual, expected in zip(
-            extension_box, (x - 15, y - 15, frame_top, x + 15, y + 15, frame_top + 1160)
+            extension_box, (x - 15, y - 15, frame_top, x + 15, y + 15, frame_top + baseline_length)
         ))
-        z_top = extension_box[5]
+        if shortening:
+            # Trim the actual V1.2 solid at the upper end, preserving its position and section.
+            trim_tool = box(x, y, z_top, 32, 32, shortening + 1)
+            trimmed = original_extension.cut(trim_tool)
+            assert len(trimmed.Solids()) == 1
+            trimmed_box = limits(trimmed)
+            assert all(math.isclose(a, b, abs_tol=LINEAR_EPS)
+                       for a, b in zip(trimmed_box, (*extension_box[:5], z_top)))
+            leaf = original.objects[extension_key]
+            leaf.obj = trimmed.moved((extension_group.loc * leaf.loc).inverse)
+            base[extension_key] = trimmed
         height = config["point_heights_mm"].get(extension, config["review_reference_height_mm"])
         plate_top = height - floor_lift
         plate_bottom = plate_top - plate["thickness_mm"]
@@ -211,12 +231,12 @@ def build(source, config, output):
     sensitivity = []
     for height in config["ceiling_measurements_mm_unmapped"]:
         ceiling_z = height - floor_lift
-        protrusion = ceiling_z - plate["thickness_mm"] - (frame_top + 1160)
+        protrusion = ceiling_z - plate["thickness_mm"] - z_top
         sensitivity.append({
             "unmapped_height_mm": height, "exposed_guide_mm": protrusion,
             "guide_engagement_mm": upper["length_mm"] - protrusion,
             "bare_sleeve_drop_overhead_mm": ceiling_z - (
-                frame_top + 1160 + lower["length_mm"] - lower["engagement_in_frame_mm"]
+                z_top + lower["length_mm"] - lower["engagement_in_frame_mm"]
             )
         })
     original.name = "CAD01_V13_REVIEW_NOT_FOR_PRODUCTION"
@@ -265,7 +285,11 @@ def build(source, config, output):
                                                             "face_center_x", "face_center_y", "face_center_z"], hole_rows)
     report = {
         "revision": config["revision"], "release": "BLOCKED",
-        "baseline_sha256": config["baseline_step_sha256"], "baseline_preserved_bodies": len(base),
+        "baseline_sha256": config["baseline_step_sha256"], "baseline_retained_ids": len(base),
+        "unmodified_baseline_bodies": len(base) - (len(nodes) if shortening else 0),
+        "extension_baseline_length_mm": baseline_length,
+        "extension_length_mm": extension_length,
+        "extension_shortened_from_top_mm": shortening,
         "components": len(parts), "baseline_group_counts": BASE_SECTIONS,
         "transport_sections_A_B_C_mm": sections,
         "baseline_frame_mm": size(limits(cq.Compound.makeCompound(

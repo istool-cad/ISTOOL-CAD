@@ -2,7 +2,11 @@
   "revision": "V1.3 REVIEW - NOT FOR PRODUCTION",
   "release": "BLOCKED",
   "baseline_sha256": "6cb18d77da724dd09bf052039385c17194d3171efdef8b7c7ac5e9bffc51da1b",
-  "baseline_preserved_bodies": 402,
+  "baseline_retained_ids": 402,
+  "unmodified_baseline_bodies": 396,
+  "extension_baseline_length_mm": 1160,
+  "extension_length_mm": 1110,
+  "extension_shortened_from_top_mm": 50,
   "components": 420,
   "baseline_group_counts": {
     "A": 115,
@@ -48,21 +52,21 @@
   "unmapped_height_sensitivity_no_tool_or_hand_allowance": [
     {
       "unmapped_height_mm": 3417,
-      "exposed_guide_mm": 213,
-      "guide_engagement_mm": 187,
-      "bare_sleeve_drop_overhead_mm": 17
+      "exposed_guide_mm": 263,
+      "guide_engagement_mm": 137,
+      "bare_sleeve_drop_overhead_mm": 67
     },
     {
       "unmapped_height_mm": 3406,
-      "exposed_guide_mm": 202,
-      "guide_engagement_mm": 198,
-      "bare_sleeve_drop_overhead_mm": 6
+      "exposed_guide_mm": 252,
+      "guide_engagement_mm": 148,
+      "bare_sleeve_drop_overhead_mm": 56
     },
     {
       "unmapped_height_mm": 3397,
-      "exposed_guide_mm": 193,
-      "guide_engagement_mm": 207,
-      "bare_sleeve_drop_overhead_mm": -3
+      "exposed_guide_mm": 243,
+      "guide_engagement_mm": 157,
+      "bare_sleeve_drop_overhead_mm": 47
     }
   ],
   "nodes": {
@@ -73,8 +77,8 @@
       ],
       "assumed_floor_to_ceiling_mm": 3406,
       "height_point_supplied": false,
-      "guide_exposed_mm": 202.0,
-      "guide_engagement_mm": 198.0,
+      "guide_exposed_mm": 252,
+      "guide_engagement_mm": 148,
       "lower_overlap_frame_and_extension_mm": [
         200,
         200
@@ -86,7 +90,7 @@
       "plate_has_anchor_holes": false,
       "nominal_plate_to_guide_contact_area_mm2": 184,
       "plate_edge_to_guide_outer_face_mm": 27.5,
-      "ideal_overhead_to_drop_sleeve_over_lower_insert_mm": 6.0,
+      "ideal_overhead_to_drop_sleeve_over_lower_insert_mm": 56,
       "lower_drop_into_frame_obstructions": [],
       "extension_lower_interface_obstructions": [],
       "guide_drop_into_extension_obstructions": []
@@ -98,8 +102,8 @@
       ],
       "assumed_floor_to_ceiling_mm": 3406,
       "height_point_supplied": false,
-      "guide_exposed_mm": 202.0,
-      "guide_engagement_mm": 198.0,
+      "guide_exposed_mm": 252,
+      "guide_engagement_mm": 148,
       "lower_overlap_frame_and_extension_mm": [
         200,
         200
@@ -111,7 +115,7 @@
       "plate_has_anchor_holes": false,
       "nominal_plate_to_guide_contact_area_mm2": 184,
       "plate_edge_to_guide_outer_face_mm": 27.5,
-      "ideal_overhead_to_drop_sleeve_over_lower_insert_mm": 6.0,
+      "ideal_overhead_to_drop_sleeve_over_lower_insert_mm": 56,
       "lower_drop_into_frame_obstructions": [],
       "extension_lower_interface_obstructions": [],
       "guide_drop_into_extension_obstructions": []
@@ -123,8 +127,8 @@
       ],
       "assumed_floor_to_ceiling_mm": 3406,
       "height_point_supplied": false,
-      "guide_exposed_mm": 202.0,
-      "guide_engagement_mm": 198.0,
+      "guide_exposed_mm": 252,
+      "guide_engagement_mm": 148,
       "lower_overlap_frame_and_extension_mm": [
         200,
         200
@@ -136,7 +140,7 @@
       "plate_has_anchor_holes": false,
       "nominal_plate_to_guide_contact_area_mm2": 184,
       "plate_edge_to_guide_outer_face_mm": 27.5,
-      "ideal_overhead_to_drop_sleeve_over_lower_insert_mm": 6.0,
+      "ideal_overhead_to_drop_sleeve_over_lower_insert_mm": 56,
       "lower_drop_into_frame_obstructions": [],
       "extension_lower_interface_obstructions": [],
       "guide_drop_into_extension_obstructions": []
@@ -148,8 +152,8 @@
       ],
       "assumed_floor_to_ceiling_mm": 3406,
       "height_point_supplied": false,
-      "guide_exposed_mm": 202.0,
-      "guide_engagement_mm": 198.0,
+      "guide_exposed_mm": 252,
+      "guide_engagement_mm": 148,
       "lower_overlap_frame_and_extension_mm": [
         200,
         200
@@ -161,7 +165,7 @@
       "plate_has_anchor_holes": false,
       "nominal_plate_to_guide_contact_area_mm2": 184,
       "plate_edge_to_guide_outer_face_mm": 27.5,
-      "ideal_overhead_to_drop_sleeve_over_lower_insert_mm": 6.0,
+      "ideal_overhead_to_drop_sleeve_over_lower_insert_mm": 56,
       "lower_drop_into_frame_obstructions": [],
       "extension_lower_interface_obstructions": [],
       "guide_drop_into_extension_obstructions": []
@@ -173,8 +177,8 @@
       ],
       "assumed_floor_to_ceiling_mm": 3406,
       "height_point_supplied": false,
-      "guide_exposed_mm": 202.0,
-      "guide_engagement_mm": 198.0,
+      "guide_exposed_mm": 252,
+      "guide_engagement_mm": 148,
       "lower_overlap_frame_and_extension_mm": [
         200,
         200
@@ -186,7 +190,7 @@
       "plate_has_anchor_holes": false,
       "nominal_plate_to_guide_contact_area_mm2": 184,
       "plate_edge_to_guide_outer_face_mm": 27.5,
-      "ideal_overhead_to_drop_sleeve_over_lower_insert_mm": 6.0,
+      "ideal_overhead_to_drop_sleeve_over_lower_insert_mm": 56,
       "lower_drop_into_frame_obstructions": [],
       "extension_lower_interface_obstructions": [],
       "guide_drop_into_extension_obstructions": []
@@ -198,8 +202,8 @@
       ],
       "assumed_floor_to_ceiling_mm": 3406,
       "height_point_supplied": false,
-      "guide_exposed_mm": 202.0,
-      "guide_engagement_mm": 198.0,
+      "guide_exposed_mm": 252,
+      "guide_engagement_mm": 148,
       "lower_overlap_frame_and_extension_mm": [
         200,
         200
@@ -211,7 +215,7 @@
       "plate_has_anchor_holes": false,
       "nominal_plate_to_guide_contact_area_mm2": 184,
       "plate_edge_to_guide_outer_face_mm": 27.5,
-      "ideal_overhead_to_drop_sleeve_over_lower_insert_mm": 6.0,
+      "ideal_overhead_to_drop_sleeve_over_lower_insert_mm": 56,
       "lower_drop_into_frame_obstructions": [],
       "extension_lower_interface_obstructions": [],
       "guide_drop_into_extension_obstructions": []

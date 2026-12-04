@@ -341,12 +341,12 @@ C/SupportShelf35_front_left,1,baseline accessory; grade unverified,3907.002,30.0
 C/SupportShelf35_front_right,1,baseline accessory; grade unverified,4178.002,30.0,12.0,4198.002,50.0,14.0,752.48341
 C/SupportShelf35_rear_left,1,baseline accessory; grade unverified,3907.002,500.0,12.0,3927.002,520.0,14.0,752.48341
 C/SupportShelf35_rear_right,1,baseline accessory; grade unverified,4178.002,500.0,12.0,4198.002,520.0,14.0,752.48341
-Ceiling_extensions/T137,1,30x30x2 structural tube; grade unverified,0.0,0.0,2030.0,30.0,30.0,3190.0,259840.0
-Ceiling_extensions/T138,1,30x30x2 structural tube; grade unverified,0.0,520.0,2030.0,30.0,550.0,3190.0,259840.0
-Ceiling_extensions/T139,1,30x30x2 structural tube; grade unverified,2125.0,520.0,2030.0,2155.0,550.0,3190.0,259840.0
-Ceiling_extensions/T140,1,30x30x2 structural tube; grade unverified,2550.0,520.0,2030.0,2580.0,550.0,3190.0,259840.0
-Ceiling_extensions/T141,1,30x30x2 structural tube; grade unverified,4675.0,0.0,2030.0,4705.0,30.0,3190.0,259840.0
-Ceiling_extensions/T142,1,30x30x2 structural tube; grade unverified,4675.0,520.0,2030.0,4705.0,550.0,3190.0,259840.0
+Ceiling_extensions/T137,1,30x30x2 structural tube; grade unverified,0.0,0.0,2030.0,30.0,30.0,3140.0,248640.0
+Ceiling_extensions/T138,1,30x30x2 structural tube; grade unverified,0.0,520.0,2030.0,30.0,550.0,3140.0,248640.0
+Ceiling_extensions/T139,1,30x30x2 structural tube; grade unverified,2125.0,520.0,2030.0,2155.0,550.0,3140.0,248640.0
+Ceiling_extensions/T140,1,30x30x2 structural tube; grade unverified,2550.0,520.0,2030.0,2580.0,550.0,3140.0,248640.0
+Ceiling_extensions/T141,1,30x30x2 structural tube; grade unverified,4675.0,0.0,2030.0,4705.0,30.0,3140.0,248640.0
+Ceiling_extensions/T142,1,30x30x2 structural tube; grade unverified,4675.0,520.0,2030.0,4705.0,550.0,3140.0,248640.0
 Panels/group_0,1,"panel, baseline; grade unverified",457.0,32.0,2014.0,1698.0,518.0,2030.0,9650016.0
 Panels/group_1,1,"panel, baseline; grade unverified",32.0,32.0,2014.0,423.0,518.0,2030.0,3040416.0
 Panels/group_2,1,"panel, baseline; grade unverified",1732.0,32.0,2014.0,2123.0,518.0,2030.0,3040416.0

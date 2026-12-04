@@ -2,6 +2,7 @@
   "revision": "V1.3 REVIEW - NOT FOR PRODUCTION",
   "baseline_step_sha256": "6cb18d77da724dd09bf052039385c17194d3171efdef8b7c7ac5e9bffc51da1b",
   "frame_top_z_mm": 2030,
+  "extension": {"baseline_length_mm": 1160, "shorten_from_top_mm": 50},
   "orientation": "X length, Y depth, Z up, frame bottom is zero",
   "ceiling_measurements_mm_unmapped": [3417, 3406, 3397],
   "review_reference_height_mm": 3406,
