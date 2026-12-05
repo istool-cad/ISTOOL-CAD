@@ -1,0 +1,80 @@
+{
+  "source_sha256": "59c4c5af93d76fc166048016bf82844db2c98e6a8dedea121d772f0e1b8081bd",
+  "scope": "CAD01 REVIEW, import smoke test only",
+  "units": "mm",
+  "source_panel_count": 54,
+  "fixture_solid_count": 3,
+  "cloud_checks": "STEP names and solids, positions, dimensions and volumes; DXF units and outlines",
+  "bazis_import": "not tested",
+  "panels": [
+    {
+      "id": "group_0",
+      "world_bounds_mm": [
+        457.0,
+        32.0,
+        2014.0,
+        1698.0,
+        518.0,
+        2030.0
+      ],
+      "dimensions_xyz_mm": [
+        1241.0,
+        486.0,
+        16.0
+      ],
+      "dxf": "group_0_outline_mm.dxf",
+      "dxf_axes": "XY",
+      "dxf_size_mm": [
+        1241.0,
+        486.0
+      ],
+      "thickness_mm": 16
+    },
+    {
+      "id": "group_38",
+      "world_bounds_mm": [
+        32.0,
+        527.0,
+        832.0,
+        423.0,
+        543.0,
+        1598.0
+      ],
+      "dimensions_xyz_mm": [
+        391.0,
+        16.0,
+        766.0
+      ],
+      "dxf": "group_38_outline_mm.dxf",
+      "dxf_axes": "XZ",
+      "dxf_size_mm": [
+        391.0,
+        766.0
+      ],
+      "thickness_mm": 16
+    },
+    {
+      "id": "group_49",
+      "world_bounds_mm": [
+        2132.0,
+        32.0,
+        432.0,
+        2148.0,
+        518.0,
+        1598.0
+      ],
+      "dimensions_xyz_mm": [
+        16.0,
+        486.0,
+        1166.0
+      ],
+      "dxf": "group_49_outline_mm.dxf",
+      "dxf_axes": "YZ",
+      "dxf_size_mm": [
+        486.0,
+        1166.0
+      ],
+      "thickness_mm": 16
+    }
+  ]
+}
