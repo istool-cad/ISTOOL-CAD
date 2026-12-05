@@ -18,7 +18,7 @@ def numbers(xs):
     return " ".join(f"{x:.8g}" for x in xs)
 
 
-def export(path, parts):
+def export(path, parts, assembly_name="CAD01_FULL_DFM_REVIEW"):
     root = ET.Element("COLLADA", xmlns=NS, version="1.4.1")
     asset = ET.SubElement(root,"asset")
     for tag in ("created","modified"):
@@ -38,7 +38,7 @@ def export(path, parts):
     geometries = ET.SubElement(root,"library_geometries")
     scenes = ET.SubElement(root,"library_visual_scenes")
     scene = ET.SubElement(scenes,"visual_scene",id="Scene")
-    assembly = ET.SubElement(scene,"node",id="Assembly",name="CAD01_FULL_DFM_REVIEW")
+    assembly = ET.SubElement(scene,"node",id="Assembly",name=assembly_name)
     groups = {name:ET.SubElement(assembly,"node",id=f"grp-{name}",name=name) for name in COLORS}
     for key,shape in parts.items():
         group,name = key.split("/")

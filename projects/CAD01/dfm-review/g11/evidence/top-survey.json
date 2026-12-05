@@ -1,0 +1,5336 @@
+[
+  {
+    "sha256": "9c158813bc6e85e0188974674223eeb4401e460ac57971edb091df9c2f3dd9b7",
+    "solids": 169,
+    "surveyed_vertical_bodies": 58,
+    "tops": [
+      {
+        "upright": 13,
+        "top_xyz_bounds_mm": [
+          589.9999999,
+          1973.9999999,
+          2619.9999999,
+          610.0000001,
+          2014.0000001,
+          2986.138475887
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 14,
+        "top_xyz_bounds_mm": [
+          589.9999999,
+          985.9999999,
+          2619.9999999,
+          610.0000001,
+          1026.0000001,
+          2986.138475887
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 15,
+        "top_xyz_bounds_mm": [
+          2889.9999999,
+          1973.9999999,
+          2619.9999999,
+          2910.0000001,
+          2014.0000001,
+          2986.138475887
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 16,
+        "top_xyz_bounds_mm": [
+          2889.9999999,
+          985.9999999,
+          2619.9999999,
+          2910.0000001,
+          1026.0000001,
+          2986.138475887
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 17,
+        "top_xyz_bounds_mm": [
+          1159.9999999,
+          1973.9999999,
+          2619.9999999,
+          1180.0000001,
+          2014.0000001,
+          3132.574322419
+        ],
+        "interfaces": [
+          {
+            "mate": 27,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              -194.572641109,
+              1973.9999999,
+              2601.9999999,
+              3694.5609643521725,
+              2014.0000001,
+              3200.0048170239997
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 9,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1179.999999799478,
+              1973.9999999,
+              2620.0,
+              1740.0000211194113,
+              2014.0000001,
+              3179.997567956
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 18,
+        "top_xyz_bounds_mm": [
+          1159.9999999,
+          985.9999999,
+          2619.9999999,
+          1180.0000001,
+          1026.0000001,
+          3132.574322419
+        ],
+        "interfaces": [
+          {
+            "mate": 28,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              -194.572641109,
+              985.9999999,
+              2601.9999999,
+              3694.5609643521725,
+              1026.0000001,
+              3200.0048170239997
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 10,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1179.999999799478,
+              985.9999999,
+              2620.0,
+              1740.0000211194113,
+              1026.0000001,
+              3179.997567956
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 19,
+        "top_xyz_bounds_mm": [
+          2319.9999999,
+          1973.9999999,
+          2619.9999999,
+          2340.0000001,
+          2014.0000001,
+          3132.574322419
+        ],
+        "interfaces": [
+          {
+            "mate": 27,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              -194.572641109,
+              1973.9999999,
+              2601.9999999,
+              3694.5609643521725,
+              2014.0000001,
+              3200.0048170239997
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 11,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1759.9999788805887,
+              1973.9999999,
+              2620.0,
+              2320.0000002005218,
+              2014.0000001,
+              3179.997567956
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 20,
+        "top_xyz_bounds_mm": [
+          2319.9999999,
+          985.9999999,
+          2619.9999999,
+          2340.0000001,
+          1026.0000001,
+          3132.574322419
+        ],
+        "interfaces": [
+          {
+            "mate": 28,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              -194.572641109,
+              985.9999999,
+              2601.9999999,
+              3694.5609643521725,
+              1026.0000001,
+              3200.0048170239997
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 12,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1759.9999788805887,
+              985.9999999,
+              2620.0,
+              2320.0000002005218,
+              1026.0000001,
+              3179.997567956
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 21,
+        "top_xyz_bounds_mm": [
+          19.9999999,
+          1973.9999999,
+          2619.9999999,
+          40.0000001,
+          2014.0000001,
+          2726.209851754
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 22,
+        "top_xyz_bounds_mm": [
+          19.9999999,
+          985.9999999,
+          2619.9999999,
+          40.0000001,
+          1026.0000001,
+          2726.209851754
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 23,
+        "top_xyz_bounds_mm": [
+          3459.9999999,
+          1973.9999999,
+          2619.9999999,
+          3480.0000001,
+          2014.0000001,
+          2726.209851754
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 24,
+        "top_xyz_bounds_mm": [
+          3459.9999999,
+          985.9999999,
+          2619.9999999,
+          3480.0000001,
+          1026.0000001,
+          2726.209851754
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 25,
+        "top_xyz_bounds_mm": [
+          1740.0,
+          1974.0,
+          2620.0,
+          1760.0,
+          2014.0,
+          3180.002408462
+        ],
+        "interfaces": [
+          {
+            "mate": 27,
+            "kind": "horizontal member",
+            "area": 282.5415399877038,
+            "contact_percent": 49.052,
+            "bounds_mm": [
+              -194.572641109,
+              1973.9999999,
+              2601.9999999,
+              3694.5609643521725,
+              2014.0000001,
+              3200.0048170239997
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 50,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1730.0,
+              1521.0,
+              3180.0,
+              1770.0,
+              1974.0,
+              3200.0
+            ]
+          },
+          {
+            "mate": 51,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1730.0,
+              2014.0,
+              3180.0,
+              1770.0,
+              2960.0,
+              3200.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 49.052,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 26,
+        "top_xyz_bounds_mm": [
+          1740.0,
+          986.0,
+          2620.0,
+          1760.0,
+          1026.0,
+          3180.002408462
+        ],
+        "interfaces": [
+          {
+            "mate": 28,
+            "kind": "horizontal member",
+            "area": 282.5415399877038,
+            "contact_percent": 49.052,
+            "bounds_mm": [
+              -194.572641109,
+              985.9999999,
+              2601.9999999,
+              3694.5609643521725,
+              1026.0000001,
+              3200.0048170239997
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 49,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1730.0,
+              1026.0,
+              3180.0,
+              1770.0,
+              1479.0,
+              3200.0
+            ]
+          },
+          {
+            "mate": 58,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1730.0,
+              40.0,
+              3180.0,
+              1770.0,
+              986.0,
+              3200.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 49.052,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 71,
+        "top_xyz_bounds_mm": [
+          60.0,
+          2960.0,
+          2330.0,
+          80.0,
+          3000.0,
+          2600.0
+        ],
+        "interfaces": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              -193.38795171942854,
+              2960.0,
+              2600.0,
+              3693.3879517194287,
+              3000.0,
+              2620.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 166,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              -1e-07,
+              2940.0,
+              -400.0000001,
+              60.0,
+              3000.0,
+              2600.0000001
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 72,
+        "top_xyz_bounds_mm": [
+          60.0,
+          0.0,
+          2330.0,
+          80.0,
+          40.0,
+          2600.0
+        ],
+        "interfaces": [
+          {
+            "mate": 96,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              -193.38795171942854,
+              0.0,
+              2600.0,
+              3693.3879517194287,
+              40.0,
+              2620.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 168,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              -1e-07,
+              0.0,
+              -400.0000001,
+              60.0,
+              60.0,
+              2600.0000001
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 73,
+        "top_xyz_bounds_mm": [
+          3420.0,
+          2960.0,
+          2330.0,
+          3440.0,
+          3000.0,
+          2600.0
+        ],
+        "interfaces": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              -193.38795171942854,
+              2960.0,
+              2600.0,
+              3693.3879517194287,
+              3000.0,
+              2620.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 167,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              3440.0,
+              2940.0,
+              -400.0000001,
+              3500.0000001,
+              3000.0,
+              2600.0000001
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 74,
+        "top_xyz_bounds_mm": [
+          3420.0,
+          0.0,
+          2330.0,
+          3440.0,
+          40.0,
+          2600.0
+        ],
+        "interfaces": [
+          {
+            "mate": 96,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              -193.38795171942854,
+              0.0,
+              2600.0,
+              3693.3879517194287,
+              40.0,
+              2620.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 169,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              3440.0,
+              0.0,
+              -400.0000001,
+              3500.0000001,
+              60.0,
+              2600.0000001
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 79,
+        "top_xyz_bounds_mm": [
+          589.9999999,
+          2959.9999999,
+          2551.5125190480003,
+          610.0000001,
+          3000.0000001,
+          2986.138475887
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 80,
+        "top_xyz_bounds_mm": [
+          589.9999999,
+          -1e-07,
+          2551.5125190480003,
+          610.0000001,
+          40.0000001,
+          2986.138475887
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 81,
+        "top_xyz_bounds_mm": [
+          2889.9999999,
+          2959.9999999,
+          2551.5125190480003,
+          2910.0000001,
+          3000.0000001,
+          2986.138475887
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 82,
+        "top_xyz_bounds_mm": [
+          2889.9999999,
+          -1.0000000000693889e-07,
+          2551.5125190480003,
+          2910.0000001,
+          40.0000001,
+          2986.138475887
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 83,
+        "top_xyz_bounds_mm": [
+          1159.9999999,
+          2959.9999999,
+          2619.9999999,
+          1180.0000001,
+          3000.0000001,
+          3132.574322419
+        ],
+        "interfaces": [
+          {
+            "mate": 93,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              -194.572641109,
+              2959.9999999,
+              2601.9999999,
+              3694.5609643521725,
+              3000.0000001,
+              3200.0048170239997
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 67,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1179.999999799478,
+              2959.9999999,
+              2620.0,
+              1740.0000211194113,
+              3000.0000001,
+              3179.997567956
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 84,
+        "top_xyz_bounds_mm": [
+          1159.9999999,
+          -1e-07,
+          2619.9999999,
+          1180.0000001,
+          40.0000001,
+          3132.574322419
+        ],
+        "interfaces": [
+          {
+            "mate": 94,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              -194.572641109,
+              -1.0000000002775557e-07,
+              2601.9999999,
+              3694.5609643521725,
+              40.0000001,
+              3200.0048170239997
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 68,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1179.999999799478,
+              -1e-07,
+              2620.0,
+              1740.0000211194113,
+              40.0000001,
+              3179.997567956
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 85,
+        "top_xyz_bounds_mm": [
+          2319.9999999,
+          2959.9999999,
+          2619.9999999,
+          2340.0000001,
+          3000.0000001,
+          3132.574322419
+        ],
+        "interfaces": [
+          {
+            "mate": 93,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              -194.572641109,
+              2959.9999999,
+              2601.9999999,
+              3694.5609643521725,
+              3000.0000001,
+              3200.0048170239997
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 69,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1759.9999788805887,
+              2959.9999999,
+              2620.0,
+              2320.0000002005218,
+              3000.0000001,
+              3179.997567956
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 86,
+        "top_xyz_bounds_mm": [
+          2319.9999999,
+          -1e-07,
+          2619.9999999,
+          2340.0000001,
+          40.0000001,
+          3132.574322419
+        ],
+        "interfaces": [
+          {
+            "mate": 94,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              -194.572641109,
+              -1.0000000002775557e-07,
+              2601.9999999,
+              3694.5609643521725,
+              40.0000001,
+              3200.0048170239997
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 70,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1759.9999788805887,
+              -1e-07,
+              2620.0,
+              2320.0000002005218,
+              40.0000001,
+              3179.997567956
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 87,
+        "top_xyz_bounds_mm": [
+          19.9999999,
+          2959.9999999,
+          2619.9999999,
+          40.0000001,
+          3000.0000001,
+          2726.209851754
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 88,
+        "top_xyz_bounds_mm": [
+          19.9999999,
+          -1.0000000005551115e-07,
+          2619.9999999,
+          40.0000001,
+          40.0000001,
+          2726.209851754
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 89,
+        "top_xyz_bounds_mm": [
+          3459.9999999,
+          2959.9999999,
+          2619.9999999,
+          3480.0000001,
+          3000.0000001,
+          2726.209851754
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 90,
+        "top_xyz_bounds_mm": [
+          3459.9999999,
+          -1e-07,
+          2619.9999999,
+          3480.0000001,
+          40.0000001,
+          2726.209851754
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 91,
+        "top_xyz_bounds_mm": [
+          1740.0,
+          2960.0,
+          2620.0,
+          1760.0,
+          3000.0,
+          3180.002408462
+        ],
+        "interfaces": [
+          {
+            "mate": 93,
+            "kind": "horizontal member",
+            "area": 282.5415399877038,
+            "contact_percent": 49.052,
+            "bounds_mm": [
+              -194.572641109,
+              2959.9999999,
+              2601.9999999,
+              3694.5609643521725,
+              3000.0000001,
+              3200.0048170239997
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 51,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1730.0,
+              2014.0,
+              3180.0,
+              1770.0,
+              2960.0,
+              3200.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 49.052,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 92,
+        "top_xyz_bounds_mm": [
+          1740.0,
+          0.0,
+          2620.0,
+          1760.0,
+          40.0,
+          3180.002408462
+        ],
+        "interfaces": [
+          {
+            "mate": 94,
+            "kind": "horizontal member",
+            "area": 282.5415399877038,
+            "contact_percent": 49.052,
+            "bounds_mm": [
+              -194.572641109,
+              -1.0000000002775557e-07,
+              2601.9999999,
+              3694.5609643521725,
+              40.0000001,
+              3200.0048170239997
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 58,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1730.0,
+              40.0,
+              3180.0,
+              1770.0,
+              986.0,
+              3200.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 49.052,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 97,
+        "top_xyz_bounds_mm": [
+          19.987951614820528,
+          1478.9999999,
+          2601.9999999,
+          39.987951815,
+          1499.0000001,
+          2726.209851754
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 98,
+        "top_xyz_bounds_mm": [
+          3459.9999999,
+          1500.9999999,
+          2601.9999999,
+          3480.0000001001795,
+          1521.0000001,
+          2726.209851754
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 99,
+        "top_xyz_bounds_mm": [
+          19.987951614820528,
+          1500.9999999,
+          2601.9999999,
+          39.987951815,
+          1521.0000001,
+          2726.209851754
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 100,
+        "top_xyz_bounds_mm": [
+          3459.9999999,
+          1478.9999999,
+          2601.9999999,
+          3480.0000001001795,
+          1499.0000001,
+          2726.209851754
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 126,
+        "top_xyz_bounds_mm": [
+          60.0,
+          10.0,
+          102.0,
+          80.00000000017947,
+          50.0,
+          988.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 127,
+        "top_xyz_bounds_mm": [
+          3450.0,
+          2919.9999999998204,
+          102.0,
+          3490.0,
+          2940.0,
+          988.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 128,
+        "top_xyz_bounds_mm": [
+          3419.9999999998204,
+          10.0,
+          102.0,
+          3440.0,
+          50.0,
+          988.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 129,
+        "top_xyz_bounds_mm": [
+          3450.0,
+          60.0,
+          102.0,
+          3490.0,
+          80.00000000017947,
+          988.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 148,
+        "top_xyz_bounds_mm": [
+          10.0,
+          2443.3332,
+          2420.0,
+          50.0,
+          2463.3332,
+          2580.0
+        ],
+        "interfaces": [
+          {
+            "mate": 146,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              10.0,
+              62.0,
+              2579.9999999998204,
+              50.0,
+              2938.0,
+              2600.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 149,
+        "top_xyz_bounds_mm": [
+          3450.0,
+          2443.3332,
+          2420.0,
+          3490.0,
+          2463.3332,
+          2580.0
+        ],
+        "interfaces": [
+          {
+            "mate": 147,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              3450.0,
+              62.0,
+              2579.9999999998204,
+              3490.0,
+              2938.0,
+              2600.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 150,
+        "top_xyz_bounds_mm": [
+          10.0,
+          1966.6666,
+          2420.0,
+          50.0,
+          1986.6666,
+          2580.0
+        ],
+        "interfaces": [
+          {
+            "mate": 146,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              10.0,
+              62.0,
+              2579.9999999998204,
+              50.0,
+              2938.0,
+              2600.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 151,
+        "top_xyz_bounds_mm": [
+          3450.0,
+          1966.6666,
+          2420.0,
+          3490.0,
+          1986.6666,
+          2580.0
+        ],
+        "interfaces": [
+          {
+            "mate": 147,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              3450.0,
+              62.0,
+              2579.9999999998204,
+              3490.0,
+              2938.0,
+              2600.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 152,
+        "top_xyz_bounds_mm": [
+          10.0,
+          536.6668,
+          2420.0,
+          50.0,
+          556.6668,
+          2580.0
+        ],
+        "interfaces": [
+          {
+            "mate": 146,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              10.0,
+              62.0,
+              2579.9999999998204,
+              50.0,
+              2938.0,
+              2600.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 153,
+        "top_xyz_bounds_mm": [
+          3450.0,
+          536.6668,
+          2420.0,
+          3490.0,
+          556.6668,
+          2580.0
+        ],
+        "interfaces": [
+          {
+            "mate": 147,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              3450.0,
+              62.0,
+              2579.9999999998204,
+              3490.0,
+              2938.0,
+              2600.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 154,
+        "top_xyz_bounds_mm": [
+          10.0,
+          1013.3334,
+          2420.0,
+          50.0,
+          1033.3334,
+          2580.0
+        ],
+        "interfaces": [
+          {
+            "mate": 146,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              10.0,
+              62.0,
+              2579.9999999998204,
+              50.0,
+              2938.0,
+              2600.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 155,
+        "top_xyz_bounds_mm": [
+          3450.0,
+          1013.3334,
+          2420.0,
+          3490.0,
+          1033.3334,
+          2580.0
+        ],
+        "interfaces": [
+          {
+            "mate": 147,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              3450.0,
+              62.0,
+              2579.9999999998204,
+              3490.0,
+              2938.0,
+              2600.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 156,
+        "top_xyz_bounds_mm": [
+          10.0,
+          1490.0,
+          2420.0,
+          50.0,
+          1510.0,
+          2580.0
+        ],
+        "interfaces": [
+          {
+            "mate": 146,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              10.0,
+              62.0,
+              2579.9999999998204,
+              50.0,
+              2938.0,
+              2600.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 157,
+        "top_xyz_bounds_mm": [
+          3450.0,
+          1490.0,
+          2420.0,
+          3490.0,
+          1510.0,
+          2580.0
+        ],
+        "interfaces": [
+          {
+            "mate": 147,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              3450.0,
+              62.0,
+              2579.9999999998204,
+              3490.0,
+              2938.0,
+              2600.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 158,
+        "top_xyz_bounds_mm": [
+          10.0,
+          2919.9999999998204,
+          2402.0,
+          50.0,
+          2940.0,
+          2598.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 159,
+        "top_xyz_bounds_mm": [
+          3450.0,
+          2919.9999999998204,
+          2402.0,
+          3490.0,
+          2940.0,
+          2598.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 160,
+        "top_xyz_bounds_mm": [
+          10.0,
+          60.0,
+          2402.0,
+          50.0,
+          80.00000000017947,
+          2598.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 161,
+        "top_xyz_bounds_mm": [
+          3450.0,
+          60.0,
+          2402.0,
+          3490.0,
+          80.00000000017947,
+          2598.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 166,
+        "top_xyz_bounds_mm": [
+          -1e-07,
+          2940.0,
+          -400.0000001,
+          60.0,
+          3000.0,
+          2600.0000001
+        ],
+        "interfaces": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 1690.5371669411538,
+            "contact_percent": 54.041,
+            "bounds_mm": [
+              -193.38795171942854,
+              2960.0,
+              2600.0,
+              3693.3879517194287,
+              3000.0,
+              2620.0
+            ]
+          },
+          {
+            "mate": 144,
+            "kind": "horizontal member",
+            "area": 1008.0,
+            "contact_percent": 32.222,
+            "bounds_mm": [
+              10.0,
+              30.0,
+              2600.0,
+              50.0,
+              2970.0,
+              2620.0
+            ]
+          },
+          {
+            "mate": 164,
+            "kind": "short body or upright",
+            "area": 2980.2743338823075,
+            "contact_percent": 95.269,
+            "bounds_mm": [
+              1.0,
+              2941.0,
+              2597.0,
+              59.0,
+              2999.0,
+              2600.0
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 3128.2743,
+        "lateral_candidates": [
+          {
+            "mate": 71,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              60.0,
+              2960.0,
+              2330.0,
+              80.0,
+              3000.0,
+              2600.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 98.721,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 167,
+        "top_xyz_bounds_mm": [
+          3440.0,
+          2940.0,
+          -400.0000001,
+          3500.0000001,
+          3000.0,
+          2600.0000001
+        ],
+        "interfaces": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 1690.5371669411552,
+            "contact_percent": 54.041,
+            "bounds_mm": [
+              -193.38795171942854,
+              2960.0,
+              2600.0,
+              3693.3879517194287,
+              3000.0,
+              2620.0
+            ]
+          },
+          {
+            "mate": 145,
+            "kind": "horizontal member",
+            "area": 1008.0,
+            "contact_percent": 32.222,
+            "bounds_mm": [
+              3450.0,
+              30.0,
+              2600.0,
+              3490.0,
+              2970.0,
+              2620.0
+            ]
+          },
+          {
+            "mate": 165,
+            "kind": "short body or upright",
+            "area": 2980.274333882308,
+            "contact_percent": 95.269,
+            "bounds_mm": [
+              3441.0,
+              2941.0,
+              2597.0,
+              3499.0,
+              2999.0,
+              2600.0
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 3128.2743,
+        "lateral_candidates": [
+          {
+            "mate": 73,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              3420.0,
+              2960.0,
+              2330.0,
+              3440.0,
+              3000.0,
+              2600.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 98.721,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 168,
+        "top_xyz_bounds_mm": [
+          -1e-07,
+          0.0,
+          -400.0000001,
+          60.0,
+          60.0,
+          2600.0000001
+        ],
+        "interfaces": [
+          {
+            "mate": 96,
+            "kind": "horizontal member",
+            "area": 1690.5371312331536,
+            "contact_percent": 54.041,
+            "bounds_mm": [
+              -193.38795171942854,
+              0.0,
+              2600.0,
+              3693.3879517194287,
+              40.0,
+              2620.0
+            ]
+          },
+          {
+            "mate": 144,
+            "kind": "horizontal member",
+            "area": 1008.0,
+            "contact_percent": 32.222,
+            "bounds_mm": [
+              10.0,
+              30.0,
+              2600.0,
+              50.0,
+              2970.0,
+              2620.0
+            ]
+          },
+          {
+            "mate": 162,
+            "kind": "short body or upright",
+            "area": 2980.2743338823075,
+            "contact_percent": 95.269,
+            "bounds_mm": [
+              1.0,
+              1.0,
+              2597.0,
+              59.0,
+              59.0,
+              2600.0
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 3128.2743,
+        "lateral_candidates": [
+          {
+            "mate": 72,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              60.0,
+              0.0,
+              2330.0,
+              80.0,
+              40.0,
+              2600.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 98.721,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 169,
+        "top_xyz_bounds_mm": [
+          3440.0,
+          0.0,
+          -400.0000001,
+          3500.0000001,
+          60.0,
+          2600.0000001
+        ],
+        "interfaces": [
+          {
+            "mate": 96,
+            "kind": "horizontal member",
+            "area": 1690.537166941155,
+            "contact_percent": 54.041,
+            "bounds_mm": [
+              -193.38795171942854,
+              0.0,
+              2600.0,
+              3693.3879517194287,
+              40.0,
+              2620.0
+            ]
+          },
+          {
+            "mate": 145,
+            "kind": "horizontal member",
+            "area": 1008.0,
+            "contact_percent": 32.222,
+            "bounds_mm": [
+              3450.0,
+              30.0,
+              2600.0,
+              3490.0,
+              2970.0,
+              2620.0
+            ]
+          },
+          {
+            "mate": 163,
+            "kind": "short body or upright",
+            "area": 2980.274333882308,
+            "contact_percent": 95.269,
+            "bounds_mm": [
+              3441.0,
+              1.0,
+              2597.0,
+              3499.0,
+              59.0,
+              2600.0
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 3128.2743,
+        "lateral_candidates": [
+          {
+            "mate": 74,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              3420.0,
+              0.0,
+              2330.0,
+              3440.0,
+              40.0,
+              2600.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 98.721,
+        "kind": "upright top with measured bore"
+      }
+    ]
+  },
+  {
+    "sha256": "475adcfb592d728c6ebc528affd83ec0ac5341cf9e13fc381e5c3956eb4f4251",
+    "solids": 101,
+    "surveyed_vertical_bodies": 52,
+    "tops": [
+      {
+        "upright": 2,
+        "top_xyz_bounds_mm": [
+          1140.0,
+          4.0,
+          872.0,
+          1156.0,
+          36.0,
+          1008.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 5,
+        "top_xyz_bounds_mm": [
+          3870.0,
+          4.0,
+          872.0,
+          3902.0,
+          36.0,
+          1008.0
+        ],
+        "interfaces": [
+          {
+            "mate": 72,
+            "kind": "short body or upright",
+            "area": 43.38340175358671,
+            "contact_percent": 6.418,
+            "bounds_mm": [
+              3870.0,
+              4.0,
+              1008.0,
+              3902.0,
+              36.00000000002156,
+              1048.5000000000898
+            ]
+          }
+        ],
+        "same_body_percent": 100.0,
+        "interior_mm2": 676.0,
+        "lateral_candidates": [
+          {
+            "mate": 4,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              3855.0,
+              36.0,
+              872.0,
+              3917.0,
+              39.0,
+              1008.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 6.418,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 10,
+        "top_xyz_bounds_mm": [
+          1053.4999998996798,
+          36.9999999,
+          885.9999999,
+          1096.5000001003202,
+          58.00000010000001,
+          994.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 13,
+        "top_xyz_bounds_mm": [
+          1053.4999998996798,
+          -18.000000100000005,
+          885.9999999,
+          1096.5000001003202,
+          3.0000001,
+          994.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 16,
+        "top_xyz_bounds_mm": [
+          3945.499999899679,
+          36.9999999,
+          885.9999999,
+          3988.500000100321,
+          58.00000010000001,
+          994.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 17,
+        "top_xyz_bounds_mm": [
+          3783.499999899679,
+          -18.000000100000005,
+          885.9999999,
+          3826.500000100321,
+          3.0000001,
+          994.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 18,
+        "top_xyz_bounds_mm": [
+          3945.499999899679,
+          -18.000000100000005,
+          885.9999999,
+          3988.500000100321,
+          3.0000001,
+          994.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 19,
+        "top_xyz_bounds_mm": [
+          3783.499999899679,
+          36.9999999,
+          885.9999999,
+          3826.500000100321,
+          58.00000010000001,
+          994.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 32,
+        "top_xyz_bounds_mm": [
+          4805.271849067,
+          0.53105481,
+          884.9999999,
+          4816.880726517999,
+          10.531055010000001,
+          916.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 33,
+        "top_xyz_bounds_mm": [
+          2711.342336901,
+          0.5739979600000001,
+          383.9999999,
+          2721.3420870699997,
+          10.573748128747736,
+          415.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 34,
+        "top_xyz_bounds_mm": [
+          26.342336901,
+          0.5739979599999993,
+          383.9999999,
+          36.34208707,
+          10.573748128747736,
+          415.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 35,
+        "top_xyz_bounds_mm": [
+          4805.271849067,
+          0.53105481,
+          349.9999999,
+          4816.880726517999,
+          10.531055010000001,
+          381.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 36,
+        "top_xyz_bounds_mm": [
+          2711.342336901,
+          0.5739979599999993,
+          918.9999999,
+          2721.3420870699997,
+          10.573748128747736,
+          950.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 37,
+        "top_xyz_bounds_mm": [
+          26.342336901,
+          0.5739979600000001,
+          918.9999999,
+          36.34208707,
+          10.573748128747736,
+          950.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 38,
+        "top_xyz_bounds_mm": [
+          4804.353734375,
+          0.4742922579999996,
+          918.9999999,
+          4815.323857668,
+          10.474292457999999,
+          950.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 39,
+        "top_xyz_bounds_mm": [
+          2710.131311257,
+          0.6491599719999991,
+          349.9999999,
+          2721.358996422,
+          10.649160172,
+          381.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 40,
+        "top_xyz_bounds_mm": [
+          25.131311257,
+          0.6491599719999991,
+          349.9999999,
+          36.358996422000004,
+          10.649160172,
+          381.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 41,
+        "top_xyz_bounds_mm": [
+          4804.353734375,
+          0.4742922579999996,
+          383.9999999,
+          4815.323857668,
+          10.474292457999999,
+          415.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 42,
+        "top_xyz_bounds_mm": [
+          2710.131311257,
+          0.6491599719999991,
+          884.9999999,
+          2721.358996422,
+          10.649160172,
+          916.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 43,
+        "top_xyz_bounds_mm": [
+          25.131311257,
+          0.6491599719999991,
+          884.9999999,
+          36.358996422000004,
+          10.649160172,
+          916.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 46,
+        "top_xyz_bounds_mm": [
+          4817.0,
+          0.0,
+          152.0,
+          4842.0,
+          40.0,
+          1048.0
+        ],
+        "interfaces": [
+          {
+            "mate": 44,
+            "kind": "short body or upright",
+            "area": 755.9999999999999,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              4817.0,
+              0.0,
+              1048.0,
+              4842.0,
+              40.0,
+              1050.0
+            ]
+          }
+        ],
+        "interior_mm2": 756.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 47,
+        "top_xyz_bounds_mm": [
+          2685.0,
+          0.0,
+          252.0,
+          2710.0,
+          40.0,
+          1048.0
+        ],
+        "interfaces": [
+          {
+            "mate": 49,
+            "kind": "short body or upright",
+            "area": 755.9999999999999,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              2685.0,
+              0.0,
+              1048.0,
+              2710.0,
+              40.0,
+              1050.0
+            ]
+          }
+        ],
+        "interior_mm2": 756.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 50,
+        "top_xyz_bounds_mm": [
+          4057.8299999,
+          7.4999998346029795,
+          175.98749209451472,
+          4082.830000358765,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 51,
+        "top_xyz_bounds_mm": [
+          4201.6599999,
+          7.4999998346029795,
+          175.98749209451472,
+          4226.660000358765,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 52,
+        "top_xyz_bounds_mm": [
+          4345.4899999,
+          7.4999998346029795,
+          175.98749209451472,
+          4370.4900003587645,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 53,
+        "top_xyz_bounds_mm": [
+          4489.3199999,
+          7.4999998346029795,
+          175.98749209451472,
+          4514.320000358764,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 54,
+        "top_xyz_bounds_mm": [
+          4633.1499999,
+          7.4999998346029795,
+          175.98749209451472,
+          4658.150000358764,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 55,
+        "top_xyz_bounds_mm": [
+          3907.0,
+          4.0,
+          151.49999999991022,
+          3939.0000000000214,
+          36.0,
+          872.0
+        ],
+        "interfaces": [
+          {
+            "mate": 6,
+            "kind": "short body or upright",
+            "area": 615.7521601035966,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              3907.0,
+              4.0,
+              872.0,
+              4002.0,
+              36.0,
+              1008.0
+            ]
+          }
+        ],
+        "interior_mm2": 615.7522,
+        "lateral_candidates": [
+          {
+            "mate": 4,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              3855.0,
+              36.0,
+              872.0,
+              3917.0,
+              39.0,
+              1008.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 57,
+        "top_xyz_bounds_mm": [
+          4776.999999999978,
+          4.0,
+          151.49999999991022,
+          4809.0,
+          36.0,
+          1048.5000000000898
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 60,
+        "top_xyz_bounds_mm": [
+          2883.2856999,
+          7.4999998346029795,
+          275.98749209451466,
+          2908.285700358765,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 61,
+        "top_xyz_bounds_mm": [
+          3041.5713999,
+          7.4999998346029795,
+          275.98749209451466,
+          3066.571400358765,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 62,
+        "top_xyz_bounds_mm": [
+          3199.8570999000003,
+          7.4999998346029795,
+          275.98749209451466,
+          3224.8571003587654,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 63,
+        "top_xyz_bounds_mm": [
+          3358.1427999,
+          7.4999998346029795,
+          275.98749209451466,
+          3383.1428003587653,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 64,
+        "top_xyz_bounds_mm": [
+          3516.4284999,
+          7.4999998346029795,
+          275.98749209451466,
+          3541.428500358765,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 65,
+        "top_xyz_bounds_mm": [
+          3674.7141999,
+          7.4999998346029795,
+          275.98749209451466,
+          3699.714200358765,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 66,
+        "top_xyz_bounds_mm": [
+          2718.0,
+          4.0,
+          251.49999999991022,
+          2750.0000000000214,
+          36.0,
+          1048.5000000000898
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 67,
+        "top_xyz_bounds_mm": [
+          3832.9999999999786,
+          4.0,
+          251.49999999991022,
+          3865.0,
+          36.0,
+          872.0
+        ],
+        "interfaces": [
+          {
+            "mate": 7,
+            "kind": "short body or upright",
+            "area": 615.7521601035965,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              3770.0,
+              4.0,
+              872.0,
+              3865.0,
+              36.0,
+              1008.0
+            ]
+          }
+        ],
+        "interior_mm2": 615.7522,
+        "lateral_candidates": [
+          {
+            "mate": 4,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              3855.0,
+              36.0,
+              872.0,
+              3917.0,
+              39.0,
+              1008.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 73,
+        "top_xyz_bounds_mm": [
+          3870.0,
+          4.0,
+          0.0,
+          3902.0,
+          36.00000000002156,
+          872.0
+        ],
+        "interfaces": [
+          {
+            "mate": 5,
+            "kind": "short body or upright",
+            "area": 660.5198554172515,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              3870.0,
+              4.0,
+              872.0,
+              3902.0,
+              36.0,
+              1008.0
+            ]
+          }
+        ],
+        "interior_mm2": 660.5199,
+        "lateral_candidates": [
+          {
+            "mate": 4,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              3855.0,
+              36.0,
+              872.0,
+              3917.0,
+              39.0,
+              1008.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 77,
+        "top_xyz_bounds_mm": [
+          3873.4999999,
+          238.99999987550254,
+          275.987492078,
+          3898.500000100254,
+          264.0000001244975,
+          1024.0125079220002
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 78,
+        "top_xyz_bounds_mm": [
+          3873.4999999,
+          124.99999987550252,
+          275.987492078,
+          3898.500000100254,
+          150.00000012449746,
+          1024.0125079220002
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 82,
+        "top_xyz_bounds_mm": [
+          1143.4999999,
+          218.99999987550254,
+          275.987492078,
+          1168.5000001002545,
+          244.00000012449746,
+          1024.0125079220002
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 83,
+        "top_xyz_bounds_mm": [
+          1143.4999999,
+          114.99999987550252,
+          275.987492078,
+          1168.5000001002545,
+          140.00000012449746,
+          1024.0125079220002
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 87,
+        "top_xyz_bounds_mm": [
+          1140.0,
+          4.0,
+          0.0,
+          1172.0,
+          36.00000000002156,
+          1048.5000000000898
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 88,
+        "top_xyz_bounds_mm": [
+          191.8499999,
+          7.4999998346029795,
+          275.98749209451466,
+          216.85000035876516,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 89,
+        "top_xyz_bounds_mm": [
+          343.69999989999997,
+          7.4999998346029795,
+          275.98749209451466,
+          368.7000003587652,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 90,
+        "top_xyz_bounds_mm": [
+          495.5499999,
+          7.4999998346029795,
+          275.98749209451466,
+          520.5500003587651,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 91,
+        "top_xyz_bounds_mm": [
+          647.3999999,
+          7.4999998346029795,
+          275.98749209451466,
+          672.4000003587652,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 92,
+        "top_xyz_bounds_mm": [
+          799.2499999,
+          7.4999998346029795,
+          275.98749209451466,
+          824.2500003587652,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 93,
+        "top_xyz_bounds_mm": [
+          951.0999999000001,
+          7.4999998346029795,
+          275.98749209451466,
+          976.1000003587652,
+          32.500000165397026,
+          1024.0125079054853
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 96,
+        "top_xyz_bounds_mm": [
+          1102.9999999999784,
+          4.0,
+          251.49999999991022,
+          1135.0,
+          36.0,
+          872.0
+        ],
+        "interfaces": [
+          {
+            "mate": 3,
+            "kind": "short body or upright",
+            "area": 615.7521601035997,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              1040.0,
+              4.0,
+              872.0,
+              1135.0,
+              36.0,
+              1008.0
+            ]
+          }
+        ],
+        "interior_mm2": 615.7522,
+        "lateral_candidates": [
+          {
+            "mate": 1,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1125.0,
+              36.0,
+              872.0,
+              1150.0,
+              39.0,
+              1008.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 98,
+        "top_xyz_bounds_mm": [
+          33.0,
+          4.0,
+          251.49999999991022,
+          65.00000000002156,
+          36.0,
+          1048.5000000000898
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 101,
+        "top_xyz_bounds_mm": [
+          0.0,
+          0.0,
+          252.0,
+          25.0,
+          40.0,
+          1048.0
+        ],
+        "interfaces": [
+          {
+            "mate": 99,
+            "kind": "short body or upright",
+            "area": 755.9999999999999,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              1048.0,
+              25.0,
+              40.0,
+              1050.0
+            ]
+          }
+        ],
+        "interior_mm2": 756.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      }
+    ]
+  },
+  {
+    "sha256": "c7bd83edf357e344f9224dfaf1d8519da30171ad4e4fcddc5428cbd4a52e7894",
+    "solids": 143,
+    "surveyed_vertical_bodies": 54,
+    "tops": [
+      {
+        "upright": 17,
+        "top_xyz_bounds_mm": [
+          5135.875,
+          184.99999999997564,
+          2330.0,
+          5155.875,
+          225.0,
+          2586.099100454
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 18,
+        "top_xyz_bounds_mm": [
+          6159.25,
+          184.99999999997564,
+          2330.0,
+          6179.25,
+          225.0,
+          2586.099100454
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 19,
+        "top_xyz_bounds_mm": [
+          7182.625,
+          184.99999999997564,
+          2330.0,
+          7202.625,
+          225.0,
+          2586.099100454
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 20,
+        "top_xyz_bounds_mm": [
+          8206.0,
+          184.99999999997564,
+          2330.0,
+          8226.0,
+          225.0,
+          2586.099100454
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 21,
+        "top_xyz_bounds_mm": [
+          4112.5,
+          184.99999999997564,
+          2330.0,
+          4132.5,
+          225.0,
+          2586.099100454
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 22,
+        "top_xyz_bounds_mm": [
+          4092.5,
+          184.99999999997564,
+          2330.0,
+          4112.5,
+          225.0,
+          2586.099100454
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 23,
+        "top_xyz_bounds_mm": [
+          3312.75,
+          184.99999999997564,
+          2330.0,
+          3332.75,
+          225.0,
+          2586.099100454
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 24,
+        "top_xyz_bounds_mm": [
+          2533.0,
+          184.99999999997564,
+          2330.0,
+          2553.0,
+          225.0,
+          2586.099100454
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 53,
+        "top_xyz_bounds_mm": [
+          3008.753373126,
+          88.00004360800001,
+          139.9999999,
+          3040.7533733259997,
+          120.000043808,
+          2080.0000001
+        ],
+        "interfaces": [
+          {
+            "mate": 55,
+            "kind": "short body or upright",
+            "area": 606.6985214597746,
+            "contact_percent": 98.53,
+            "bounds_mm": [
+              3008.954639099,
+              88.201309581,
+              2078.0,
+              3040.552107352505,
+              119.79877783450513,
+              2080.0
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 615.7522,
+        "lateral_candidates": [],
+        "combined_cover_percent": 98.53,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 58,
+        "top_xyz_bounds_mm": [
+          3008.7466266740003,
+          291.99995619199996,
+          139.9999999,
+          3040.746626874,
+          323.999956392,
+          2080.0000001
+        ],
+        "interfaces": [
+          {
+            "mate": 56,
+            "kind": "short body or upright",
+            "area": 606.6985214873787,
+            "contact_percent": 98.53,
+            "bounds_mm": [
+              3008.947892647495,
+              292.20122216549487,
+              2078.0,
+              3040.545360901,
+              323.798690419,
+              2080.0
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 615.7522,
+        "lateral_candidates": [],
+        "combined_cover_percent": 98.53,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 63,
+        "top_xyz_bounds_mm": [
+          3883.6999999,
+          162.29999990000002,
+          335.0,
+          3903.7000000999997,
+          185.329704726,
+          405.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 64,
+        "top_xyz_bounds_mm": [
+          3883.6999999,
+          162.29999990000002,
+          1835.0,
+          3903.7000000999997,
+          185.329704726,
+          1905.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 65,
+        "top_xyz_bounds_mm": [
+          3883.6999999,
+          162.29999990000002,
+          264.9999999,
+          3903.7000000999997,
+          185.118229871,
+          335.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 66,
+        "top_xyz_bounds_mm": [
+          3883.6999999,
+          162.29999990000002,
+          1764.9999999,
+          3903.7000000999997,
+          185.118229871,
+          1835.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 72,
+        "top_xyz_bounds_mm": [
+          2933.0,
+          193.5,
+          930.5,
+          2980.0,
+          216.5,
+          1170.5
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 73,
+        "top_xyz_bounds_mm": [
+          3014.75,
+          185.0,
+          130.0999999999999,
+          3034.75,
+          225.0,
+          2089.9
+        ],
+        "interfaces": [],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 86,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              185.0,
+              2079.9999999998204,
+              3890.0,
+              225.0,
+              2120.0
+            ]
+          },
+          {
+            "mate": 143,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              225.0,
+              102.0,
+              3890.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 0.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 74,
+        "top_xyz_bounds_mm": [
+          3593.25,
+          185.0,
+          140.0,
+          3613.25,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 86,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              2945.0,
+              185.0,
+              2079.9999999998204,
+              3890.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 143,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              225.0,
+              102.0,
+              3890.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 75,
+        "top_xyz_bounds_mm": [
+          3066.5,
+          185.0,
+          140.0,
+          3086.5,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 86,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              2945.0,
+              185.0,
+              2079.9999999998204,
+              3890.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 143,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              225.0,
+              102.0,
+              3890.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 76,
+        "top_xyz_bounds_mm": [
+          3645.0,
+          185.0,
+          140.0,
+          3665.0,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 86,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              2945.0,
+              185.0,
+              2079.9999999998204,
+              3890.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 143,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              225.0,
+              102.0,
+              3890.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 77,
+        "top_xyz_bounds_mm": [
+          3221.75,
+          185.0,
+          140.0,
+          3241.75,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 86,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              2945.0,
+              185.0,
+              2079.9999999998204,
+              3890.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 143,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              225.0,
+              102.0,
+              3890.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 78,
+        "top_xyz_bounds_mm": [
+          3800.25,
+          185.0,
+          140.0,
+          3820.25,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 86,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              2945.0,
+              185.0,
+              2079.9999999998204,
+              3890.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 143,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              225.0,
+              102.0,
+              3890.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 79,
+        "top_xyz_bounds_mm": [
+          3170.0,
+          185.0,
+          140.0,
+          3190.0,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 86,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              2945.0,
+              185.0,
+              2079.9999999998204,
+              3890.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 143,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              225.0,
+              102.0,
+              3890.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 80,
+        "top_xyz_bounds_mm": [
+          3748.5,
+          185.0,
+          140.0,
+          3768.5,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 86,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              2945.0,
+              185.0,
+              2079.9999999998204,
+              3890.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 143,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              225.0,
+              102.0,
+              3890.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 81,
+        "top_xyz_bounds_mm": [
+          3118.25,
+          185.0,
+          140.0,
+          3138.25,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 86,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              2945.0,
+              185.0,
+              2079.9999999998204,
+              3890.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 143,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              225.0,
+              102.0,
+              3890.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 82,
+        "top_xyz_bounds_mm": [
+          3696.75,
+          185.0,
+          140.0,
+          3716.75,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 86,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              2945.0,
+              185.0,
+              2079.9999999998204,
+              3890.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 143,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              225.0,
+              102.0,
+              3890.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 83,
+        "top_xyz_bounds_mm": [
+          3273.5,
+          185.0,
+          130.0999999999999,
+          3313.5,
+          225.0,
+          2089.9
+        ],
+        "interfaces": [],
+        "interior_mm2": 1295.1416,
+        "lateral_candidates": [
+          {
+            "mate": 86,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              185.0,
+              2079.9999999998204,
+              3890.0,
+              225.0,
+              2120.0
+            ]
+          },
+          {
+            "mate": 143,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              225.0,
+              102.0,
+              3890.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 0.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 84,
+        "top_xyz_bounds_mm": [
+          3521.5,
+          185.0,
+          130.0999999999999,
+          3561.5,
+          225.0,
+          2089.9
+        ],
+        "interfaces": [],
+        "interior_mm2": 1295.1416,
+        "lateral_candidates": [
+          {
+            "mate": 86,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              185.0,
+              2079.9999999998204,
+              3890.0,
+              225.0,
+              2120.0
+            ]
+          },
+          {
+            "mate": 143,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2945.0,
+              225.0,
+              102.0,
+              3890.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 0.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 85,
+        "top_xyz_bounds_mm": [
+          3851.9999999998204,
+          185.0,
+          102.0,
+          3892.0,
+          225.0,
+          2118.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 88,
+        "top_xyz_bounds_mm": [
+          2943.0,
+          185.0,
+          102.0,
+          2983.0000000001796,
+          225.0,
+          2118.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 89,
+        "top_xyz_bounds_mm": [
+          3896.0,
+          185.0,
+          0.0,
+          3916.0,
+          225.0,
+          2120.0
+        ],
+        "interfaces": [],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 139,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              3916.0,
+              0.0,
+              0.0,
+              4307.0,
+              410.0,
+              2290.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 0.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 90,
+        "top_xyz_bounds_mm": [
+          2918.0,
+          185.0,
+          0.0,
+          2938.0,
+          225.0,
+          2120.0
+        ],
+        "interfaces": [],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 138,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2500.0,
+              0.0,
+              0.0,
+              2918.0,
+              410.0,
+              2290.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 0.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 91,
+        "top_xyz_bounds_mm": [
+          415.0,
+          185.0,
+          0.0,
+          435.0,
+          225.0,
+          2120.0
+        ],
+        "interfaces": [
+          {
+            "mate": 110,
+            "kind": "horizontal member",
+            "area": 445.3543338823073,
+            "contact_percent": 93.562,
+            "bounds_mm": [
+              416.0,
+              186.0,
+              2118.0,
+              434.0,
+              224.0,
+              2120.0
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 476.0,
+        "lateral_candidates": [
+          {
+            "mate": 136,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              427.0,
+              181.0,
+              100.0,
+              447.0,
+              185.0,
+              2120.0
+            ]
+          },
+          {
+            "mate": 141,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              415.0,
+              410.0,
+              2256.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 93.562,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 92,
+        "top_xyz_bounds_mm": [
+          1385.0,
+          185.0,
+          0.0,
+          1405.0,
+          225.0,
+          2120.0
+        ],
+        "interfaces": [
+          {
+            "mate": 109,
+            "kind": "horizontal member",
+            "area": 445.35433388231047,
+            "contact_percent": 93.562,
+            "bounds_mm": [
+              1386.0,
+              186.0,
+              2118.0,
+              1404.0,
+              224.0,
+              2120.0
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 476.0,
+        "lateral_candidates": [
+          {
+            "mate": 140,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              1405.0,
+              0.0,
+              0.0,
+              1820.0,
+              410.0,
+              2256.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 93.562,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 93,
+        "top_xyz_bounds_mm": [
+          440.0,
+          185.0,
+          102.0,
+          480.00000000017945,
+          225.0,
+          2118.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 96,
+        "top_xyz_bounds_mm": [
+          1340.9999999998206,
+          185.0,
+          102.0,
+          1381.0,
+          225.0,
+          2118.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 97,
+        "top_xyz_bounds_mm": [
+          1010.5,
+          185.0,
+          130.0999999999999,
+          1050.5,
+          225.0,
+          2089.9
+        ],
+        "interfaces": [],
+        "interior_mm2": 1295.1416,
+        "lateral_candidates": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              185.0,
+              2079.9999999998204,
+              1379.0,
+              225.0,
+              2120.0
+            ]
+          },
+          {
+            "mate": 135,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          },
+          {
+            "mate": 142,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 0.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 98,
+        "top_xyz_bounds_mm": [
+          770.5,
+          185.0,
+          130.0999999999999,
+          810.5,
+          225.0,
+          2089.9
+        ],
+        "interfaces": [],
+        "interior_mm2": 1295.1416,
+        "lateral_candidates": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              185.0,
+              2079.9999999998204,
+              1379.0,
+              225.0,
+              2120.0
+            ]
+          },
+          {
+            "mate": 135,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          },
+          {
+            "mate": 142,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 0.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 99,
+        "top_xyz_bounds_mm": [
+          1185.75,
+          185.0,
+          140.0,
+          1205.75,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              442.0,
+              185.0,
+              2079.9999999998204,
+              1379.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 135,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          },
+          {
+            "mate": 142,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 100,
+        "top_xyz_bounds_mm": [
+          615.25,
+          185.0,
+          140.0,
+          635.25,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              442.0,
+              185.0,
+              2079.9999999998204,
+              1379.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 135,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          },
+          {
+            "mate": 142,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 101,
+        "top_xyz_bounds_mm": [
+          1237.5,
+          185.0,
+          140.0,
+          1257.5,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              442.0,
+              185.0,
+              2079.9999999998204,
+              1379.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 135,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          },
+          {
+            "mate": 142,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 102,
+        "top_xyz_bounds_mm": [
+          667.0,
+          185.0,
+          140.0,
+          687.0,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              442.0,
+              185.0,
+              2079.9999999998204,
+              1379.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 135,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          },
+          {
+            "mate": 142,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 103,
+        "top_xyz_bounds_mm": [
+          1289.25,
+          185.0,
+          140.0,
+          1309.25,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              442.0,
+              185.0,
+              2079.9999999998204,
+              1379.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 135,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          },
+          {
+            "mate": 142,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 104,
+        "top_xyz_bounds_mm": [
+          718.75,
+          185.0,
+          140.0,
+          738.75,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              442.0,
+              185.0,
+              2079.9999999998204,
+              1379.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 135,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          },
+          {
+            "mate": 142,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 105,
+        "top_xyz_bounds_mm": [
+          1134.0,
+          185.0,
+          140.0,
+          1154.0,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              442.0,
+              185.0,
+              2079.9999999998204,
+              1379.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 135,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          },
+          {
+            "mate": 142,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 106,
+        "top_xyz_bounds_mm": [
+          563.5,
+          185.0,
+          140.0,
+          583.5,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              442.0,
+              185.0,
+              2079.9999999998204,
+              1379.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 135,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          },
+          {
+            "mate": 142,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 107,
+        "top_xyz_bounds_mm": [
+          1082.25,
+          185.0,
+          140.0,
+          1102.25,
+          225.0,
+          2080.0
+        ],
+        "interfaces": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 576.0,
+            "contact_percent": 100.0,
+            "bounds_mm": [
+              442.0,
+              185.0,
+              2079.9999999998204,
+              1379.0,
+              225.0,
+              2120.0
+            ]
+          }
+        ],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 135,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          },
+          {
+            "mate": 142,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 100.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 108,
+        "top_xyz_bounds_mm": [
+          511.75,
+          185.0,
+          130.0999999999999,
+          531.75,
+          225.0,
+          2089.9
+        ],
+        "interfaces": [],
+        "interior_mm2": 576.0,
+        "lateral_candidates": [
+          {
+            "mate": 95,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              185.0,
+              2079.9999999998204,
+              1379.0,
+              225.0,
+              2120.0
+            ]
+          },
+          {
+            "mate": 135,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          },
+          {
+            "mate": 142,
+            "kind": "short body or upright",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              442.0,
+              225.0,
+              102.0,
+              1379.0,
+              227.0,
+              2118.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 0.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 111,
+        "top_xyz_bounds_mm": [
+          430.0,
+          193.5,
+          930.5,
+          477.0,
+          216.5,
+          1170.5
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 117,
+        "top_xyz_bounds_mm": [
+          1372.6999999,
+          162.29999990000002,
+          1764.9999999,
+          1392.7000001000001,
+          185.118229871,
+          1835.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 118,
+        "top_xyz_bounds_mm": [
+          1372.6999999,
+          162.29999990000002,
+          264.9999999,
+          1392.7000001000001,
+          185.118229971,
+          335.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 119,
+        "top_xyz_bounds_mm": [
+          1372.6999999,
+          162.29999990000002,
+          1835.0,
+          1392.7000001000001,
+          185.329704726,
+          1905.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 120,
+        "top_xyz_bounds_mm": [
+          1372.6999999,
+          162.29999990000002,
+          335.0,
+          1392.7000001000001,
+          185.329704726,
+          405.0000001
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 125,
+        "top_xyz_bounds_mm": [
+          505.74662667399997,
+          291.99995619199996,
+          139.9999999,
+          537.746626874,
+          323.999956392,
+          2080.0000001
+        ],
+        "interfaces": [
+          {
+            "mate": 127,
+            "kind": "short body or upright",
+            "area": 606.6985214873749,
+            "contact_percent": 98.53,
+            "bounds_mm": [
+              505.9478926474949,
+              292.20122216549487,
+              2078.0,
+              537.545360901,
+              323.798690419,
+              2080.0
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 615.7522,
+        "lateral_candidates": [],
+        "combined_cover_percent": 98.53,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 130,
+        "top_xyz_bounds_mm": [
+          505.753373126,
+          88.00004360800001,
+          139.9999999,
+          537.753373326,
+          120.000043808,
+          2080.0000001
+        ],
+        "interfaces": [
+          {
+            "mate": 128,
+            "kind": "short body or upright",
+            "area": 606.6985214597735,
+            "contact_percent": 98.53,
+            "bounds_mm": [
+              505.954639099,
+              88.201309581,
+              2078.0,
+              537.5521073525051,
+              119.79877783450513,
+              2080.0
+            ]
+          }
+        ],
+        "same_body_percent": 0.0,
+        "interior_mm2": 615.7522,
+        "lateral_candidates": [],
+        "combined_cover_percent": 98.53,
+        "kind": "upright top with measured bore"
+      }
+    ]
+  },
+  {
+    "sha256": "07de1af93a55d2742f3df940ff304dd7154f009dd929bec8ab8d0af0066f8e76",
+    "solids": 148,
+    "surveyed_vertical_bodies": 23,
+    "tops": [
+      {
+        "upright": 18,
+        "top_xyz_bounds_mm": [
+          880.0,
+          0.0,
+          5.0,
+          900.0,
+          20.000000000000004,
+          1088.5
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 19,
+        "top_xyz_bounds_mm": [
+          880.0,
+          350.0,
+          5.0,
+          900.0,
+          370.0,
+          3750.0
+        ],
+        "interfaces": [
+          {
+            "mate": 38,
+            "kind": "short body or upright",
+            "area": 231.01227644975063,
+            "contact_percent": 79.935,
+            "bounds_mm": [
+              881.7727586635,
+              350.5,
+              3728.0,
+              898.2272413365,
+              369.5,
+              3758.0
+            ]
+          },
+          {
+            "mate": 39,
+            "kind": "short body or upright",
+            "area": 152.47246011000544,
+            "contact_percent": 52.759,
+            "bounds_mm": [
+              881.7727586635,
+              350.5,
+              3742.0,
+              898.2272413365,
+              369.5,
+              3750.0
+            ]
+          }
+        ],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 79.935,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 20,
+        "top_xyz_bounds_mm": [
+          880.0,
+          580.0,
+          5.0,
+          900.0,
+          600.0,
+          3750.0
+        ],
+        "interfaces": [
+          {
+            "mate": 34,
+            "kind": "short body or upright",
+            "area": 152.47246011000544,
+            "contact_percent": 52.759,
+            "bounds_mm": [
+              881.7727586635,
+              580.5,
+              3742.0,
+              898.2272413365,
+              599.5,
+              3750.0
+            ]
+          },
+          {
+            "mate": 35,
+            "kind": "short body or upright",
+            "area": 231.01227644975063,
+            "contact_percent": 79.935,
+            "bounds_mm": [
+              881.7727586635,
+              580.5,
+              3728.0,
+              898.2272413365,
+              599.5,
+              3758.0
+            ]
+          }
+        ],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 79.935,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 21,
+        "top_xyz_bounds_mm": [
+          0.0,
+          580.0,
+          5.0,
+          20.0,
+          600.0,
+          3750.0
+        ],
+        "interfaces": [
+          {
+            "mate": 31,
+            "kind": "short body or upright",
+            "area": 152.47246011000516,
+            "contact_percent": 52.759,
+            "bounds_mm": [
+              1.7727586634999994,
+              580.5,
+              3742.0,
+              18.2272413365,
+              599.5,
+              3750.0
+            ]
+          },
+          {
+            "mate": 32,
+            "kind": "short body or upright",
+            "area": 231.01227644975,
+            "contact_percent": 79.935,
+            "bounds_mm": [
+              1.7727586634999994,
+              580.5,
+              3728.0,
+              18.2272413365,
+              599.5,
+              3758.0
+            ]
+          }
+        ],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 79.935,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 22,
+        "top_xyz_bounds_mm": [
+          0.0,
+          0.0,
+          5.0,
+          20.0,
+          20.0,
+          3750.0
+        ],
+        "interfaces": [
+          {
+            "mate": 28,
+            "kind": "short body or upright",
+            "area": 152.47246011000516,
+            "contact_percent": 52.759,
+            "bounds_mm": [
+              1.7727586634999994,
+              0.5,
+              3742.0,
+              18.2272413365,
+              19.5,
+              3750.0
+            ]
+          },
+          {
+            "mate": 29,
+            "kind": "short body or upright",
+            "area": 231.01227644975,
+            "contact_percent": 79.935,
+            "bounds_mm": [
+              1.7727586634999994,
+              0.5,
+              3728.0,
+              18.2272413365,
+              19.5,
+              3758.0
+            ]
+          }
+        ],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 79.935,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 60,
+        "top_xyz_bounds_mm": [
+          3212.5,
+          152.5,
+          2150.0,
+          3227.5,
+          167.5,
+          2250.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 61,
+        "top_xyz_bounds_mm": [
+          2002.5,
+          152.5,
+          2150.0,
+          2017.5,
+          167.5,
+          2250.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 62,
+        "top_xyz_bounds_mm": [
+          2607.5,
+          152.5,
+          2150.0,
+          2622.5,
+          167.5,
+          2250.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 63,
+        "top_xyz_bounds_mm": [
+          3212.5,
+          582.5,
+          2150.0,
+          3227.5,
+          597.5,
+          2250.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 64,
+        "top_xyz_bounds_mm": [
+          2002.5,
+          582.5,
+          2150.0,
+          2017.5,
+          597.5,
+          2250.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 65,
+        "top_xyz_bounds_mm": [
+          2607.5,
+          582.5,
+          2150.0,
+          2622.5,
+          597.5,
+          2250.0
+        ],
+        "interfaces": [],
+        "kind": "no closed interior contour at surveyed heights; section unresolved"
+      },
+      {
+        "upright": 105,
+        "top_xyz_bounds_mm": [
+          3210.0,
+          150.0,
+          2201.0,
+          3230.0,
+          170.0,
+          3550.0
+        ],
+        "interfaces": [
+          {
+            "mate": 86,
+            "kind": "short body or upright",
+            "area": 152.47246011001158,
+            "contact_percent": 52.759,
+            "bounds_mm": [
+              3211.7727586635,
+              150.5,
+              3542.0,
+              3228.2272413365,
+              169.5,
+              3550.0
+            ]
+          },
+          {
+            "mate": 89,
+            "kind": "short body or upright",
+            "area": 231.01227644975455,
+            "contact_percent": 79.935,
+            "bounds_mm": [
+              3211.7727586635,
+              150.5,
+              3528.0,
+              3228.2272413365,
+              169.5,
+              3558.0
+            ]
+          }
+        ],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 79.935,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 106,
+        "top_xyz_bounds_mm": [
+          2000.0,
+          580.0,
+          2201.0,
+          2020.0,
+          600.0,
+          3770.0
+        ],
+        "interfaces": [],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 0.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 107,
+        "top_xyz_bounds_mm": [
+          3210.0,
+          580.0,
+          2201.0,
+          3230.0,
+          600.0,
+          3770.0
+        ],
+        "interfaces": [],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 0.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 108,
+        "top_xyz_bounds_mm": [
+          2605.0,
+          150.0,
+          2201.0,
+          2625.0,
+          170.0,
+          3550.0
+        ],
+        "interfaces": [
+          {
+            "mate": 87,
+            "kind": "short body or upright",
+            "area": 152.47246011001158,
+            "contact_percent": 52.759,
+            "bounds_mm": [
+              2606.7727586635,
+              150.5,
+              3542.0,
+              2623.2272413365,
+              169.5,
+              3550.0
+            ]
+          },
+          {
+            "mate": 90,
+            "kind": "short body or upright",
+            "area": 231.01227644975455,
+            "contact_percent": 79.935,
+            "bounds_mm": [
+              2606.7727586635,
+              150.5,
+              3528.0,
+              2623.2272413365,
+              169.5,
+              3558.0
+            ]
+          }
+        ],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 79.935,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 109,
+        "top_xyz_bounds_mm": [
+          2605.0,
+          580.0,
+          2201.0,
+          2625.0,
+          600.0,
+          3770.0
+        ],
+        "interfaces": [],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 0.0,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 110,
+        "top_xyz_bounds_mm": [
+          2000.0,
+          150.0,
+          2201.0,
+          2020.0,
+          170.0,
+          3550.0
+        ],
+        "interfaces": [
+          {
+            "mate": 88,
+            "kind": "short body or upright",
+            "area": 152.47246011000192,
+            "contact_percent": 52.759,
+            "bounds_mm": [
+              2001.7727586635,
+              150.5,
+              3542.0,
+              2018.2272413365,
+              169.5,
+              3550.0
+            ]
+          },
+          {
+            "mate": 91,
+            "kind": "short body or upright",
+            "area": 231.0122764497467,
+            "contact_percent": 79.935,
+            "bounds_mm": [
+              2001.7727586635,
+              150.5,
+              3528.0,
+              2018.2272413365,
+              169.5,
+              3558.0
+            ]
+          }
+        ],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [],
+        "combined_cover_percent": 79.935,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 143,
+        "top_xyz_bounds_mm": [
+          3210.0,
+          580.0,
+          5.0,
+          3230.0,
+          600.0,
+          2200.0
+        ],
+        "interfaces": [
+          {
+            "mate": 63,
+            "kind": "short body or upright",
+            "area": 225.0,
+            "contact_percent": 77.855,
+            "bounds_mm": [
+              3212.5,
+              582.5,
+              2150.0,
+              3227.5,
+              597.5,
+              2250.0
+            ]
+          }
+        ],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [
+          {
+            "mate": 122,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              3210.0,
+              170.0,
+              2180.0,
+              3230.0,
+              580.0,
+              2200.0
+            ]
+          },
+          {
+            "mate": 140,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2020.0,
+              580.0,
+              2180.0,
+              3210.0,
+              600.0,
+              2200.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 77.855,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 144,
+        "top_xyz_bounds_mm": [
+          2605.0,
+          580.0,
+          5.0,
+          2625.0,
+          600.0,
+          2180.0
+        ],
+        "interfaces": [
+          {
+            "mate": 65,
+            "kind": "short body or upright",
+            "area": 225.0,
+            "contact_percent": 77.855,
+            "bounds_mm": [
+              2607.5,
+              582.5,
+              2150.0,
+              2622.5,
+              597.5,
+              2250.0
+            ]
+          },
+          {
+            "mate": 140,
+            "kind": "horizontal member",
+            "area": 57.96000000000208,
+            "contact_percent": 20.055,
+            "bounds_mm": [
+              2020.0,
+              580.0,
+              2180.0,
+              3210.0,
+              600.0,
+              2200.0
+            ]
+          }
+        ],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [
+          {
+            "mate": 121,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2605.0,
+              170.0,
+              2180.0,
+              2625.0,
+              580.0,
+              2200.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 97.91,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 145,
+        "top_xyz_bounds_mm": [
+          2000.0,
+          580.0,
+          5.0,
+          2020.0,
+          600.0,
+          2200.0
+        ],
+        "interfaces": [
+          {
+            "mate": 64,
+            "kind": "short body or upright",
+            "area": 225.0,
+            "contact_percent": 77.855,
+            "bounds_mm": [
+              2002.5,
+              582.5,
+              2150.0,
+              2017.5,
+              597.5,
+              2250.0
+            ]
+          }
+        ],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [
+          {
+            "mate": 123,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2000.0,
+              170.0,
+              2180.0,
+              2020.0,
+              580.0,
+              2200.0
+            ]
+          },
+          {
+            "mate": 140,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2020.0,
+              580.0,
+              2180.0,
+              3210.0,
+              600.0,
+              2200.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 77.855,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 146,
+        "top_xyz_bounds_mm": [
+          3210.0,
+          150.0,
+          5.0,
+          3230.0,
+          170.0,
+          2200.0
+        ],
+        "interfaces": [
+          {
+            "mate": 60,
+            "kind": "short body or upright",
+            "area": 225.0,
+            "contact_percent": 77.855,
+            "bounds_mm": [
+              3212.5,
+              152.5,
+              2150.0,
+              3227.5,
+              167.5,
+              2250.0
+            ]
+          }
+        ],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [
+          {
+            "mate": 122,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              3210.0,
+              170.0,
+              2180.0,
+              3230.0,
+              580.0,
+              2200.0
+            ]
+          },
+          {
+            "mate": 139,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2020.0,
+              150.0,
+              2180.0,
+              3210.0,
+              170.0,
+              2200.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 77.855,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 147,
+        "top_xyz_bounds_mm": [
+          2605.0,
+          150.0,
+          5.0,
+          2625.0,
+          170.0,
+          2180.0
+        ],
+        "interfaces": [
+          {
+            "mate": 62,
+            "kind": "short body or upright",
+            "area": 225.0,
+            "contact_percent": 77.855,
+            "bounds_mm": [
+              2607.5,
+              152.5,
+              2150.0,
+              2622.5,
+              167.5,
+              2250.0
+            ]
+          },
+          {
+            "mate": 139,
+            "kind": "horizontal member",
+            "area": 57.960000000002935,
+            "contact_percent": 20.055,
+            "bounds_mm": [
+              2020.0,
+              150.0,
+              2180.0,
+              3210.0,
+              170.0,
+              2200.0
+            ]
+          }
+        ],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [
+          {
+            "mate": 121,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2605.0,
+              170.0,
+              2180.0,
+              2625.0,
+              580.0,
+              2200.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 97.91,
+        "kind": "upright top with measured bore"
+      },
+      {
+        "upright": 148,
+        "top_xyz_bounds_mm": [
+          2000.0,
+          150.0,
+          5.0,
+          2020.0,
+          170.0,
+          2200.0
+        ],
+        "interfaces": [
+          {
+            "mate": 61,
+            "kind": "short body or upright",
+            "area": 225.0,
+            "contact_percent": 77.855,
+            "bounds_mm": [
+              2002.5,
+              152.5,
+              2150.0,
+              2017.5,
+              167.5,
+              2250.0
+            ]
+          }
+        ],
+        "interior_mm2": 289.0,
+        "lateral_candidates": [
+          {
+            "mate": 123,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2000.0,
+              170.0,
+              2180.0,
+              2020.0,
+              580.0,
+              2200.0
+            ]
+          },
+          {
+            "mate": 139,
+            "kind": "horizontal member",
+            "area": 0.0,
+            "contact_percent": 0.0,
+            "bounds_mm": [
+              2020.0,
+              150.0,
+              2180.0,
+              3210.0,
+              170.0,
+              2200.0
+            ]
+          }
+        ],
+        "combined_cover_percent": 77.855,
+        "kind": "upright top with measured bore"
+      }
+    ]
+  }
+]

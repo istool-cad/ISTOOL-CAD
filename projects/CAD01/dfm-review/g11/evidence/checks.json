@@ -1,0 +1,1979 @@
+{
+  "status": "REVIEW candidate, R02 baseline absent",
+  "step_roundtrip": "PASS",
+  "bodies": 420,
+  "modified_bodies": 216,
+  "modified_holes": 0,
+  "new_collisions": 0,
+  "dae": {
+    "check": "PASS XML hierarchy, part geometry references, indices and world bounds",
+    "model_units": "millimeter",
+    "Z_up": true,
+    "parts": 420,
+    "groups": 6,
+    "triangles": 173488,
+    "SketchUp_GUI_import": "not tested"
+  },
+  "ears": [
+    {
+      "ear": "A/SupportShelf00_front_left",
+      "host": "A/T033",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf00_front_right",
+      "host": "A/T033",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf00_rear_left",
+      "host": "A/T034",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf00_rear_right",
+      "host": "A/T034",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf01_front_left",
+      "host": "A/T016",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf01_front_right",
+      "host": "A/T016",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf01_rear_left",
+      "host": "A/T017",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf01_rear_right",
+      "host": "A/T017",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf08_front_left",
+      "host": "A/T014",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf08_front_right",
+      "host": "A/T014",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf08_rear_left",
+      "host": "A/T015",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf08_rear_right",
+      "host": "A/T015",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf14_front_left",
+      "host": "A/T031",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf14_front_right",
+      "host": "A/T031",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf14_rear_left",
+      "host": "A/T032",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf14_rear_right",
+      "host": "A/T032",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf19_front_left",
+      "host": "A/T029",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf19_front_right",
+      "host": "A/T029",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf19_rear_left",
+      "host": "A/T030",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf19_rear_right",
+      "host": "A/T030",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf20_front_left",
+      "host": "A/T012",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf20_front_right",
+      "host": "A/T012",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf20_rear_left",
+      "host": "A/T013",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf20_rear_right",
+      "host": "A/T013",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf24_front_left",
+      "host": "A/T010",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf24_front_right",
+      "host": "A/T010",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf24_rear_left",
+      "host": "A/T011",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf24_rear_right",
+      "host": "A/T011",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf29_front_left",
+      "host": "A/T027",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf29_front_right",
+      "host": "A/T027",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf29_rear_left",
+      "host": "A/T028",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf29_rear_right",
+      "host": "A/T028",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf36_front_left",
+      "host": "A/T008",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf36_front_right",
+      "host": "A/T008",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf36_rear_left",
+      "host": "A/T009",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf36_rear_right",
+      "host": "A/T009",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf37_front_left",
+      "host": "A/T025",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf37_front_right",
+      "host": "A/T025",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf37_rear_left",
+      "host": "A/T026",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf37_rear_right",
+      "host": "A/T026",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf00_front_center",
+      "host": "A/T033",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf00_rear_center",
+      "host": "A/T034",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf14_front_center",
+      "host": "A/T031",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf14_rear_center",
+      "host": "A/T032",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf19_front_center",
+      "host": "A/T029",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf19_rear_center",
+      "host": "A/T030",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf29_front_center",
+      "host": "A/T027",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf29_rear_center",
+      "host": "A/T028",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf37_front_center",
+      "host": "A/T025",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "A/SupportShelf37_rear_center",
+      "host": "A/T026",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf02_front_right",
+      "host": "B/T052",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf02_rear_right",
+      "host": "B/T053",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf03_front_left",
+      "host": "B/T066",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf03_front_right",
+      "host": "B/T066",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf03_rear_left",
+      "host": "B/T067",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf03_rear_right",
+      "host": "B/T067",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf04_front_left",
+      "host": "B/T083",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf04_front_right",
+      "host": "B/T083",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf04_rear_left",
+      "host": "B/T084",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf04_rear_right",
+      "host": "B/T084",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf10_front_left",
+      "host": "B/T064",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf10_front_right",
+      "host": "B/T064",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf10_rear_left",
+      "host": "B/T065",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf10_rear_right",
+      "host": "B/T065",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf13_front_right",
+      "host": "B/T050",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf13_rear_right",
+      "host": "B/T051",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf15_front_left",
+      "host": "B/T081",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf15_front_right",
+      "host": "B/T081",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf15_rear_left",
+      "host": "B/T082",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf15_rear_right",
+      "host": "B/T082",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf16_front_right",
+      "host": "B/T048",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf16_rear_right",
+      "host": "B/T049",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf17_front_right",
+      "host": "B/T046",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf17_rear_right",
+      "host": "B/T047",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf18_front_left",
+      "host": "B/T079",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf18_front_right",
+      "host": "B/T079",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf18_rear_left",
+      "host": "B/T080",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf18_rear_right",
+      "host": "B/T080",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf22_front_left",
+      "host": "B/T062",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf22_front_right",
+      "host": "B/T062",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf22_rear_left",
+      "host": "B/T063",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf22_rear_right",
+      "host": "B/T063",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf25_front_right",
+      "host": "B/T044",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf25_rear_right",
+      "host": "B/T045",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf28_front_left",
+      "host": "B/T077",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf28_front_right",
+      "host": "B/T077",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf28_rear_left",
+      "host": "B/T078",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf28_rear_right",
+      "host": "B/T078",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf30_front_left",
+      "host": "B/T060",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf30_front_right",
+      "host": "B/T060",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf30_rear_left",
+      "host": "B/T061",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf30_rear_right",
+      "host": "B/T061",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf31_front_right",
+      "host": "B/T042",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf31_rear_right",
+      "host": "B/T043",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf33_front_left",
+      "host": "B/T075",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf33_front_right",
+      "host": "B/T075",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf33_rear_left",
+      "host": "B/T076",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "B/SupportShelf33_rear_right",
+      "host": "B/T076",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf05_front_left",
+      "host": "C/T115",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf05_front_right",
+      "host": "C/T115",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf05_rear_left",
+      "host": "C/T116",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf05_rear_right",
+      "host": "C/T116",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf06_front_left",
+      "host": "C/T129",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf06_front_right",
+      "host": "C/T129",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf06_rear_left",
+      "host": "C/T130",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf06_rear_right",
+      "host": "C/T130",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf07_front_right",
+      "host": "C/T100",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf07_rear_right",
+      "host": "C/T101",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf09_front_left",
+      "host": "C/T127",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf09_front_right",
+      "host": "C/T127",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf09_rear_left",
+      "host": "C/T128",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf09_rear_right",
+      "host": "C/T128",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf11_front_right",
+      "host": "C/T098",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf11_rear_right",
+      "host": "C/T099",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf12_front_left",
+      "host": "C/T113",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf12_front_right",
+      "host": "C/T113",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf12_rear_left",
+      "host": "C/T114",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf12_rear_right",
+      "host": "C/T114",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf21_front_right",
+      "host": "C/T096",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf21_rear_right",
+      "host": "C/T097",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf23_front_left",
+      "host": "C/T125",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf23_front_right",
+      "host": "C/T125",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf23_rear_left",
+      "host": "C/T126",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf23_rear_right",
+      "host": "C/T126",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf26_front_right",
+      "host": "C/T094",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf26_rear_right",
+      "host": "C/T095",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf27_front_left",
+      "host": "C/T111",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf27_front_right",
+      "host": "C/T111",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf27_rear_left",
+      "host": "C/T112",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf27_rear_right",
+      "host": "C/T112",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf32_front_right",
+      "host": "C/T092",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf32_rear_right",
+      "host": "C/T093",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf34_front_left",
+      "host": "C/T123",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf34_front_right",
+      "host": "C/T123",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf34_rear_left",
+      "host": "C/T124",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf34_rear_right",
+      "host": "C/T124",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf35_front_left",
+      "host": "C/T109",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf35_front_right",
+      "host": "C/T109",
+      "shoulder_plane_y_mm": 2.0,
+      "far_face_y_mm": 0.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf35_rear_left",
+      "host": "C/T110",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    },
+    {
+      "ear": "C/SupportShelf35_rear_right",
+      "host": "C/T110",
+      "shoulder_plane_y_mm": 548.0,
+      "far_face_y_mm": 550.0,
+      "tongue_width_mm": 17.0,
+      "shoulder_width_each_mm": 1.5,
+      "effective_nominal_stop_area_mm2": 5.2,
+      "far_window_mm": [
+        17.4,
+        2.2
+      ],
+      "overtravel_0_1_mm_interference_mm3": 0.52
+    }
+  ]
+}

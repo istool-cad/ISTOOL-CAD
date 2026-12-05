@@ -1,0 +1,25 @@
+{
+  "status": "REVIEW pilot, prior R02 unavailable",
+  "top_pilot_changed_parts": [
+    "A/T021",
+    "A/T016"
+  ],
+  "other_top_interfaces": [
+    "A/T033",
+    "A/T024"
+  ],
+  "bore_covered_mm2": 676,
+  "post_bottom_open_area_mm2": 676,
+  "roundtrip": "PASS",
+  "bodies": 420,
+  "new_collisions": 0,
+  "dae": {
+    "check": "PASS XML hierarchy, part geometry references, indices and world bounds",
+    "model_units": "millimeter",
+    "Z_up": true,
+    "parts": 420,
+    "groups": 6,
+    "triangles": 173488,
+    "SketchUp_GUI_import": "not tested"
+  }
+}
