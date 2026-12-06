@@ -1,0 +1,139 @@
+family,part,affected_part,verification_required,status
+M2,A/SupportShelf00_front_center,A/T033,Preserved whole solid and own interface,confirmed
+M2,A/SupportShelf00_rear_center,A/T034,Preserved whole solid and own interface,confirmed
+M2,A/SupportShelf14_front_center,A/T031,Preserved whole solid and own interface,confirmed
+M2,A/SupportShelf14_rear_center,A/T032,Preserved whole solid and own interface,confirmed
+M2,A/SupportShelf19_front_center,A/T029,Preserved whole solid and own interface,confirmed
+M2,A/SupportShelf19_rear_center,A/T030,Preserved whole solid and own interface,confirmed
+M2,A/SupportShelf29_front_center,A/T027,Preserved whole solid and own interface,confirmed
+M2,A/SupportShelf29_rear_center,A/T028,Preserved whole solid and own interface,confirmed
+M2,A/SupportShelf37_front_center,A/T025,Preserved whole solid and own interface,confirmed
+M2,A/SupportShelf37_rear_center,A/T026,Preserved whole solid and own interface,confirmed
+shelf tab,B/SupportShelf02_front_left | B/T052,,verify local passage before cutting,open
+shelf tab,B/SupportShelf02_rear_left | B/T053,,verify local passage before cutting,open
+shelf tab,B/SupportShelf13_front_left | B/T050,,verify local passage before cutting,open
+shelf tab,B/SupportShelf13_rear_left | B/T051,,verify local passage before cutting,open
+shelf tab,B/SupportShelf16_front_left | B/T048,,verify local passage before cutting,open
+shelf tab,B/SupportShelf16_rear_left | B/T049,,verify local passage before cutting,open
+shelf tab,B/SupportShelf17_front_left | B/T046,,verify local passage before cutting,open
+shelf tab,B/SupportShelf17_rear_left | B/T047,,verify local passage before cutting,open
+shelf tab,B/SupportShelf25_front_left | B/T044,,verify local passage before cutting,open
+shelf tab,B/SupportShelf25_rear_left | B/T045,,verify local passage before cutting,open
+shelf tab,B/SupportShelf31_front_left | B/T042,,verify local passage before cutting,open
+shelf tab,B/SupportShelf31_rear_left | B/T043,,verify local passage before cutting,open
+shelf tab,C/SupportShelf07_front_left | C/T100,,verify local passage before cutting,open
+shelf tab,C/SupportShelf07_rear_left | C/T101,,verify local passage before cutting,open
+shelf tab,C/SupportShelf11_front_left | C/T098,,verify local passage before cutting,open
+shelf tab,C/SupportShelf11_rear_left | C/T099,,verify local passage before cutting,open
+shelf tab,C/SupportShelf21_front_left | C/T096,,verify local passage before cutting,open
+shelf tab,C/SupportShelf21_rear_left | C/T097,,verify local passage before cutting,open
+shelf tab,C/SupportShelf26_front_left | C/T094,,verify local passage before cutting,open
+shelf tab,C/SupportShelf26_rear_left | C/T095,,verify local passage before cutting,open
+shelf tab,C/SupportShelf32_front_left | C/T092,,verify local passage before cutting,open
+shelf tab,C/SupportShelf32_rear_left | C/T093,,verify local passage before cutting,open
+T joint end tier,A/insert_T038_T052 | A/T038 | B/T052 | A/spacer_T038_T052,,coupon and load check before introducing a second post window,open
+T joint end tier,A/insert_T038_T042 | A/T038 | B/T042 | A/spacer_T038_T042,,coupon and load check before introducing a second post window,open
+T joint end tier,A/insert_T039_T053 | A/T039 | B/T053 | A/spacer_T039_T053,,coupon and load check before introducing a second post window,open
+T joint end tier,A/insert_T039_T043 | A/T039 | B/T043 | A/spacer_T039_T043,,coupon and load check before introducing a second post window,open
+T joint end tier,B/insert_T088_T100 | B/T088 | C/T100 | B/spacer_T088_T100,,coupon and load check before introducing a second post window,open
+T joint end tier,B/insert_T088_T092 | B/T088 | C/T092 | B/spacer_T088_T092,,coupon and load check before introducing a second post window,open
+T joint end tier,B/insert_T089_T101 | B/T089 | C/T101 | B/spacer_T089_T101,,coupon and load check before introducing a second post window,open
+T joint end tier,B/insert_T089_T093 | B/T089 | C/T093 | B/spacer_T089_T093,,coupon and load check before introducing a second post window,open
+transverse tube,A/T001,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,A/T007,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,A/T018,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,A/T024,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,A/T035,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,A/T041,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,B/T054,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,B/T059,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,B/T068,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,B/T074,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,B/T085,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,B/T091,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,C/T102,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,C/T108,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,C/T117,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,C/T122,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,C/T131,,keep post terminal ligaments around foot and ceiling zones,open
+transverse tube,C/T136,,keep post terminal ligaments around foot and ceiling zones,open
+vertical panel fixing,A/T013 | Panels/group_38,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T013 | Panels/group_38,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T015 | Panels/group_38,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T015 | Panels/group_38,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T028 | Panels/group_48,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T028 | Panels/group_48,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T030 | Panels/group_48,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T030 | Panels/group_48,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T030 | Panels/group_39,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T030 | Panels/group_39,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T032 | Panels/group_39,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T032 | Panels/group_39,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T032 | Panels/group_47,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T032 | Panels/group_47,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T034 | Panels/group_47,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T034 | Panels/group_47,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T035 | Panels/group_52,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T035 | Panels/group_52,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T036 | Panels/group_52,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T036 | Panels/group_52,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T036 | Panels/group_51,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T036 | Panels/group_51,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T037 | Panels/group_51,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T037 | Panels/group_51,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T037 | Panels/group_50,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T037 | Panels/group_50,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T040 | Panels/group_50,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,A/T040 | Panels/group_50,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T054 | Panels/group_53,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T054 | Panels/group_53,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T055 | Panels/group_53,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T055 | Panels/group_53,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T055 | Panels/group_49,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T055 | Panels/group_49,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T058 | Panels/group_49,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T058 | Panels/group_49,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T063 | Panels/group_44,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T063 | Panels/group_44,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T065 | Panels/group_44,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T065 | Panels/group_44,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T080 | Panels/group_40,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T080 | Panels/group_40,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T082 | Panels/group_40,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,B/T082 | Panels/group_40,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T095 | Panels/group_45,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T095 | Panels/group_45,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T097 | Panels/group_45,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T097 | Panels/group_45,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T097 | Panels/group_41,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T097 | Panels/group_41,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T099 | Panels/group_41,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T099 | Panels/group_41,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T099 | Panels/group_46,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T099 | Panels/group_46,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T101 | Panels/group_46,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T101 | Panels/group_46,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T112 | Panels/group_42,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T112 | Panels/group_42,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T114 | Panels/group_42,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T114 | Panels/group_42,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T126 | Panels/group_43,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T126 | Panels/group_43,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T128 | Panels/group_43,,"confirm hardware thread, wood edge embedment and insertion order",open
+vertical panel fixing,C/T128 | Panels/group_43,,"confirm hardware thread, wood edge embedment and insertion order",open
+weld access,A/insert_T038_T050,A/T031,weld and dress before obstructing rail; validate actual tooling,open
+weld access,A/insert_T038_T046,A/T029,weld and dress before obstructing rail; validate actual tooling,open
+weld access,A/insert_T038_T044,A/T027,weld and dress before obstructing rail; validate actual tooling,open
+weld access,A/insert_T039_T051,A/T032,weld and dress before obstructing rail; validate actual tooling,open
+weld access,A/insert_T039_T047,A/T030,weld and dress before obstructing rail; validate actual tooling,open
+weld access,A/insert_T039_T045,A/T028,weld and dress before obstructing rail; validate actual tooling,open
+weld access,B/insert_T088_T098,B/T081,weld and dress before obstructing rail; validate actual tooling,open
+weld access,B/insert_T088_T096,B/T079,weld and dress before obstructing rail; validate actual tooling,open
+weld access,B/insert_T088_T094,B/T077,weld and dress before obstructing rail; validate actual tooling,open
+weld access,B/insert_T089_T099,B/T082,weld and dress before obstructing rail; validate actual tooling,open
+weld access,B/insert_T089_T097,B/T080,weld and dress before obstructing rail; validate actual tooling,open
+weld access,B/insert_T089_T095,B/T078,weld and dress before obstructing rail; validate actual tooling,open
+ceiling,T137–T142,,"verify anchors, six heights, stop and overlap",open
+logistics,A/B/C,,"both doors, lift and paint hanging",open
+top pilot,A/T021 | A/T016,,"strength, weld and coating ventilation",open
+R02 coupons,"ears, transverse and middle inserts",,"validate process, local radii, kerf, steel batch, coating and openings",open

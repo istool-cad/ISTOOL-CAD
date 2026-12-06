@@ -1,0 +1,421 @@
+id,qty,profile_status,xmin,ymin,zmin,xmax,ymax,zmax,volume_mm3
+A/insert_T038_T052,1,20x20x2 nominal tube; grade unverified,1728.0,5.0,2005.0,1850.0,25.0,2025.0,17296.28365
+A/spacer_T038_T052,1,baseline accessory; grade unverified,1730.0,25.0,2003.0,1850.0,28.0,2027.0,7579.71248
+A/insert_T038_T050,1,20x20x2 nominal tube; grade unverified,1700.0,5.0,1605.0,1850.0,25.0,1625.0,21328.28365
+A/spacer_T038_T050,1,baseline accessory; grade unverified,1730.0,25.0,1603.0,1850.0,28.0,1627.0,7579.71248
+A/insert_T038_T048,1,20x20x2 nominal tube; grade unverified,1700.0,5.0,1205.0,1850.0,25.0,1225.0,21328.28365
+A/spacer_T038_T048,1,baseline accessory; grade unverified,1730.0,25.0,1203.0,1850.0,28.0,1227.0,7579.71248
+A/insert_T038_T046,1,20x20x2 nominal tube; grade unverified,1700.0,5.0,805.0,1850.0,25.0,825.0,21328.28365
+A/spacer_T038_T046,1,baseline accessory; grade unverified,1730.0,25.0,803.0,1850.0,28.0,827.0,7579.71248
+A/insert_T038_T044,1,20x20x2 nominal tube; grade unverified,1700.0,5.0,405.0,1850.0,25.0,425.0,21328.28365
+A/spacer_T038_T044,1,baseline accessory; grade unverified,1730.0,25.0,403.0,1850.0,28.0,427.0,7579.71248
+A/insert_T038_T042,1,20x20x2 nominal tube; grade unverified,1728.0,5.0,5.0,1850.0,25.0,25.0,17296.28365
+A/spacer_T038_T042,1,baseline accessory; grade unverified,1730.0,25.0,3.0,1850.0,28.0,27.0,7579.71248
+A/insert_T039_T053,1,20x20x2 nominal tube; grade unverified,1728.0,525.0,2005.0,1850.0,545.0,2025.0,17296.28365
+A/spacer_T039_T053,1,baseline accessory; grade unverified,1730.0,522.0,2003.0,1850.0,525.0,2027.0,7579.71248
+A/insert_T039_T051,1,20x20x2 nominal tube; grade unverified,1700.0,525.0,1605.0,1850.0,545.0,1625.0,21328.28365
+A/spacer_T039_T051,1,baseline accessory; grade unverified,1730.0,522.0,1603.0,1850.0,525.0,1627.0,7579.71248
+A/insert_T039_T049,1,20x20x2 nominal tube; grade unverified,1700.0,525.0,1205.0,1850.0,545.0,1225.0,21328.28365
+A/spacer_T039_T049,1,baseline accessory; grade unverified,1730.0,522.0,1203.0,1850.0,525.0,1227.0,7579.71248
+A/insert_T039_T047,1,20x20x2 nominal tube; grade unverified,1700.0,525.0,805.0,1850.0,545.0,825.0,21328.28365
+A/spacer_T039_T047,1,baseline accessory; grade unverified,1730.0,522.0,803.0,1850.0,525.0,827.0,7579.71248
+A/insert_T039_T045,1,20x20x2 nominal tube; grade unverified,1700.0,525.0,405.0,1850.0,545.0,425.0,21328.28365
+A/spacer_T039_T045,1,baseline accessory; grade unverified,1730.0,522.0,403.0,1850.0,525.0,427.0,7579.71248
+A/insert_T039_T043,1,20x20x2 nominal tube; grade unverified,1728.0,525.0,5.0,1850.0,545.0,25.0,17296.28365
+A/spacer_T039_T043,1,baseline accessory; grade unverified,1730.0,522.0,3.0,1850.0,525.0,27.0,7579.71248
+A/T001,1,30x30x2 structural tube; grade unverified,0.0,30.0,0.0,30.0,520.0,30.0,109760.0
+A/T002,1,30x30x2 structural tube; grade unverified,0.0,28.0,400.0,30.0,522.0,430.0,109918.76389
+A/T003,1,30x30x2 structural tube; grade unverified,0.0,28.0,800.0,30.0,522.0,830.0,109918.76389
+A/T004,1,30x30x2 structural tube; grade unverified,0.0,0.0,0.0,30.0,30.0,2030.0,454406.62558
+A/T005,1,30x30x2 structural tube; grade unverified,0.0,520.0,0.0,30.0,550.0,2030.0,454406.62558
+A/T006,1,30x30x2 structural tube; grade unverified,0.0,28.0,1600.0,30.0,522.0,1630.0,109918.76389
+A/T007,1,30x30x2 structural tube; grade unverified,0.0,30.0,2000.0,30.0,520.0,2030.0,109760.0
+A/T008,1,30x30x2 structural tube; grade unverified,30.0,0.0,0.0,425.0,30.0,30.0,88147.36
+A/T009,1,30x30x2 structural tube; grade unverified,30.0,520.0,0.0,425.0,550.0,30.0,88147.36
+A/T010,1,30x30x2 structural tube; grade unverified,30.0,0.0,400.0,425.0,30.0,430.0,88147.36
+A/T011,1,30x30x2 structural tube; grade unverified,30.0,520.0,400.0,425.0,550.0,430.0,88147.36
+A/T012,1,30x30x2 structural tube; grade unverified,30.0,0.0,800.0,425.0,30.0,830.0,88147.36
+A/T013,1,30x30x2 structural tube; grade unverified,30.0,520.0,800.0,425.0,550.0,830.0,87892.891
+A/T014,1,30x30x2 structural tube; grade unverified,30.0,0.0,1600.0,425.0,30.0,1630.0,88147.36
+A/T015,1,30x30x2 structural tube; grade unverified,30.0,520.0,1600.0,425.0,550.0,1630.0,88052.32682
+A/T016,1,30x30x2 structural tube; grade unverified,30.0,0.0,2000.0,455.0,30.0,2030.0,94867.36
+A/T017,1,30x30x2 structural tube; grade unverified,30.0,520.0,2000.0,425.0,550.0,2030.0,88147.36
+A/T018,1,30x30x2 structural tube; grade unverified,425.0,30.0,0.0,455.0,520.0,30.0,109760.0
+A/T019,1,30x30x2 structural tube; grade unverified,425.0,28.0,400.0,455.0,522.0,430.0,109918.76389
+A/T020,1,30x30x2 structural tube; grade unverified,425.0,28.0,800.0,455.0,522.0,830.0,109918.76389
+A/T021,1,30x30x2 structural tube; grade unverified,425.0,0.0,0.0,455.0,30.0,2000.0,447686.62558
+A/T022,1,30x30x2 structural tube; grade unverified,425.0,520.0,0.0,455.0,550.0,2030.0,454406.62558
+A/T023,1,30x30x2 structural tube; grade unverified,425.0,28.0,1600.0,455.0,522.0,1630.0,109918.76389
+A/T024,1,30x30x2 structural tube; grade unverified,425.0,30.0,2000.0,455.0,520.0,2030.0,109760.0
+A/T025,1,30x30x2 structural tube; grade unverified,455.0,0.0,0.0,1700.0,30.0,30.0,278376.5
+A/T026,1,30x30x2 structural tube; grade unverified,455.0,520.0,0.0,1700.0,550.0,30.0,278376.5
+A/T027,1,30x30x2 structural tube; grade unverified,455.0,0.0,400.0,1700.0,30.0,430.0,278376.5
+A/T028,1,30x30x2 structural tube; grade unverified,455.0,520.0,400.0,1700.0,550.0,430.0,278122.031
+A/T029,1,30x30x2 structural tube; grade unverified,455.0,0.0,800.0,1700.0,30.0,830.0,278376.5
+A/T030,1,30x30x2 structural tube; grade unverified,455.0,520.0,800.0,1700.0,550.0,830.0,278026.99782
+A/T031,1,30x30x2 structural tube; grade unverified,455.0,0.0,1600.0,1700.0,30.0,1630.0,278376.5
+A/T032,1,30x30x2 structural tube; grade unverified,455.0,520.0,1600.0,1700.0,550.0,1630.0,278026.99782
+A/T033,1,30x30x2 structural tube; grade unverified,455.0,0.0,2000.0,1700.0,30.0,2030.0,278376.5
+A/T034,1,30x30x2 structural tube; grade unverified,455.0,520.0,2000.0,1700.0,550.0,2030.0,278281.46682
+A/T035,1,30x30x2 structural tube; grade unverified,1700.0,30.0,0.0,1730.0,520.0,30.0,109505.531
+A/T036,1,30x30x2 structural tube; grade unverified,1700.0,28.0,400.0,1730.0,522.0,430.0,109569.26171
+A/T037,1,30x30x2 structural tube; grade unverified,1700.0,28.0,800.0,1730.0,522.0,830.0,109569.26171
+A/T038,1,30x30x2 structural tube; grade unverified,1700.0,0.0,0.0,1730.0,30.0,2030.0,446049.34558
+A/T039,1,30x30x2 structural tube; grade unverified,1700.0,520.0,0.0,1730.0,550.0,2030.0,446049.34558
+A/T040,1,30x30x2 structural tube; grade unverified,1700.0,28.0,1600.0,1730.0,522.0,1630.0,109823.73072
+A/T041,1,30x30x2 structural tube; grade unverified,1700.0,30.0,2000.0,1730.0,520.0,2030.0,109760.0
+A/SupportShelf00_front_left,1,baseline accessory; grade unverified,507.0,0.0,2012.0,527.0,50.0,2014.0,1932.75774
+A/SupportShelf00_front_right,1,baseline accessory; grade unverified,1628.0,0.0,2012.0,1648.0,50.0,2014.0,1932.75774
+A/SupportShelf00_rear_left,1,baseline accessory; grade unverified,507.0,500.0,2012.0,527.0,550.0,2014.0,1932.75774
+A/SupportShelf00_rear_right,1,baseline accessory; grade unverified,1628.0,500.0,2012.0,1648.0,550.0,2014.0,1932.75774
+A/SupportShelf01_front_left,1,baseline accessory; grade unverified,82.0,0.0,2012.0,102.0,50.0,2014.0,1932.75774
+A/SupportShelf01_front_right,1,baseline accessory; grade unverified,353.0,0.0,2012.0,373.0,50.0,2014.0,1932.75774
+A/SupportShelf01_rear_left,1,baseline accessory; grade unverified,82.0,500.0,2012.0,102.0,550.0,2014.0,1932.75774
+A/SupportShelf01_rear_right,1,baseline accessory; grade unverified,353.0,500.0,2012.0,373.0,550.0,2014.0,1932.75774
+A/SupportShelf08_front_left,1,baseline accessory; grade unverified,82.0,0.0,1612.0,102.0,50.0,1614.0,1932.75774
+A/SupportShelf08_front_right,1,baseline accessory; grade unverified,353.0,0.0,1612.0,373.0,50.0,1614.0,1932.75774
+A/SupportShelf08_rear_left,1,baseline accessory; grade unverified,82.0,500.0,1612.0,102.0,550.0,1614.0,1932.75774
+A/SupportShelf08_rear_right,1,baseline accessory; grade unverified,353.0,500.0,1612.0,373.0,550.0,1614.0,1932.75774
+A/SupportShelf14_front_left,1,baseline accessory; grade unverified,507.0,0.0,1612.0,527.0,50.0,1614.0,1932.75774
+A/SupportShelf14_front_right,1,baseline accessory; grade unverified,1628.0,0.0,1612.0,1648.0,50.0,1614.0,1932.75774
+A/SupportShelf14_rear_left,1,baseline accessory; grade unverified,507.0,500.0,1612.0,527.0,550.0,1614.0,1932.75774
+A/SupportShelf14_rear_right,1,baseline accessory; grade unverified,1628.0,500.0,1612.0,1648.0,550.0,1614.0,1932.75774
+A/SupportShelf19_front_left,1,baseline accessory; grade unverified,507.0,0.0,812.0,527.0,50.0,814.0,1932.75774
+A/SupportShelf19_front_right,1,baseline accessory; grade unverified,1628.0,0.0,812.0,1648.0,50.0,814.0,1932.75774
+A/SupportShelf19_rear_left,1,baseline accessory; grade unverified,507.0,500.0,812.0,527.0,550.0,814.0,1932.75774
+A/SupportShelf19_rear_right,1,baseline accessory; grade unverified,1628.0,500.0,812.0,1648.0,550.0,814.0,1932.75774
+A/SupportShelf20_front_left,1,baseline accessory; grade unverified,82.0,0.0,812.0,102.0,50.0,814.0,1932.75774
+A/SupportShelf20_front_right,1,baseline accessory; grade unverified,353.0,0.0,812.0,373.0,50.0,814.0,1932.75774
+A/SupportShelf20_rear_left,1,baseline accessory; grade unverified,82.0,500.0,812.0,102.0,550.0,814.0,1932.75774
+A/SupportShelf20_rear_right,1,baseline accessory; grade unverified,353.0,500.0,812.0,373.0,550.0,814.0,1932.75774
+A/SupportShelf24_front_left,1,baseline accessory; grade unverified,82.0,0.0,412.0,102.0,50.0,414.0,1932.75774
+A/SupportShelf24_front_right,1,baseline accessory; grade unverified,353.0,0.0,412.0,373.0,50.0,414.0,1932.75774
+A/SupportShelf24_rear_left,1,baseline accessory; grade unverified,82.0,500.0,412.0,102.0,550.0,414.0,1932.75774
+A/SupportShelf24_rear_right,1,baseline accessory; grade unverified,353.0,500.0,412.0,373.0,550.0,414.0,1932.75774
+A/SupportShelf29_front_left,1,baseline accessory; grade unverified,507.0,0.0,412.0,527.0,50.0,414.0,1932.75774
+A/SupportShelf29_front_right,1,baseline accessory; grade unverified,1628.0,0.0,412.0,1648.0,50.0,414.0,1932.75774
+A/SupportShelf29_rear_left,1,baseline accessory; grade unverified,507.0,500.0,412.0,527.0,550.0,414.0,1932.75774
+A/SupportShelf29_rear_right,1,baseline accessory; grade unverified,1628.0,500.0,412.0,1648.0,550.0,414.0,1932.75774
+A/SupportShelf36_front_left,1,baseline accessory; grade unverified,82.0,0.0,12.0,102.0,50.0,14.0,1932.75774
+A/SupportShelf36_front_right,1,baseline accessory; grade unverified,353.0,0.0,12.0,373.0,50.0,14.0,1932.75774
+A/SupportShelf36_rear_left,1,baseline accessory; grade unverified,82.0,500.0,12.0,102.0,550.0,14.0,1932.75774
+A/SupportShelf36_rear_right,1,baseline accessory; grade unverified,353.0,500.0,12.0,373.0,550.0,14.0,1932.75774
+A/SupportShelf37_front_left,1,baseline accessory; grade unverified,507.0,0.0,12.0,527.0,50.0,14.0,1932.75774
+A/SupportShelf37_front_right,1,baseline accessory; grade unverified,1628.0,0.0,12.0,1648.0,50.0,14.0,1932.75774
+A/SupportShelf37_rear_left,1,baseline accessory; grade unverified,507.0,500.0,12.0,527.0,550.0,14.0,1932.75774
+A/SupportShelf37_rear_right,1,baseline accessory; grade unverified,1628.0,500.0,12.0,1648.0,550.0,14.0,1932.75774
+A/SupportShelf00_front_center,1,baseline accessory; grade unverified,1067.5,0.0,2012.0,1087.5,50.0,2014.0,1922.48341
+A/SupportShelf00_rear_center,1,baseline accessory; grade unverified,1067.5,500.0,2012.0,1087.5,550.0,2014.0,1922.48341
+A/SupportShelf14_front_center,1,baseline accessory; grade unverified,1067.5,0.0,1612.0,1087.5,50.0,1614.0,1922.48341
+A/SupportShelf14_rear_center,1,baseline accessory; grade unverified,1067.5,500.0,1612.0,1087.5,550.0,1614.0,1922.48341
+A/SupportShelf19_front_center,1,baseline accessory; grade unverified,1067.5,0.0,812.0,1087.5,50.0,814.0,1922.48341
+A/SupportShelf19_rear_center,1,baseline accessory; grade unverified,1067.5,500.0,812.0,1087.5,550.0,814.0,1922.48341
+A/SupportShelf29_front_center,1,baseline accessory; grade unverified,1067.5,0.0,412.0,1087.5,50.0,414.0,1922.48341
+A/SupportShelf29_rear_center,1,baseline accessory; grade unverified,1067.5,500.0,412.0,1087.5,550.0,414.0,1922.48341
+A/SupportShelf37_front_center,1,baseline accessory; grade unverified,1067.5,0.0,12.0,1087.5,50.0,14.0,1922.48341
+A/SupportShelf37_rear_center,1,baseline accessory; grade unverified,1067.5,500.0,12.0,1087.5,550.0,14.0,1922.48341
+B/insert_T088_T100,1,20x20x2 nominal tube; grade unverified,3003.001,5.0,2005.0,3125.0,25.0,2025.0,17296.13965
+B/spacer_T088_T100,1,baseline accessory; grade unverified,3005.0,25.0,2003.0,3125.0,28.0,2027.0,7579.71248
+B/insert_T088_T098,1,20x20x2 nominal tube; grade unverified,2975.0,5.0,1605.0,3125.0,25.0,1625.0,21328.28365
+B/spacer_T088_T098,1,baseline accessory; grade unverified,3005.0,25.0,1603.0,3125.0,28.0,1627.0,7579.71248
+B/insert_T088_T096,1,20x20x2 nominal tube; grade unverified,2975.0,5.0,805.0,3125.0,25.0,825.0,21328.28365
+B/spacer_T088_T096,1,baseline accessory; grade unverified,3005.0,25.0,803.0,3125.0,28.0,827.0,7579.71248
+B/insert_T088_T094,1,20x20x2 nominal tube; grade unverified,2975.0,5.0,405.0,3125.0,25.0,425.0,21328.28365
+B/spacer_T088_T094,1,baseline accessory; grade unverified,3005.0,25.0,403.0,3125.0,28.0,427.0,7579.71248
+B/insert_T088_T092,1,20x20x2 nominal tube; grade unverified,3003.001,5.0,5.0,3125.0,25.0,25.0,17296.13965
+B/spacer_T088_T092,1,baseline accessory; grade unverified,3005.0,25.0,3.0,3125.0,28.0,27.0,7579.71248
+B/insert_T089_T101,1,20x20x2 nominal tube; grade unverified,3003.001,525.0,2005.0,3125.0,545.0,2025.0,17296.13965
+B/spacer_T089_T101,1,baseline accessory; grade unverified,3005.0,522.0,2003.0,3125.0,525.0,2027.0,7579.71248
+B/insert_T089_T099,1,20x20x2 nominal tube; grade unverified,2975.0,525.0,1605.0,3125.0,545.0,1625.0,21328.28365
+B/spacer_T089_T099,1,baseline accessory; grade unverified,3005.0,522.0,1603.0,3125.0,525.0,1627.0,7579.71248
+B/insert_T089_T097,1,20x20x2 nominal tube; grade unverified,2975.0,525.0,805.0,3125.0,545.0,825.0,21328.28365
+B/spacer_T089_T097,1,baseline accessory; grade unverified,3005.0,522.0,803.0,3125.0,525.0,827.0,7579.71248
+B/insert_T089_T095,1,20x20x2 nominal tube; grade unverified,2975.0,525.0,405.0,3125.0,545.0,425.0,21328.28365
+B/spacer_T089_T095,1,baseline accessory; grade unverified,3005.0,522.0,403.0,3125.0,525.0,427.0,7579.71248
+B/insert_T089_T093,1,20x20x2 nominal tube; grade unverified,3003.001,525.0,5.0,3125.0,545.0,25.0,17296.13965
+B/spacer_T089_T093,1,baseline accessory; grade unverified,3005.0,522.0,3.0,3125.0,525.0,27.0,7579.71248
+B/T042,1,30x30x2 structural tube; grade unverified,1730.0,0.0,0.0,2125.0,30.0,30.0,88180.94771
+B/T043,1,30x30x2 structural tube; grade unverified,1730.0,520.0,0.0,2125.0,550.0,30.0,88180.94771
+B/T044,1,30x30x2 structural tube; grade unverified,1730.0,0.0,400.0,2125.0,30.0,430.0,88180.94771
+B/T045,1,30x30x2 structural tube; grade unverified,1730.0,520.0,400.0,2125.0,550.0,430.0,88180.94771
+B/T046,1,30x30x2 structural tube; grade unverified,1730.0,0.0,800.0,2125.0,30.0,830.0,88180.94771
+B/T047,1,30x30x2 structural tube; grade unverified,1730.0,520.0,800.0,2125.0,550.0,830.0,88180.94771
+B/T048,1,30x30x2 structural tube; grade unverified,1730.0,0.0,1200.0,2125.0,30.0,1230.0,88180.94771
+B/T049,1,30x30x2 structural tube; grade unverified,1730.0,520.0,1200.0,2125.0,550.0,1230.0,88180.94771
+B/T050,1,30x30x2 structural tube; grade unverified,1730.0,0.0,1600.0,2125.0,30.0,1630.0,88180.94771
+B/T051,1,30x30x2 structural tube; grade unverified,1730.0,520.0,1600.0,2125.0,550.0,1630.0,88180.94771
+B/T052,1,30x30x2 structural tube; grade unverified,1730.0,0.0,2000.0,2125.0,30.0,2030.0,88180.94771
+B/T053,1,30x30x2 structural tube; grade unverified,1730.0,520.0,2000.0,2125.0,550.0,2030.0,88180.94771
+B/T054,1,30x30x2 structural tube; grade unverified,2125.0,30.0,0.0,2155.0,520.0,30.0,109505.531
+B/T055,1,30x30x2 structural tube; grade unverified,2125.0,28.0,400.0,2155.0,522.0,430.0,109569.26171
+B/T056,1,30x30x2 structural tube; grade unverified,2125.0,0.0,0.0,2155.0,30.0,2030.0,454511.08372
+B/T057,1,30x30x2 structural tube; grade unverified,2125.0,520.0,0.0,2155.0,550.0,2030.0,454511.08372
+B/T058,1,30x30x2 structural tube; grade unverified,2125.0,28.0,1600.0,2155.0,522.0,1630.0,109823.73072
+B/T059,1,30x30x2 structural tube; grade unverified,2125.0,30.0,2000.0,2155.0,520.0,2030.0,109760.0
+B/T060,1,30x30x2 structural tube; grade unverified,2155.0,0.0,0.0,2550.0,30.0,30.0,88147.36
+B/T061,1,30x30x2 structural tube; grade unverified,2155.0,520.0,0.0,2550.0,550.0,30.0,88147.36
+B/T062,1,30x30x2 structural tube; grade unverified,2155.0,0.0,400.0,2550.0,30.0,430.0,88147.36
+B/T063,1,30x30x2 structural tube; grade unverified,2155.0,520.0,400.0,2550.0,550.0,430.0,87892.891
+B/T064,1,30x30x2 structural tube; grade unverified,2155.0,0.0,1600.0,2550.0,30.0,1630.0,88147.36
+B/T065,1,30x30x2 structural tube; grade unverified,2155.0,520.0,1600.0,2550.0,550.0,1630.0,88052.32682
+B/T066,1,30x30x2 structural tube; grade unverified,2155.0,0.0,2000.0,2550.0,30.0,2030.0,88147.36
+B/T067,1,30x30x2 structural tube; grade unverified,2155.0,520.0,2000.0,2550.0,550.0,2030.0,88147.36
+B/T068,1,30x30x2 structural tube; grade unverified,2550.0,30.0,0.0,2580.0,520.0,30.0,109760.0
+B/T069,1,30x30x2 structural tube; grade unverified,2550.0,28.0,400.0,2580.0,522.0,430.0,109918.76389
+B/T070,1,30x30x2 structural tube; grade unverified,2550.0,28.0,800.0,2580.0,522.0,830.0,109918.76389
+B/T071,1,30x30x2 structural tube; grade unverified,2550.0,0.0,0.0,2580.0,30.0,2030.0,454406.62558
+B/T072,1,30x30x2 structural tube; grade unverified,2550.0,520.0,0.0,2580.0,550.0,2030.0,454406.62558
+B/T073,1,30x30x2 structural tube; grade unverified,2550.0,28.0,1600.0,2580.0,522.0,1630.0,109918.76389
+B/T074,1,30x30x2 structural tube; grade unverified,2550.0,30.0,2000.0,2580.0,520.0,2030.0,109760.0
+B/T075,1,30x30x2 structural tube; grade unverified,2580.0,0.0,0.0,2975.0,30.0,30.0,88147.36
+B/T076,1,30x30x2 structural tube; grade unverified,2580.0,520.0,0.0,2975.0,550.0,30.0,88147.36
+B/T077,1,30x30x2 structural tube; grade unverified,2580.0,0.0,400.0,2975.0,30.0,430.0,88147.36
+B/T078,1,30x30x2 structural tube; grade unverified,2580.0,520.0,400.0,2975.0,550.0,430.0,88147.36
+B/T079,1,30x30x2 structural tube; grade unverified,2580.0,0.0,800.0,2975.0,30.0,830.0,88147.36
+B/T080,1,30x30x2 structural tube; grade unverified,2580.0,520.0,800.0,2975.0,550.0,830.0,87892.891
+B/T081,1,30x30x2 structural tube; grade unverified,2580.0,0.0,1600.0,2975.0,30.0,1630.0,88147.36
+B/T082,1,30x30x2 structural tube; grade unverified,2580.0,520.0,1600.0,2975.0,550.0,1630.0,88052.32682
+B/T083,1,30x30x2 structural tube; grade unverified,2580.0,0.0,2000.0,2975.0,30.0,2030.0,88147.36
+B/T084,1,30x30x2 structural tube; grade unverified,2580.0,520.0,2000.0,2975.0,550.0,2030.0,88147.36
+B/T085,1,30x30x2 structural tube; grade unverified,2975.0,30.0,0.0,3005.0,520.0,30.0,109760.0
+B/T086,1,30x30x2 structural tube; grade unverified,2975.0,28.0,400.0,3005.0,522.0,430.0,109918.76389
+B/T087,1,30x30x2 structural tube; grade unverified,2975.0,28.0,800.0,3005.0,522.0,830.0,109918.76389
+B/T088,1,30x30x2 structural tube; grade unverified,2975.0,0.0,0.0,3005.0,30.0,2030.0,447697.66558
+B/T089,1,30x30x2 structural tube; grade unverified,2975.0,520.0,0.0,3005.0,550.0,2030.0,447697.66558
+B/T090,1,30x30x2 structural tube; grade unverified,2975.0,28.0,1600.0,3005.0,522.0,1630.0,109918.76389
+B/T091,1,30x30x2 structural tube; grade unverified,2975.0,30.0,2000.0,3005.0,520.0,2030.0,109760.0
+B/SupportShelf02_front_left,1,baseline accessory; grade unverified,1782.0,30.0,2012.0,1802.0,50.0,2014.0,752.48341
+B/SupportShelf02_front_right,1,baseline accessory; grade unverified,2053.0,0.0,2012.0,2073.0,50.0,2014.0,1932.75774
+B/SupportShelf02_rear_left,1,baseline accessory; grade unverified,1782.0,500.0,2012.0,1802.0,520.0,2014.0,752.48341
+B/SupportShelf02_rear_right,1,baseline accessory; grade unverified,2053.0,500.0,2012.0,2073.0,550.0,2014.0,1932.75774
+B/SupportShelf03_front_left,1,baseline accessory; grade unverified,2207.0,0.0,2012.0,2227.0,50.0,2014.0,1932.75774
+B/SupportShelf03_front_right,1,baseline accessory; grade unverified,2478.0,0.0,2012.0,2498.0,50.0,2014.0,1932.75774
+B/SupportShelf03_rear_left,1,baseline accessory; grade unverified,2207.0,500.0,2012.0,2227.0,550.0,2014.0,1932.75774
+B/SupportShelf03_rear_right,1,baseline accessory; grade unverified,2478.0,500.0,2012.0,2498.0,550.0,2014.0,1932.75774
+B/SupportShelf04_front_left,1,baseline accessory; grade unverified,2632.001,0.0,2012.0,2652.001,50.0,2014.0,1932.75774
+B/SupportShelf04_front_right,1,baseline accessory; grade unverified,2903.001,0.0,2012.0,2923.001,50.0,2014.0,1932.75774
+B/SupportShelf04_rear_left,1,baseline accessory; grade unverified,2632.001,500.0,2012.0,2652.001,550.0,2014.0,1932.75774
+B/SupportShelf04_rear_right,1,baseline accessory; grade unverified,2903.001,500.0,2012.0,2923.001,550.0,2014.0,1932.75774
+B/SupportShelf10_front_left,1,baseline accessory; grade unverified,2207.0,0.0,1612.0,2227.0,50.0,1614.0,1932.75774
+B/SupportShelf10_front_right,1,baseline accessory; grade unverified,2478.0,0.0,1612.0,2498.0,50.0,1614.0,1932.75774
+B/SupportShelf10_rear_left,1,baseline accessory; grade unverified,2207.0,500.0,1612.0,2227.0,550.0,1614.0,1932.75774
+B/SupportShelf10_rear_right,1,baseline accessory; grade unverified,2478.0,500.0,1612.0,2498.0,550.0,1614.0,1932.75774
+B/SupportShelf13_front_left,1,baseline accessory; grade unverified,1782.0,30.0,1612.0,1802.0,50.0,1614.0,752.48341
+B/SupportShelf13_front_right,1,baseline accessory; grade unverified,2053.0,0.0,1612.0,2073.0,50.0,1614.0,1932.75774
+B/SupportShelf13_rear_left,1,baseline accessory; grade unverified,1782.0,500.0,1612.0,1802.0,520.0,1614.0,752.48341
+B/SupportShelf13_rear_right,1,baseline accessory; grade unverified,2053.0,500.0,1612.0,2073.0,550.0,1614.0,1932.75774
+B/SupportShelf15_front_left,1,baseline accessory; grade unverified,2632.001,0.0,1612.0,2652.001,50.0,1614.0,1932.75774
+B/SupportShelf15_front_right,1,baseline accessory; grade unverified,2903.001,0.0,1612.0,2923.001,50.0,1614.0,1932.75774
+B/SupportShelf15_rear_left,1,baseline accessory; grade unverified,2632.001,500.0,1612.0,2652.001,550.0,1614.0,1932.75774
+B/SupportShelf15_rear_right,1,baseline accessory; grade unverified,2903.001,500.0,1612.0,2923.001,550.0,1614.0,1932.75774
+B/SupportShelf16_front_left,1,baseline accessory; grade unverified,1782.0,30.0,1212.0,1802.0,50.0,1214.0,752.48341
+B/SupportShelf16_front_right,1,baseline accessory; grade unverified,2053.0,0.0,1212.0,2073.0,50.0,1214.0,1932.75774
+B/SupportShelf16_rear_left,1,baseline accessory; grade unverified,1782.0,500.0,1212.0,1802.0,520.0,1214.0,752.48341
+B/SupportShelf16_rear_right,1,baseline accessory; grade unverified,2053.0,500.0,1212.0,2073.0,550.0,1214.0,1932.75774
+B/SupportShelf17_front_left,1,baseline accessory; grade unverified,1782.0,30.0,812.0,1802.0,50.0,814.0,752.48341
+B/SupportShelf17_front_right,1,baseline accessory; grade unverified,2053.0,0.0,812.0,2073.0,50.0,814.0,1932.75774
+B/SupportShelf17_rear_left,1,baseline accessory; grade unverified,1782.0,500.0,812.0,1802.0,520.0,814.0,752.48341
+B/SupportShelf17_rear_right,1,baseline accessory; grade unverified,2053.0,500.0,812.0,2073.0,550.0,814.0,1932.75774
+B/SupportShelf18_front_left,1,baseline accessory; grade unverified,2632.001,0.0,812.0,2652.001,50.0,814.0,1932.75774
+B/SupportShelf18_front_right,1,baseline accessory; grade unverified,2903.001,0.0,812.0,2923.001,50.0,814.0,1932.75774
+B/SupportShelf18_rear_left,1,baseline accessory; grade unverified,2632.001,500.0,812.0,2652.001,550.0,814.0,1932.75774
+B/SupportShelf18_rear_right,1,baseline accessory; grade unverified,2903.001,500.0,812.0,2923.001,550.0,814.0,1932.75774
+B/SupportShelf22_front_left,1,baseline accessory; grade unverified,2207.0,0.0,412.0,2227.0,50.0,414.0,1932.75774
+B/SupportShelf22_front_right,1,baseline accessory; grade unverified,2478.0,0.0,412.0,2498.0,50.0,414.0,1932.75774
+B/SupportShelf22_rear_left,1,baseline accessory; grade unverified,2207.0,500.0,412.0,2227.0,550.0,414.0,1932.75774
+B/SupportShelf22_rear_right,1,baseline accessory; grade unverified,2478.0,500.0,412.0,2498.0,550.0,414.0,1932.75774
+B/SupportShelf25_front_left,1,baseline accessory; grade unverified,1782.0,30.0,412.0,1802.0,50.0,414.0,752.48341
+B/SupportShelf25_front_right,1,baseline accessory; grade unverified,2053.0,0.0,412.0,2073.0,50.0,414.0,1932.75774
+B/SupportShelf25_rear_left,1,baseline accessory; grade unverified,1782.0,500.0,412.0,1802.0,520.0,414.0,752.48341
+B/SupportShelf25_rear_right,1,baseline accessory; grade unverified,2053.0,500.0,412.0,2073.0,550.0,414.0,1932.75774
+B/SupportShelf28_front_left,1,baseline accessory; grade unverified,2632.001,0.0,412.0,2652.001,50.0,414.0,1932.75774
+B/SupportShelf28_front_right,1,baseline accessory; grade unverified,2903.001,0.0,412.0,2923.001,50.0,414.0,1932.75774
+B/SupportShelf28_rear_left,1,baseline accessory; grade unverified,2632.001,500.0,412.0,2652.001,550.0,414.0,1932.75774
+B/SupportShelf28_rear_right,1,baseline accessory; grade unverified,2903.001,500.0,412.0,2923.001,550.0,414.0,1932.75774
+B/SupportShelf30_front_left,1,baseline accessory; grade unverified,2207.0,0.0,12.0,2227.0,50.0,14.0,1932.75774
+B/SupportShelf30_front_right,1,baseline accessory; grade unverified,2478.0,0.0,12.0,2498.0,50.0,14.0,1932.75774
+B/SupportShelf30_rear_left,1,baseline accessory; grade unverified,2207.0,500.0,12.0,2227.0,550.0,14.0,1932.75774
+B/SupportShelf30_rear_right,1,baseline accessory; grade unverified,2478.0,500.0,12.0,2498.0,550.0,14.0,1932.75774
+B/SupportShelf31_front_left,1,baseline accessory; grade unverified,1782.0,30.0,12.0,1802.0,50.0,14.0,752.48341
+B/SupportShelf31_front_right,1,baseline accessory; grade unverified,2053.0,0.0,12.0,2073.0,50.0,14.0,1932.75774
+B/SupportShelf31_rear_left,1,baseline accessory; grade unverified,1782.0,500.0,12.0,1802.0,520.0,14.0,752.48341
+B/SupportShelf31_rear_right,1,baseline accessory; grade unverified,2053.0,500.0,12.0,2073.0,550.0,14.0,1932.75774
+B/SupportShelf33_front_left,1,baseline accessory; grade unverified,2632.001,0.0,12.0,2652.001,50.0,14.0,1932.75774
+B/SupportShelf33_front_right,1,baseline accessory; grade unverified,2903.001,0.0,12.0,2923.001,50.0,14.0,1932.75774
+B/SupportShelf33_rear_left,1,baseline accessory; grade unverified,2632.001,500.0,12.0,2652.001,550.0,14.0,1932.75774
+B/SupportShelf33_rear_right,1,baseline accessory; grade unverified,2903.001,500.0,12.0,2923.001,550.0,14.0,1932.75774
+C/T092,1,30x30x2 structural tube; grade unverified,3005.0,0.0,0.0,3825.0,30.0,30.0,183380.94771
+C/T093,1,30x30x2 structural tube; grade unverified,3005.0,520.0,0.0,3825.0,550.0,30.0,183380.94771
+C/T094,1,30x30x2 structural tube; grade unverified,3005.0,0.0,400.0,3825.0,30.0,430.0,183380.94771
+C/T095,1,30x30x2 structural tube; grade unverified,3005.0,520.0,400.0,3825.0,550.0,430.0,183126.47871
+C/T096,1,30x30x2 structural tube; grade unverified,3005.0,0.0,800.0,3825.0,30.0,830.0,183380.94771
+C/T097,1,30x30x2 structural tube; grade unverified,3005.0,520.0,800.0,3825.0,550.0,830.0,183031.44553
+C/T098,1,30x30x2 structural tube; grade unverified,3005.0,0.0,1600.0,3825.0,30.0,1630.0,183380.94771
+C/T099,1,30x30x2 structural tube; grade unverified,3005.0,520.0,1600.0,3825.0,550.0,1630.0,183031.44553
+C/T100,1,30x30x2 structural tube; grade unverified,3005.0,0.0,2000.0,3825.0,30.0,2030.0,183380.94771
+C/T101,1,30x30x2 structural tube; grade unverified,3005.0,520.0,2000.0,3825.0,550.0,2030.0,183285.91453
+C/T102,1,30x30x2 structural tube; grade unverified,3825.0,30.0,0.0,3855.0,520.0,30.0,109760.0
+C/T103,1,30x30x2 structural tube; grade unverified,3825.0,28.0,400.0,3855.0,522.0,430.0,109918.76389
+C/T104,1,30x30x2 structural tube; grade unverified,3825.0,28.0,800.0,3855.0,522.0,830.0,109918.76389
+C/T105,1,30x30x2 structural tube; grade unverified,3825.0,0.0,0.0,3855.0,30.0,2030.0,454406.62558
+C/T106,1,30x30x2 structural tube; grade unverified,3825.0,520.0,0.0,3855.0,550.0,2030.0,454406.62558
+C/T107,1,30x30x2 structural tube; grade unverified,3825.0,28.0,1600.0,3855.0,522.0,1630.0,109918.76389
+C/T108,1,30x30x2 structural tube; grade unverified,3825.0,30.0,2000.0,3855.0,520.0,2030.0,109760.0
+C/T109,1,30x30x2 structural tube; grade unverified,3855.0,0.0,0.0,4250.0,30.0,30.0,88147.36
+C/T110,1,30x30x2 structural tube; grade unverified,3855.0,520.0,0.0,4250.0,550.0,30.0,88147.36
+C/T111,1,30x30x2 structural tube; grade unverified,3855.0,0.0,400.0,4250.0,30.0,430.0,88147.36
+C/T112,1,30x30x2 structural tube; grade unverified,3855.0,520.0,400.0,4250.0,550.0,430.0,87892.891
+C/T113,1,30x30x2 structural tube; grade unverified,3855.0,0.0,1600.0,4250.0,30.0,1630.0,88147.36
+C/T114,1,30x30x2 structural tube; grade unverified,3855.0,520.0,1600.0,4250.0,550.0,1630.0,88052.32682
+C/T115,1,30x30x2 structural tube; grade unverified,3855.0,0.0,2000.0,4250.0,30.0,2030.0,88147.36
+C/T116,1,30x30x2 structural tube; grade unverified,3855.0,520.0,2000.0,4250.0,550.0,2030.0,88147.36
+C/T117,1,30x30x2 structural tube; grade unverified,4250.0,30.0,0.0,4280.0,520.0,30.0,109760.0
+C/T118,1,30x30x2 structural tube; grade unverified,4250.0,28.0,400.0,4280.0,522.0,430.0,109918.76389
+C/T119,1,30x30x2 structural tube; grade unverified,4250.0,0.0,0.0,4280.0,30.0,2030.0,454511.08372
+C/T120,1,30x30x2 structural tube; grade unverified,4250.0,520.0,0.0,4280.0,550.0,2030.0,454511.08372
+C/T121,1,30x30x2 structural tube; grade unverified,4250.0,28.0,1600.0,4280.0,522.0,1630.0,109918.76389
+C/T122,1,30x30x2 structural tube; grade unverified,4250.0,30.0,2000.0,4280.0,520.0,2030.0,109760.0
+C/T123,1,30x30x2 structural tube; grade unverified,4280.0,0.0,0.0,4675.0,30.0,30.0,88147.36
+C/T124,1,30x30x2 structural tube; grade unverified,4280.0,520.0,0.0,4675.0,550.0,30.0,88147.36
+C/T125,1,30x30x2 structural tube; grade unverified,4280.0,0.0,400.0,4675.0,30.0,430.0,88147.36
+C/T126,1,30x30x2 structural tube; grade unverified,4280.0,520.0,400.0,4675.0,550.0,430.0,87892.891
+C/T127,1,30x30x2 structural tube; grade unverified,4280.0,0.0,1600.0,4675.0,30.0,1630.0,88147.36
+C/T128,1,30x30x2 structural tube; grade unverified,4280.0,520.0,1600.0,4675.0,550.0,1630.0,88052.32682
+C/T129,1,30x30x2 structural tube; grade unverified,4280.0,0.0,2000.0,4675.0,30.0,2030.0,88147.36
+C/T130,1,30x30x2 structural tube; grade unverified,4280.0,520.0,2000.0,4675.0,550.0,2030.0,88147.36
+C/T131,1,30x30x2 structural tube; grade unverified,4675.0,30.0,0.0,4705.0,520.0,30.0,109760.0
+C/T132,1,30x30x2 structural tube; grade unverified,4675.0,28.0,400.0,4705.0,522.0,430.0,109918.76389
+C/T133,1,30x30x2 structural tube; grade unverified,4675.0,0.0,0.0,4705.0,30.0,2030.0,454511.08372
+C/T134,1,30x30x2 structural tube; grade unverified,4675.0,520.0,0.0,4705.0,550.0,2030.0,454511.08372
+C/T135,1,30x30x2 structural tube; grade unverified,4675.0,28.0,1600.0,4705.0,522.0,1630.0,109918.76389
+C/T136,1,30x30x2 structural tube; grade unverified,4675.0,30.0,2000.0,4705.0,520.0,2030.0,109760.0
+C/SupportShelf05_front_left,1,baseline accessory; grade unverified,3907.002,0.0,2012.0,3927.002,50.0,2014.0,1932.75774
+C/SupportShelf05_front_right,1,baseline accessory; grade unverified,4178.002,0.0,2012.0,4198.002,50.0,2014.0,1932.75774
+C/SupportShelf05_rear_left,1,baseline accessory; grade unverified,3907.002,500.0,2012.0,3927.002,550.0,2014.0,1932.75774
+C/SupportShelf05_rear_right,1,baseline accessory; grade unverified,4178.002,500.0,2012.0,4198.002,550.0,2014.0,1932.75774
+C/SupportShelf06_front_left,1,baseline accessory; grade unverified,4332.0,0.0,2012.0,4352.0,50.0,2014.0,1932.75774
+C/SupportShelf06_front_right,1,baseline accessory; grade unverified,4603.0,0.0,2012.0,4623.0,50.0,2014.0,1932.75774
+C/SupportShelf06_rear_left,1,baseline accessory; grade unverified,4332.0,500.0,2012.0,4352.0,550.0,2014.0,1932.75774
+C/SupportShelf06_rear_right,1,baseline accessory; grade unverified,4603.0,500.0,2012.0,4623.0,550.0,2014.0,1932.75774
+C/SupportShelf07_front_left,1,baseline accessory; grade unverified,3057.001,30.0,2012.0,3077.001,50.0,2014.0,752.48341
+C/SupportShelf07_front_right,1,baseline accessory; grade unverified,3753.002,0.0,2012.0,3773.002,50.0,2014.0,1932.75774
+C/SupportShelf07_rear_left,1,baseline accessory; grade unverified,3057.001,500.0,2012.0,3077.001,520.0,2014.0,752.48341
+C/SupportShelf07_rear_right,1,baseline accessory; grade unverified,3753.002,500.0,2012.0,3773.002,550.0,2014.0,1932.75774
+C/SupportShelf09_front_left,1,baseline accessory; grade unverified,4332.0,0.0,1612.0,4352.0,50.0,1614.0,1932.75774
+C/SupportShelf09_front_right,1,baseline accessory; grade unverified,4603.0,0.0,1612.0,4623.0,50.0,1614.0,1932.75774
+C/SupportShelf09_rear_left,1,baseline accessory; grade unverified,4332.0,500.0,1612.0,4352.0,550.0,1614.0,1932.75774
+C/SupportShelf09_rear_right,1,baseline accessory; grade unverified,4603.0,500.0,1612.0,4623.0,550.0,1614.0,1932.75774
+C/SupportShelf11_front_left,1,baseline accessory; grade unverified,3057.001,30.0,1612.0,3077.001,50.0,1614.0,752.48341
+C/SupportShelf11_front_right,1,baseline accessory; grade unverified,3753.002,0.0,1612.0,3773.002,50.0,1614.0,1932.75774
+C/SupportShelf11_rear_left,1,baseline accessory; grade unverified,3057.001,500.0,1612.0,3077.001,520.0,1614.0,752.48341
+C/SupportShelf11_rear_right,1,baseline accessory; grade unverified,3753.002,500.0,1612.0,3773.002,550.0,1614.0,1932.75774
+C/SupportShelf12_front_left,1,baseline accessory; grade unverified,3907.002,0.0,1612.0,3927.002,50.0,1614.0,1932.75774
+C/SupportShelf12_front_right,1,baseline accessory; grade unverified,4178.002,0.0,1612.0,4198.002,50.0,1614.0,1932.75774
+C/SupportShelf12_rear_left,1,baseline accessory; grade unverified,3907.002,500.0,1612.0,3927.002,550.0,1614.0,1932.75774
+C/SupportShelf12_rear_right,1,baseline accessory; grade unverified,4178.002,500.0,1612.0,4198.002,550.0,1614.0,1932.75774
+C/SupportShelf21_front_left,1,baseline accessory; grade unverified,3057.001,30.0,812.0,3077.001,50.0,814.0,752.48341
+C/SupportShelf21_front_right,1,baseline accessory; grade unverified,3753.002,0.0,812.0,3773.002,50.0,814.0,1932.75774
+C/SupportShelf21_rear_left,1,baseline accessory; grade unverified,3057.001,500.0,812.0,3077.001,520.0,814.0,752.48341
+C/SupportShelf21_rear_right,1,baseline accessory; grade unverified,3753.002,500.0,812.0,3773.002,550.0,814.0,1932.75774
+C/SupportShelf23_front_left,1,baseline accessory; grade unverified,4332.0,0.0,412.0,4352.0,50.0,414.0,1932.75774
+C/SupportShelf23_front_right,1,baseline accessory; grade unverified,4603.0,0.0,412.0,4623.0,50.0,414.0,1932.75774
+C/SupportShelf23_rear_left,1,baseline accessory; grade unverified,4332.0,500.0,412.0,4352.0,550.0,414.0,1932.75774
+C/SupportShelf23_rear_right,1,baseline accessory; grade unverified,4603.0,500.0,412.0,4623.0,550.0,414.0,1932.75774
+C/SupportShelf26_front_left,1,baseline accessory; grade unverified,3057.001,30.0,412.0,3077.001,50.0,414.0,752.48341
+C/SupportShelf26_front_right,1,baseline accessory; grade unverified,3753.002,0.0,412.0,3773.002,50.0,414.0,1932.75774
+C/SupportShelf26_rear_left,1,baseline accessory; grade unverified,3057.001,500.0,412.0,3077.001,520.0,414.0,752.48341
+C/SupportShelf26_rear_right,1,baseline accessory; grade unverified,3753.002,500.0,412.0,3773.002,550.0,414.0,1932.75774
+C/SupportShelf27_front_left,1,baseline accessory; grade unverified,3907.002,0.0,412.0,3927.002,50.0,414.0,1932.75774
+C/SupportShelf27_front_right,1,baseline accessory; grade unverified,4178.002,0.0,412.0,4198.002,50.0,414.0,1932.75774
+C/SupportShelf27_rear_left,1,baseline accessory; grade unverified,3907.002,500.0,412.0,3927.002,550.0,414.0,1932.75774
+C/SupportShelf27_rear_right,1,baseline accessory; grade unverified,4178.002,500.0,412.0,4198.002,550.0,414.0,1932.75774
+C/SupportShelf32_front_left,1,baseline accessory; grade unverified,3057.001,30.0,12.0,3077.001,50.0,14.0,752.48341
+C/SupportShelf32_front_right,1,baseline accessory; grade unverified,3753.002,0.0,12.0,3773.002,50.0,14.0,1932.75774
+C/SupportShelf32_rear_left,1,baseline accessory; grade unverified,3057.001,500.0,12.0,3077.001,520.0,14.0,752.48341
+C/SupportShelf32_rear_right,1,baseline accessory; grade unverified,3753.002,500.0,12.0,3773.002,550.0,14.0,1932.75774
+C/SupportShelf34_front_left,1,baseline accessory; grade unverified,4332.0,0.0,12.0,4352.0,50.0,14.0,1932.75774
+C/SupportShelf34_front_right,1,baseline accessory; grade unverified,4603.0,0.0,12.0,4623.0,50.0,14.0,1932.75774
+C/SupportShelf34_rear_left,1,baseline accessory; grade unverified,4332.0,500.0,12.0,4352.0,550.0,14.0,1932.75774
+C/SupportShelf34_rear_right,1,baseline accessory; grade unverified,4603.0,500.0,12.0,4623.0,550.0,14.0,1932.75774
+C/SupportShelf35_front_left,1,baseline accessory; grade unverified,3907.002,0.0,12.0,3927.002,50.0,14.0,1932.75774
+C/SupportShelf35_front_right,1,baseline accessory; grade unverified,4178.002,0.0,12.0,4198.002,50.0,14.0,1932.75774
+C/SupportShelf35_rear_left,1,baseline accessory; grade unverified,3907.002,500.0,12.0,3927.002,550.0,14.0,1932.75774
+C/SupportShelf35_rear_right,1,baseline accessory; grade unverified,4178.002,500.0,12.0,4198.002,550.0,14.0,1932.75774
+Ceiling_extensions/T137,1,30x30x2 structural tube; grade unverified,0.0,0.0,2030.0,30.0,30.0,3140.0,248640.0
+Ceiling_extensions/T138,1,30x30x2 structural tube; grade unverified,0.0,520.0,2030.0,30.0,550.0,3140.0,248640.0
+Ceiling_extensions/T139,1,30x30x2 structural tube; grade unverified,2125.0,520.0,2030.0,2155.0,550.0,3140.0,248640.0
+Ceiling_extensions/T140,1,30x30x2 structural tube; grade unverified,2550.0,520.0,2030.0,2580.0,550.0,3140.0,248640.0
+Ceiling_extensions/T141,1,30x30x2 structural tube; grade unverified,4675.0,0.0,2030.0,4705.0,30.0,3140.0,248640.0
+Ceiling_extensions/T142,1,30x30x2 structural tube; grade unverified,4675.0,520.0,2030.0,4705.0,550.0,3140.0,248640.0
+Panels/group_0,1,"panel, baseline; grade unverified",457.0,32.0,2014.0,1698.0,518.0,2030.0,9650016.0
+Panels/group_1,1,"panel, baseline; grade unverified",32.0,32.0,2014.0,423.0,518.0,2030.0,3040416.0
+Panels/group_2,1,"panel, baseline; grade unverified",1732.0,32.0,2014.0,2123.0,518.0,2030.0,3040416.0
+Panels/group_3,1,"panel, baseline; grade unverified",2157.0,32.0,2014.0,2548.0,518.0,2030.0,3040416.0
+Panels/group_4,1,"panel, baseline; grade unverified",2582.0,32.0,2014.0,2973.0,518.0,2030.0,3040416.0
+Panels/group_5,1,"panel, baseline; grade unverified",3857.0,32.0,2014.0,4248.0,518.0,2030.0,3040416.0
+Panels/group_6,1,"panel, baseline; grade unverified",4282.0,32.0,2014.0,4673.0,518.0,2030.0,3040416.0
+Panels/group_7,1,"panel, baseline; grade unverified",3007.0,32.0,2014.0,3823.0,518.0,2030.0,6345216.0
+Panels/group_8,1,"panel, baseline; grade unverified",32.0,32.0,1614.0,423.0,518.0,1630.0,3040416.0
+Panels/group_9,1,"panel, baseline; grade unverified",4282.0,32.0,1614.0,4673.0,518.0,1630.0,3040416.0
+Panels/group_10,1,"panel, baseline; grade unverified",2157.0,32.0,1614.0,2548.0,518.0,1630.0,3040416.0
+Panels/group_11,1,"panel, baseline; grade unverified",3007.0,32.0,1614.0,3823.0,518.0,1630.0,6345216.0
+Panels/group_12,1,"panel, baseline; grade unverified",3857.0,32.0,1614.0,4248.0,518.0,1630.0,3040416.0
+Panels/group_13,1,"panel, baseline; grade unverified",1732.0,32.0,1614.0,2123.0,518.0,1630.0,3040416.0
+Panels/group_14,1,"panel, baseline; grade unverified",457.0,32.0,1614.0,1698.0,518.0,1630.0,9650016.0
+Panels/group_15,1,"panel, baseline; grade unverified",2582.0,32.0,1614.0,2973.0,518.0,1630.0,3040416.0
+Panels/group_16,1,"panel, baseline; grade unverified",1732.0,32.0,1214.0,2123.0,518.0,1230.0,3040416.0
+Panels/group_17,1,"panel, baseline; grade unverified",1732.0,32.0,814.0,2123.0,518.0,830.0,3040416.0
+Panels/group_18,1,"panel, baseline; grade unverified",2582.0,32.0,814.0,2973.0,518.0,830.0,3040416.0
+Panels/group_19,1,"panel, baseline; grade unverified",457.0,32.0,814.0,1698.0,518.0,830.0,9650016.0
+Panels/group_20,1,"panel, baseline; grade unverified",32.0,32.0,814.0,423.0,518.0,830.0,3040416.0
+Panels/group_21,1,"panel, baseline; grade unverified",3007.0,32.0,814.0,3823.0,518.0,830.0,6345216.0
+Panels/group_22,1,"panel, baseline; grade unverified",2157.0,32.0,414.0,2548.0,518.0,430.0,3040416.0
+Panels/group_23,1,"panel, baseline; grade unverified",4282.0,32.0,414.0,4673.0,518.0,430.0,3040416.0
+Panels/group_24,1,"panel, baseline; grade unverified",32.0,32.0,414.0,423.0,518.0,430.0,3040416.0
+Panels/group_25,1,"panel, baseline; grade unverified",1732.0,32.0,414.0,2123.0,518.0,430.0,3040416.0
+Panels/group_26,1,"panel, baseline; grade unverified",3007.0,32.0,414.0,3823.0,518.0,430.0,6345216.0
+Panels/group_27,1,"panel, baseline; grade unverified",3857.0,32.0,414.0,4248.0,518.0,430.0,3040416.0
+Panels/group_28,1,"panel, baseline; grade unverified",2582.0,32.0,414.0,2973.0,518.0,430.0,3040416.0
+Panels/group_29,1,"panel, baseline; grade unverified",457.0,32.0,414.0,1698.0,518.0,430.0,9650016.0
+Panels/group_30,1,"panel, baseline; grade unverified",2157.0,32.0,14.0,2548.0,518.0,30.0,3040416.0
+Panels/group_31,1,"panel, baseline; grade unverified",1732.0,32.0,14.0,2123.0,518.0,30.0,3040416.0
+Panels/group_32,1,"panel, baseline; grade unverified",3007.0,32.0,14.0,3823.0,518.0,30.0,6345216.0
+Panels/group_33,1,"panel, baseline; grade unverified",2582.0,32.0,14.0,2973.0,518.0,30.0,3040416.0
+Panels/group_34,1,"panel, baseline; grade unverified",4282.0,32.0,14.0,4673.0,518.0,30.0,3040416.0
+Panels/group_35,1,"panel, baseline; grade unverified",3857.0,32.0,14.0,4248.0,518.0,30.0,3040416.0
+Panels/group_36,1,"panel, baseline; grade unverified",32.0,32.0,14.0,423.0,518.0,30.0,3040416.0
+Panels/group_37,1,"panel, baseline; grade unverified",457.0,32.0,14.0,1698.0,518.0,30.0,9650016.0
+Panels/group_38,1,"panel, baseline; grade unverified",32.0,527.0,832.0,423.0,543.0,1598.0,4792096.0
+Panels/group_39,1,"panel, baseline; grade unverified",457.0,527.0,832.0,1698.0,543.0,1598.0,15209696.0
+Panels/group_40,1,"panel, baseline; grade unverified",2582.0,527.0,832.0,2973.0,543.0,1598.0,4792096.0
+Panels/group_41,1,"panel, baseline; grade unverified",3007.0,527.0,832.0,3823.0,543.0,1598.0,10000896.0
+Panels/group_42,1,"panel, baseline; grade unverified",3857.0,527.0,432.0,4248.0,543.0,1598.0,7294496.0
+Panels/group_43,1,"panel, baseline; grade unverified",4282.0,527.0,432.0,4673.0,543.0,1598.0,7294496.0
+Panels/group_44,1,"panel, baseline; grade unverified",2157.0,527.0,432.0,2548.0,543.0,1598.0,7294496.0
+Panels/group_45,1,"panel, baseline; grade unverified",3007.0,527.0,432.0,3823.0,543.0,798.0,4778496.0
+Panels/group_46,1,"panel, baseline; grade unverified",3007.0,527.0,1632.0,3823.0,543.0,1998.0,4778496.0
+Panels/group_47,1,"panel, baseline; grade unverified",457.0,527.0,1632.0,1698.0,543.0,1998.0,7267296.0
+Panels/group_48,1,"panel, baseline; grade unverified",457.0,527.0,432.0,1698.0,543.0,798.0,7267296.0
+Panels/group_49,1,"panel, baseline; grade unverified",2132.0,32.0,432.0,2148.0,518.0,1598.0,9066816.0
+Panels/group_50,1,"panel, baseline; grade unverified",1707.0,32.0,832.0,1723.0,518.0,1598.0,5956416.0
+Panels/group_51,1,"panel, baseline; grade unverified",1707.0,32.0,432.0,1723.0,518.0,798.0,2846016.0
+Panels/group_52,1,"panel, baseline; grade unverified",1707.0,32.0,32.0,1723.0,518.0,398.0,2846016.0
+Panels/group_53,1,"panel, baseline; grade unverified",2132.0,32.0,32.0,2148.0,518.0,398.0,2846016.0
+Ceiling_REVIEW/CIN_T137,1,REVIEW square tube; grade unverified,2.5,2.5,1830.0,27.5,27.5,2230.0,73600.0
+Ceiling_REVIEW/CGD_T137,1,REVIEW square tube; grade unverified,2.5,2.5,2992.0,27.5,27.5,3392.0,73600.0
+Ceiling_REVIEW/CPL_T137,1,80x80x4 REVIEW plate; grade unverified,-25.0,-25.0,3392.0,55.0,55.0,3396.0,25600.0
+Ceiling_REVIEW/CIN_T138,1,REVIEW square tube; grade unverified,2.5,522.5,1830.0,27.5,547.5,2230.0,73600.0
+Ceiling_REVIEW/CGD_T138,1,REVIEW square tube; grade unverified,2.5,522.5,2992.0,27.5,547.5,3392.0,73600.0
+Ceiling_REVIEW/CPL_T138,1,80x80x4 REVIEW plate; grade unverified,-25.0,495.0,3392.0,55.0,575.0,3396.0,25600.0
+Ceiling_REVIEW/CIN_T139,1,REVIEW square tube; grade unverified,2127.5,522.5,1830.0,2152.5,547.5,2230.0,73600.0
+Ceiling_REVIEW/CGD_T139,1,REVIEW square tube; grade unverified,2127.5,522.5,2992.0,2152.5,547.5,3392.0,73600.0
+Ceiling_REVIEW/CPL_T139,1,80x80x4 REVIEW plate; grade unverified,2100.0,495.0,3392.0,2180.0,575.0,3396.0,25600.0
+Ceiling_REVIEW/CIN_T140,1,REVIEW square tube; grade unverified,2552.5,522.5,1830.0,2577.5,547.5,2230.0,73600.0
+Ceiling_REVIEW/CGD_T140,1,REVIEW square tube; grade unverified,2552.5,522.5,2992.0,2577.5,547.5,3392.0,73600.0
+Ceiling_REVIEW/CPL_T140,1,80x80x4 REVIEW plate; grade unverified,2525.0,495.0,3392.0,2605.0,575.0,3396.0,25600.0
+Ceiling_REVIEW/CIN_T141,1,REVIEW square tube; grade unverified,4677.5,2.5,1830.0,4702.5,27.5,2230.0,73600.0
+Ceiling_REVIEW/CGD_T141,1,REVIEW square tube; grade unverified,4677.5,2.5,2992.0,4702.5,27.5,3392.0,73600.0
+Ceiling_REVIEW/CPL_T141,1,80x80x4 REVIEW plate; grade unverified,4650.0,-25.0,3392.0,4730.0,55.0,3396.0,25600.0
+Ceiling_REVIEW/CIN_T142,1,REVIEW square tube; grade unverified,4677.5,522.5,1830.0,4702.5,547.5,2230.0,73600.0
+Ceiling_REVIEW/CGD_T142,1,REVIEW square tube; grade unverified,4677.5,522.5,2992.0,4702.5,547.5,3392.0,73600.0
+Ceiling_REVIEW/CPL_T142,1,80x80x4 REVIEW plate; grade unverified,4650.0,495.0,3392.0,4730.0,575.0,3396.0,25600.0

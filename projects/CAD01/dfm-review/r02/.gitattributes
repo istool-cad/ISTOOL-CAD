@@ -1,0 +1,2 @@
+evidence/*.step -diff
+evidence/*.dae -diff

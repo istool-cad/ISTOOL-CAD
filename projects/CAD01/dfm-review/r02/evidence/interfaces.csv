@@ -1,0 +1,255 @@
+family,part,receiver,position,width_mm,height_mm,lateral_clearance_mm,vertical_clearance_mm,visible_radius_mm,validation
+ear,A/SupportShelf00_front_left,A/T033,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf00_front_right,A/T033,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf00_rear_left,A/T034,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf00_rear_right,A/T034,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf01_front_left,A/T016,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf01_front_right,A/T016,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf01_rear_left,A/T017,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf01_rear_right,A/T017,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf08_front_left,A/T014,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf08_front_right,A/T014,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf08_rear_left,A/T015,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf08_rear_right,A/T015,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf14_front_left,A/T031,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf14_front_right,A/T031,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf14_rear_left,A/T032,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf14_rear_right,A/T032,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf19_front_left,A/T029,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf19_front_right,A/T029,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf19_rear_left,A/T030,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf19_rear_right,A/T030,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf20_front_left,A/T012,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf20_front_right,A/T012,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf20_rear_left,A/T013,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf20_rear_right,A/T013,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf24_front_left,A/T010,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf24_front_right,A/T010,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf24_rear_left,A/T011,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf24_rear_right,A/T011,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf29_front_left,A/T027,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf29_front_right,A/T027,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf29_rear_left,A/T028,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf29_rear_right,A/T028,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf36_front_left,A/T008,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf36_front_right,A/T008,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf36_rear_left,A/T009,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf36_rear_right,A/T009,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf37_front_left,A/T025,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf37_front_right,A/T025,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf37_rear_left,A/T026,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,A/SupportShelf37_rear_right,A/T026,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf02_front_right,B/T052,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf02_rear_right,B/T053,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf03_front_left,B/T066,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf03_front_right,B/T066,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf03_rear_left,B/T067,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf03_rear_right,B/T067,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf04_front_left,B/T083,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf04_front_right,B/T083,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf04_rear_left,B/T084,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf04_rear_right,B/T084,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf10_front_left,B/T064,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf10_front_right,B/T064,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf10_rear_left,B/T065,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf10_rear_right,B/T065,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf13_front_right,B/T050,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf13_rear_right,B/T051,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf15_front_left,B/T081,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf15_front_right,B/T081,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf15_rear_left,B/T082,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf15_rear_right,B/T082,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf16_front_right,B/T048,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf16_rear_right,B/T049,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf17_front_right,B/T046,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf17_rear_right,B/T047,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf18_front_left,B/T079,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf18_front_right,B/T079,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf18_rear_left,B/T080,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf18_rear_right,B/T080,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf22_front_left,B/T062,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf22_front_right,B/T062,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf22_rear_left,B/T063,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf22_rear_right,B/T063,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf25_front_right,B/T044,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf25_rear_right,B/T045,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf28_front_left,B/T077,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf28_front_right,B/T077,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf28_rear_left,B/T078,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf28_rear_right,B/T078,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf30_front_left,B/T060,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf30_front_right,B/T060,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf30_rear_left,B/T061,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf30_rear_right,B/T061,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf31_front_right,B/T042,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf31_rear_right,B/T043,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf33_front_left,B/T075,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf33_front_right,B/T075,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf33_rear_left,B/T076,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,B/SupportShelf33_rear_right,B/T076,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf05_front_left,C/T115,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf05_front_right,C/T115,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf05_rear_left,C/T116,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf05_rear_right,C/T116,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf06_front_left,C/T129,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf06_front_right,C/T129,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf06_rear_left,C/T130,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf06_rear_right,C/T130,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf07_front_right,C/T100,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf07_rear_right,C/T101,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf09_front_left,C/T127,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf09_front_right,C/T127,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf09_rear_left,C/T128,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf09_rear_right,C/T128,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf11_front_right,C/T098,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf11_rear_right,C/T099,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf12_front_left,C/T113,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf12_front_right,C/T113,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf12_rear_left,C/T114,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf12_rear_right,C/T114,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf21_front_right,C/T096,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf21_rear_right,C/T097,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf23_front_left,C/T125,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf23_front_right,C/T125,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf23_rear_left,C/T126,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf23_rear_right,C/T126,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf26_front_right,C/T094,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf26_rear_right,C/T095,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf27_front_left,C/T111,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf27_front_right,C/T111,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf27_rear_left,C/T112,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf27_rear_right,C/T112,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf32_front_right,C/T092,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf32_rear_right,C/T093,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf34_front_left,C/T123,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf34_front_right,C/T123,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf34_rear_left,C/T124,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf34_rear_right,C/T124,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf35_front_left,C/T109,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf35_front_right,C/T109,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf35_rear_left,C/T110,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+ear,C/SupportShelf35_rear_right,C/T110,near window; far stop as G11,20.4,2.2,0.2,0,3,Ø and plate top preserved; overtravel blocked
+rung,A/T002,A/T004,window Y=30 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T002,A/T004,window Y=30 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T002,A/T005,window Y=520 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T002,A/T005,window Y=520 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T003,A/T004,window Y=30 Zcenter=801,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T003,A/T004,window Y=30 Zcenter=829,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T003,A/T005,window Y=520 Zcenter=801,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T003,A/T005,window Y=520 Zcenter=829,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T006,A/T004,window Y=30 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T006,A/T004,window Y=30 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T006,A/T005,window Y=520 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T006,A/T005,window Y=520 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T019,A/T021,window Y=30 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T019,A/T021,window Y=30 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T019,A/T022,window Y=520 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T019,A/T022,window Y=520 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T020,A/T021,window Y=30 Zcenter=801,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T020,A/T021,window Y=30 Zcenter=829,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T020,A/T022,window Y=520 Zcenter=801,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T020,A/T022,window Y=520 Zcenter=829,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T023,A/T021,window Y=30 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T023,A/T021,window Y=30 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T023,A/T022,window Y=520 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T023,A/T022,window Y=520 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T036,A/T038,window Y=30 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T036,A/T038,window Y=30 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T036,A/T039,window Y=520 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T036,A/T039,window Y=520 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T037,A/T038,window Y=30 Zcenter=801,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T037,A/T038,window Y=30 Zcenter=829,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T037,A/T039,window Y=520 Zcenter=801,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T037,A/T039,window Y=520 Zcenter=829,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T040,A/T038,window Y=30 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T040,A/T038,window Y=30 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T040,A/T039,window Y=520 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,A/T040,A/T039,window Y=520 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T055,B/T056,window Y=30 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T055,B/T056,window Y=30 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T055,B/T057,window Y=520 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T055,B/T057,window Y=520 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T058,B/T056,window Y=30 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T058,B/T056,window Y=30 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T058,B/T057,window Y=520 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T058,B/T057,window Y=520 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T069,B/T071,window Y=30 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T069,B/T071,window Y=30 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T069,B/T072,window Y=520 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T069,B/T072,window Y=520 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T070,B/T071,window Y=30 Zcenter=801,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T070,B/T071,window Y=30 Zcenter=829,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T070,B/T072,window Y=520 Zcenter=801,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T070,B/T072,window Y=520 Zcenter=829,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T073,B/T071,window Y=30 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T073,B/T071,window Y=30 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T073,B/T072,window Y=520 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T073,B/T072,window Y=520 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T086,B/T088,window Y=30 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T086,B/T088,window Y=30 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T086,B/T089,window Y=520 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T086,B/T089,window Y=520 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T087,B/T088,window Y=30 Zcenter=801,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T087,B/T088,window Y=30 Zcenter=829,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T087,B/T089,window Y=520 Zcenter=801,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T087,B/T089,window Y=520 Zcenter=829,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T090,B/T088,window Y=30 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T090,B/T088,window Y=30 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T090,B/T089,window Y=520 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,B/T090,B/T089,window Y=520 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T103,C/T105,window Y=30 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T103,C/T105,window Y=30 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T103,C/T106,window Y=520 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T103,C/T106,window Y=520 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T104,C/T105,window Y=30 Zcenter=801,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T104,C/T105,window Y=30 Zcenter=829,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T104,C/T106,window Y=520 Zcenter=801,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T104,C/T106,window Y=520 Zcenter=829,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T107,C/T105,window Y=30 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T107,C/T105,window Y=30 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T107,C/T106,window Y=520 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T107,C/T106,window Y=520 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T118,C/T119,window Y=30 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T118,C/T119,window Y=30 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T118,C/T120,window Y=520 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T118,C/T120,window Y=520 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T121,C/T119,window Y=30 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T121,C/T119,window Y=30 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T121,C/T120,window Y=520 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T121,C/T120,window Y=520 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T132,C/T133,window Y=30 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T132,C/T133,window Y=30 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T132,C/T134,window Y=520 Zcenter=401,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T132,C/T134,window Y=520 Zcenter=429,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T135,C/T133,window Y=30 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T135,C/T133,window Y=30 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T135,C/T134,window Y=520 Zcenter=1601,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+rung,C/T135,C/T134,window Y=520 Zcenter=1629,10.4,2.4,0.2,0.2,0.6,corner relief radius 0.35; feed along Y
+T insert,A/insert_T038_T050,A/T038,window X=1700,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T038_T050,A/T038,window X=1730,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T038_T048,A/T038,window X=1700,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T038_T048,A/T038,window X=1730,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T038_T046,A/T038,window X=1700,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T038_T046,A/T038,window X=1730,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T038_T044,A/T038,window X=1700,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T038_T044,A/T038,window X=1730,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T039_T051,A/T039,window X=1700,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T039_T051,A/T039,window X=1730,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T039_T049,A/T039,window X=1700,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T039_T049,A/T039,window X=1730,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T039_T047,A/T039,window X=1700,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T039_T047,A/T039,window X=1730,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T039_T045,A/T039,window X=1700,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,A/insert_T039_T045,A/T039,window X=1730,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,B/insert_T088_T098,B/T088,window X=2975,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,B/insert_T088_T098,B/T088,window X=3005,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,B/insert_T088_T096,B/T088,window X=2975,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,B/insert_T088_T096,B/T088,window X=3005,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,B/insert_T088_T094,B/T088,window X=2975,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,B/insert_T088_T094,B/T088,window X=3005,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,B/insert_T089_T099,B/T089,window X=2975,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,B/insert_T089_T099,B/T089,window X=3005,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,B/insert_T089_T097,B/T089,window X=2975,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,B/insert_T089_T097,B/T089,window X=3005,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,B/insert_T089_T095,B/T089,window X=2975,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"
+T insert,B/insert_T089_T095,B/T089,window X=3005,20.4,20.2,0.2,0,0,"bottom stop, projection and bores preserved"

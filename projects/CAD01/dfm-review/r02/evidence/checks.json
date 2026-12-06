@@ -1,0 +1,50 @@
+{
+  "status": "REVIEW",
+  "source_sha256": "59c4c5af93d76fc166048016bf82844db2c98e6a8dedea121d772f0e1b8081bd",
+  "step_roundtrip": "PASS",
+  "solids": 420,
+  "modified_bodies": 248,
+  "new_collisions": 0,
+  "protected_M2": [
+    "A/SupportShelf00_front_center",
+    "A/SupportShelf00_rear_center",
+    "A/SupportShelf14_front_center",
+    "A/SupportShelf14_rear_center",
+    "A/SupportShelf19_front_center",
+    "A/SupportShelf19_rear_center",
+    "A/SupportShelf29_front_center",
+    "A/SupportShelf29_rear_center",
+    "A/SupportShelf37_front_center",
+    "A/SupportShelf37_rear_center"
+  ],
+  "section_dimensions_mm": {
+    "A": [
+      1850.0,
+      550.0,
+      2030.0
+    ],
+    "B": [
+      1395.0,
+      550.0,
+      2030.0
+    ],
+    "C": [
+      1700.0,
+      550.0,
+      2030.0
+    ]
+  },
+  "interfaces": 254,
+  "ear_changes": 130,
+  "transverse_joints": 24,
+  "middle_insert_joints": 14,
+  "dae": {
+    "check": "PASS XML hierarchy, part geometry references, indices and world bounds",
+    "model_units": "millimeter",
+    "Z_up": true,
+    "parts": 420,
+    "groups": 6,
+    "triangles": 342608,
+    "SketchUp_GUI_import": "not tested"
+  }
+}

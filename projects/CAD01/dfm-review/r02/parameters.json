@@ -1,0 +1,8 @@
+{
+  "base_sha256": "59c4c5af93d76fc166048016bf82844db2c98e6a8dedea121d772f0e1b8081bd",
+  "uncut_receiver_sha256": "05fbb4b02bd07e466f1f211dae0e6cbc26f0dc57f5e39cd1c5507e54dbb54a8a",
+  "lateral_clearance_mm": 0.2,
+  "ear_visible_corner_radius_mm_review": 3,
+  "tenon_tip_radius_mm_review": 0.6,
+  "socket_corner_relief_radius_mm_review": 0.35
+}
