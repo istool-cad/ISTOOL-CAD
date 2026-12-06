@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "node": "cabinet_retention",
+  "project": "SE11",
+  "status": "REVIEW",
+  "source_step_sha256": "65880e2ff48a4450e7a68756c8e98838442fd0ad81df3965f3584c986b116046",
+  "units": "mm",
+  "coordinate_system": "XY from front-left of cabinet floor, +Z up",
+  "board": {
+    "source_id": "Panels/CAB_FLOOR",
+    "size_mm": [
+      946.0,
+      278.0,
+      18.0
+    ],
+    "through_holes_xy_diameter_mm": [
+      [
+        28.0,
+        139.0,
+        4.5
+      ],
+      [
+        918.0,
+        139.0,
+        4.5
+      ]
+    ]
+  },
+  "assembly_axes_xy_mm": [
+    [
+      55.0,
+      184.0
+    ],
+    [
+      945.0,
+      184.0
+    ]
+  ],
+  "parameters": {
+    "lug_width": 30,
+    "lug_length": 30,
+    "lug_thickness": 3,
+    "lug_axis_from_edge": 16,
+    "clearance_diameter": 4.5,
+    "screw_diameter": 4,
+    "screw_length": 25,
+    "head_diameter": 8,
+    "head_height": 3,
+    "driver_diameter": 14,
+    "driver_length": 60
+  },
+  "checked": "two actual STEP bores, DXF units, contour and circles",
+  "native_bazis_import": "not tested",
+  "manufacturing": "requires native import acceptance, fixing and load qualification"
+}
