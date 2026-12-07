@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "units": "mm",
+  "coordinate_system": "part_local_xy",
+  "parts": [
+    {
+      "id": "TEST-FLOOR",
+      "size_mm": [300, 180, 18],
+      "edges": [
+        {"side": "X_MIN", "material": "TEST-ABS", "thickness_mm": 1, "length_mm": 180},
+        {"side": "Y_MIN", "material": "TEST-ABS", "thickness_mm": 1, "length_mm": 300}
+      ],
+      "holes": [
+        {"face": "TOP", "kind": "THROUGH", "x_mm": 30, "y_mm": 45, "diameter_mm": 5, "depth_mm": 18},
+        {"face": "BOTTOM", "kind": "BLIND", "x_mm": 270, "y_mm": 135, "diameter_mm": 8, "depth_mm": 8}
+      ]
+    },
+    {
+      "id": "TEST-SIDE",
+      "size_mm": [180, 240, 16],
+      "edges": [{"side": "X_MAX", "material": "TEST-ABS", "thickness_mm": 1, "length_mm": 240}],
+      "holes": [{"face": "TOP", "kind": "BLIND", "x_mm": 30, "y_mm": 120, "diameter_mm": 6, "depth_mm": 10}]
+    }
+  ]
+}
