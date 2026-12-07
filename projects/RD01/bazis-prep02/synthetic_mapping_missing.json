@@ -1,0 +1,15 @@
+{
+  "mapping_version": 1,
+  "tree": [
+    {"id": "T01", "parent_id": null, "part_id": null},
+    {"id": "T02", "part_id": "TEST-FLOOR"}
+  ],
+  "materials": [
+    {"part_id": "TEST-FLOOR"},
+    {"part_id": "TEST-SIDE", "material_code": "TEST-BOARD-16"}
+  ],
+  "decor": [
+    {"part_id": "TEST-FLOOR", "direction": "X"},
+    {"part_id": "TEST-SIDE"}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "mapping_version": 1,
+  "geometry_contract_version": 1,
+  "native_bazis_binding": "UNVERIFIED",
+  "fields": {
+    "tree": {
+      "record_required": ["id", "parent_id", "part_id"],
+      "meaning": "Stable assembly or occurrence ID, parent ID or null, accepted geometry part ID or null for assembly",
+      "compare_to_source": "Root, parent-child paths and instance counts per part; repeated instances retain distinct occurrence IDs"
+    },
+    "materials": {
+      "record_required": ["part_id", "material_code"],
+      "meaning": "One actual catalog material code per geometry part",
+      "compare_to_source": "Exact source catalog ID and geometry thickness, not display name"
+    },
+    "decor": {
+      "record_required": ["part_id", "direction"],
+      "meaning": "X, Y or explicit NONE in part-local axes",
+      "compare_to_source": "Compare local axes with a visible directional sample including a rotated occurrence; no default from assembly axes"
+    },
+    "fasteners": {
+      "record_required": ["assembly_id", "article", "quantity"],
+      "meaning": "Positive integral count by assembly and exact article; explicit empty array when verified no fasteners",
+      "compare_to_source": "Counts by article and assembly compared to the source specification; hole count is not fastener quantity"
+    }
+  }
+}
