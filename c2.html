@@ -1,0 +1,335 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Впуск Citroën C2 · ISTOOL</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#edf0f2;color:#18242c;font:16px system-ui}main{max-width:1040px;margin:auto;padding:16px}header,.tools,footer{display:flex;align-items:center;justify-content:space-between;gap:8px}header{border-bottom:1px solid #c4cbd0;padding-bottom:12px}strong{letter-spacing:.13em;font-weight:900}h1{font-size:clamp(24px,4vw,36px);margin:18px 0 0;letter-spacing:-.04em}p{margin:6px 0 10px;color:#465867}button{background:white;border:0;border-radius:11px;font:600 15px system-ui;min-height:44px;padding:8px 14px;color:inherit;cursor:pointer}button[aria-pressed=true]{background:#183c43;color:white}canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}#stage{height:clamp(300px,54svh,650px);position:relative;background:radial-gradient(ellipse,#fff,#edf0f2 72%)}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0}.tools{justify-content:center}.tools button{min-width:44px}footer{font-size:14px;color:#53636b;margin:14px 0}#note{line-height:1.45}#link{width:100%;padding:12px} @media(max-width:620px){nav{grid-template-columns:1fr 1fr}#stage{height:clamp(290px,44svh,510px)}main{padding:12px}button{font-size:14px}}@media(orientation:landscape) and (max-height:520px){header,h1,#hint,footer{display:none}#stage{height:70svh}nav{grid-template-columns:repeat(4,1fr)}main{padding:4px}}</style>
+<main><header><strong>ISTOOL</strong><button id="share">Поделиться</button></header><input hidden id="link" readonly><h1>Впуск Citroën C2</h1><p id="hint">Вращай пальцем, увеличивай двумя.</p><div id="stage"><canvas id="view" aria-label="Вращаемая 3D-модель впуска"></canvas></div>
+<div class="tools"><button id="minus" aria-label="Уменьшить">−</button><button id="reset">Сбросить вид</button><button id="plus" aria-label="Увеличить">+</button></div>
+<nav><button>В сборе</button><button>Без крышки</button><button>Разборка</button><button>Фильтр и фланец</button></nav>
+<p id="note"></p><footer>Примерочная модель 03　·　1.6 / 109 л.с.</footer></main>
+<script>
+function geometry({w,h,angle}){
+ const tilt=Math.tan(angle*Math.PI/180),C=126,pi=Math.PI
+ const sets=Array.from({length:10},()=>[]), mounts=[],screws=[],studs=[]
+ const smooth=u=>u<=0?0:u>=1?1:u*u*(3-2*u)
+ function add(k,f){sets[k].push(f)}
+ function quad(k,a,b,c,d){add(k,[a,b,c]);add(k,[a,c,d])}
+ function connect(k,A,B,loop=true){
+  for(let i=0;i<A.length-(loop?0:1);i++){
+   let j=(i+1)%A.length
+   quad(k,A[i],A[j],B[j],B[i])
+  }
+ }
+ function circle(x,y,z,r,n=48){return Array.from({length:n},(_,i)=>[x+r*Math.cos(i*2*pi/n),y+r*Math.sin(i*2*pi/n),z])}
+ function ring(k,x,y,z,r,R,len,n=48){
+  let a=circle(x,y,z,R,n),b=circle(x,y,z+len,R,n),c=circle(x,y,z+len,r,n),d=circle(x,y,z,r,n)
+  connect(k,a,b);connect(k,b,c);connect(k,c,d);connect(k,d,a)
+ }
+ function pin(k,x,y,z,r,len,n=32){
+  let a=circle(x,y,z,r,n),b=circle(x,y,z+len,r,n)
+  connect(k,a,b)
+  for(let j=0;j<n;j++){let i=(j+1)%n;add(k,[[x,y,z],a[i],a[j]]);add(k,[[x,y,z+len],b[j],b[i]])}
+ }
+ // Fill a quadrilateral around a circular through-hole without changing its boundary.
+ function hole(k,A,B,x,y,r){
+  let top=[],bottom=[]
+  for(let i=0;i<4;i++){
+   let j=(i+1)%4
+   const a=Math.atan2(A[i][1]-y,A[i][0]-x),b=Math.atan2(A[j][1]-y,A[j][0]-x)
+   let span=(b-a+2*pi)%(2*pi)
+   if(span>=pi)throw Error('hole centre outside cell')
+   for(let m=0;m<10;m++){
+    let t=a+span*m/10
+    const u=x+r*Math.cos(t),v=y+r*Math.sin(t)
+    top.push([u,v,A[0][2]]);bottom.push([u,v,B[0][2]])
+   }
+  }
+  for(let i=0;i<40;i++){
+   let j=(i+1)%40,a=Math.floor(i/10),b=(a+1)%4
+   if(i%10===5){add(k,[A[a],A[b],top[i]]);add(k,[B[b],B[a],bottom[i]])}
+   let v=i%10<5?a:b
+   add(k,[A[v],top[j],top[i]]);add(k,[B[v],bottom[i],bottom[j]])
+  }
+  connect(k,top,bottom)
+ }
+ const ys=[0,20,29,34,...Array.from({length:55},(_,i)=>36+i*2),148,168,184,204,224,244,264,284,304,320]
+ function row(y,side,inside){
+  let lift=smooth((y-20)/122),wing=1-(1-smooth((y-24)/136))**2
+  let L=-w/2+(w/2+C-92)*wing,R=w/2+(C+92-w/2)*smooth((y-18)/130)
+  const t=inside?2:0
+  let a=(R-L)/2-t,c=(L+R)/2
+  const skew=x=>y+x*tilt*(1-smooth((y-28)/154))
+  const wall=inside?0:3,seam=side*.75
+  const shell=[]
+  for(let i=0;i<=72;i++){
+   let q=-Math.cos(i*pi/72),X=Math.sign(q)*Math.abs(q)**.60,x=c+a*X
+   let z=i===0||i===72?0:Math.sin(i*pi/72)**.49
+   let edge=2*Math.exp(-((y/6)**2))
+   let crown=side>0?4*Math.exp(-(((Math.abs(X)-.78)/.09)**2))*lift*(1-smooth((y-249)/71)):0
+   let H=(h*(side>0?.65:.35)+edge)*(1-lift)+lift*76+crown
+   shell.push([x,skew(x),seam+side*(wall+(H-wall-t)*z)])
+  }
+  function rim(x){return [x,skew(x),seam+side*wall]}
+  shell.unshift(rim(L-24));shell.push(rim(R+24))
+  if(side===-1){
+   const tab=30*(1-smooth((y-20)/14))
+   shell.unshift(rim(L-27-tab));shell.push(rim(R+27+tab+30*smooth((y-244)/20)*(1-smooth((y-304)/16))))
+  }
+  return shell
+ }
+ for(let k=0;k<2;k++){
+  let side=k?-1:1,A=ys.map(y=>row(y,side,false)),B=ys.map(y=>row(y,side,true)),n=A[0].length-1
+  for(let j=0;j<ys.length-1;j++){
+   for(let i=0;i<n;i++){
+    let a=[A[j][i],A[j][i+1],A[j+1][i+1],A[j+1][i]],b=[B[j][i],B[j][i+1],B[j+1][i+1],B[j+1][i]]
+    let left=i===k,right=i===n-1-k,y=ys[j]
+    let lid=(left||right)&&[0,148,224,284].includes(y)
+    let body=k&&((y===0&&(i===0||i===n-1))||(y===264&&i===n-1))
+    if(lid||body){
+     let x=a.reduce((s,v)=>s+v[0]/4,0),cy=a.reduce((s,v)=>s+v[1]/4,0)
+     hole(k,a,b,x,cy,body?6.25:2.8)
+     if(body)mounts.push([x,cy])
+     else if(!k)screws.push([x,cy])
+    }else{quad(k,...a);quad(k,...b.reverse())}
+   }
+   quad(k,A[j][0],A[j+1][0],B[j+1][0],B[j][0])
+   quad(k,A[j][n],B[j][n],B[j+1][n],A[j+1][n])
+  }
+  connect(k,B[0],A[0],false);connect(k,A.at(-1),B.at(-1),false)
+  if(k)sets[k].forEach(f=>f.reverse())
+ }
+ // Gasket strips occupy only the inner land, leaving the screw row clear.
+ for(let s of [-1,1]){
+  let strips=ys.map(y=>{
+   let r=row(y,1,true),x=r[s<0?1:r.length-2][0]
+   return [3,9].map(v=>[x+v*s,y+(x+v*s)*tilt*(1-smooth((y-28)/154)),.75]).sort((a,b)=>a[0]-b[0])
+  })
+  let lo=strips.map(r=>r.map(([x,y])=>[x,y,-.75]))
+  for(let i=1;i<ys.length;i++){
+   let a=strips[i-1],b=strips[i],c=lo[i-1],d=lo[i]
+   quad(9,a[0],a[1],b[1],b[0]);quad(9,c[1],c[0],d[0],d[1])
+   quad(9,a[0],b[0],d[0],c[0]);quad(9,b[1],a[1],c[1],d[1])
+  }
+  connect(9,lo[0],strips[0],false);connect(9,strips.at(-1),lo.at(-1),false)
+ }
+ // Parts 2–5 and 7 are built around local Z and rotated onto the longitudinal axis.
+ function plate(k,z,len,round){
+  let outer=[],inner=[],n=48
+  for(let i=0;i<n;i++){
+   let a=(i-.5)*2*pi/n,x=Math.cos(a),y=Math.sin(a)
+   let r=round?61:1/Math.pow((x/94)**4+(y/79)**4,.25)
+   outer.push([r*x,r*y,z+len]);inner.push([35.4*x,35.4*y,z+len])
+  }
+  const low=v=>[v[0],v[1],z]
+  for(let i=0;i<n;i++){
+   let j=(i+1)%n,a=[outer[i],outer[j],inner[j],inner[i]],b=a.map(low)
+   if(i%12===6){
+    let x=49*Math.cos(i*2*pi/n),y=49*Math.sin(i*2*pi/n)
+    hole(k,a,b,x,y,2.75);if(k===2)studs.push([x,y])
+   }else{quad(k,...a);quad(k,...b.reverse())}
+  }
+  connect(k,outer.map(low),outer);connect(k,inner,inner.map(low))
+ }
+ plate(2,320,5,false);plate(3,325,5,true)
+ function profile(k,x,y,list,n=64){
+  const loops=list.map(([r,z])=>circle(x,y,z,r,n))
+  loops.forEach((r,i)=>connect(k,r,loops[(i+1)%loops.length]))
+ }
+ profile(3,0,0,[[35,290],[35,315],[42,315],[42,320],[35,320],[35,366],[36.2,366],[36.2,369],[35,369],[35,371],[33,371],[33,290]],96)
+ let pleats=(z,r)=>circle(0,0,z,1,144).map(([x,y,z],i)=>[x*(r-(i%2)*3.4),y*(r-(i%2)*3.4),z])
+ const at=(z,r)=>circle(0,0,z,r,144)
+ let loops=[at(176,44.5),at(183,44.5),pleats(184,44.2),pleats(282,56.8),at(283,57),at(290,57),at(290,40),at(315,40),at(315,35),at(283,35),at(283,49),at(183,37)]
+ for(let i=0;i<loops.length-1;i++)connect(4,loops[i],loops[i+1])
+ for(let i=0;i<144;i++){
+  let j=(i+1)%144
+  add(4,[[0,0,176],loops[0][j],loops[0][i]])
+  add(4,[[0,0,183],loops.at(-1)[i],loops.at(-1)[j]])
+ }
+ ring(5,0,0,297,40,41.6,12,80)
+ for(let [x,y] of studs){pin(7,x,y,315,2.5,15);pin(7,x,y,330,5,4,6);ring(7,x,y,316,2.65,5,4,6)}
+ for(let [x,y] of screws){pin(6,x,y,-9,2.5,13.5);pin(6,x,y,4.5,5,4,12);ring(6,x,y,3.75,2.7,6.5,.75);ring(6,x,y,-8,2.7,5,4.25,6)}
+ for(let [x,y] of mounts){
+  profile(8,x,y,[[10,-8.75],[10,-3.75],[6.1,-3.75],[6.1,-.75],[10,-.75],[10,3.25],[4.6,3.25],[4.6,-8.75]])
+  ring(8,x,y,-8.75,3.25,4.5,12)
+ }
+ for(let k of [2,3,4,5,7]){
+  const verts=new Set(sets[k].flat())
+  for(let v of verts){let [x,y,z]=v;v[0]=x+C;v[1]=z;v[2]=-y}
+ }
+ return {sets,mounts,screws}
+}
+function normal([a,b,c]){
+ const [x,y,z]=b.map((v,i)=>v-a[i]),[u,v,w]=c.map((v,i)=>v-a[i])
+ return [y*w-z*v,z*u-x*w,x*v-y*u]
+}
+
+function prepare(mesh){
+ const normals=new Map()
+ for(const f of mesh){
+  const n=normal(f),len=Math.hypot(...n)
+  for(let v of f){
+   if(!normals.has(v))normals.set(v,[0,0,0])
+   let acc=normals.get(v)
+   for(let k=0;k<3;k++)acc[k]+=n[k]/len
+  }
+ }
+ for(let [v,n] of normals){let len=Math.hypot(...n);v.n=n.map(a=>a/len)}
+}
+function draw(model,W,H,mode,yaw,angle,white=false){
+ let pixels=new Uint8ClampedArray(W*H*4),depth=new Float32Array(W*H).fill(1e9)
+ const cos=Math.cos(yaw),sin=Math.sin(yaw),ca=Math.cos(angle),sa=Math.sin(angle)
+ const rotate=([x,y,z])=>[x*cos-y*sin,-(x*sin+y*cos)*sa-z*ca,(x*sin+y*cos)*ca-z*sa]
+ let minX=Infinity,minY=Infinity,maxX=-Infinity,maxY=-Infinity
+ const meshes=[[0,1,2,3,4,5,6,7,8,9],[1,2,3,4,5,7,8,9],[0,1,2,3,4,5,6,7,8,9],[2,3,4,5,7],[1,2,3,7,8,9],[0],[0,1,2,3,4,5,6,7,8,9]][mode]
+ for(let k of meshes){
+  let verts=new Set(model.sets[k].flat())
+  for(let v of verts){
+   let [x,y,z]=rotate([v[0],v[1]+(mode===2&&[4,5].includes(k)?-36:0)+(mode===3?({4:-85,5:-40,3:42,7:70}[k]||0):0),v[2]+(mode===2?([285,0,0,0,130,130,315,0,0,8][k]):0)])
+   v.proj=[x,y,z,...rotate(v.n),...v]
+   minX=Math.min(minX,x);maxX=Math.max(maxX,x);minY=Math.min(minY,y);maxY=Math.max(maxY,y)
+  }
+ }
+ const scale=.89*Math.min(W/(maxX-minX),H/(maxY-minY))
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+  let i=(y*W+x)*4
+  let sh=Math.exp(-((x/W-.5)**2*15+(y/H-.77)**2*135))
+  let value=241-12*y/H-45*sh
+  pixels[i]=value-4;pixels[i+1]=value;pixels[i+2]=value+2;pixels[i+3]=255
+ }
+ for(let k of meshes){
+  for(let v of new Set(model.sets[k].flat())){
+   let a=v.proj
+   a[0]=W/2+scale*(a[0]-(minX+maxX)/2)
+   a[1]=H/2+scale*(a[1]-(minY+maxY)/2)
+  }
+  for(let f of model.sets[k]){
+   const a=f[0].proj,b=f[1].proj,c=f[2].proj
+   let dx=b[0]-a[0],dy=b[1]-a[1],ex=c[0]-a[0],ey=c[1]-a[1],det=dx*ey-dy*ex
+   if(det>=-1e-8)continue
+   const xmin=Math.ceil(Math.min(a[0],b[0],c[0])),xmax=Math.max(a[0],b[0],c[0])
+   const ymin=Math.ceil(Math.min(a[1],b[1],c[1])),ymax=Math.max(a[1],b[1],c[1])
+   for(let y=ymin;y<=ymax;y++)for(let x=xmin;x<=xmax;x++){
+    let u=((x-a[0])*ey-(y-a[1])*ex)/det,v=((y-a[1])*dx-(x-a[0])*dy)/det,w=1-u-v
+    if(Math.min(u,v,w)<-1e-6)continue
+    const get=i=>a[i]*w+b[i]*u+c[i]*v
+    let z=get(2),id=y*W+x
+    if(z>=depth[id])continue
+    depth[id]=z
+    let nx=get(3),ny=get(4),nz=get(5),len=Math.hypot(nx,ny,nz)||1
+    nx/=len;ny/=len;nz/=len
+    let X=get(6),Y=get(7),Z=get(8)
+    let s=(X*.83+Y*.56+Z*.48)/2.1,t=(Y*.83-X*.56+Z*.35)/2.1
+    let ix=Math.floor(s),iy=Math.floor(t)
+    let twill=((ix-iy+4000)%4)<2
+    let wave=Math.sin(Math.PI*(twill?s-ix:t-iy))
+    let diffuse=Math.max(0,-.42*nx-.79*ny-.44*nz)
+    const glow=a=>Math.exp(-a*a)
+    let spec=glow((ny+.64+nx*.17)*25)*.87+glow((nx-.44)*32)*.6+glow((ny+.88)*12)*.24
+    let outer=k===0?Z>0:Z<0
+    let carbon=(twill?1:.68)*(.65+.35*wave)
+    let base=white?138+86*diffuse:14+carbon*(26+52*diffuse)
+    let level=base+spec*(white?38:128)+24*(1-Math.abs(nz))**3
+    if((k===0&&ny*ca+nz*sa>0)||(k===1&&ny*ca+nz*sa<0))level*=.24+.36*Math.abs(nx)
+    if(k>=2){
+      const baseColor=[[0],[0],[56,73,82],[147,164,173],[190,43,32],[220,220,213],[216,160,62],[216,160,62],[40,123,130],[38,55,51]][k]
+      let intensity=.52+.54*diffuse+.32*spec+.14*Math.abs(nx)
+      if(k===4 && (Y<=183||Y>=283))intensity*=.55
+      for(let m=0;m<3;m++)pixels[id*4+m]=baseColor[m]*intensity+spec*21
+      continue
+    }
+    pixels[id*4]=level*.944;pixels[id*4+1]=level;pixels[id*4+2]=level*1.045
+   }
+  }
+ }
+ return pixels
+}
+
+const $=id=>document.getElementById(id)
+let canvas=$('view'),mode=0,yaw,angle,zoom,frame
+const model=geometry({w:460,h:48,angle:11})
+model.sets.forEach(prepare)
+let gl=canvas.getContext('webgl',{antialias:true,alpha:true})
+const parts=[[0,1,2,3,4,5,6,7,8,9],[1,2,3,4,5,7,8,9],[0,1,2,3,4,5,6,7,8,9],[2,3,4,5,7]]
+const mesh=model.sets.map(m=>{
+ const vertices=new Float32Array(m.length*18)
+ let n=0
+ for(const f of m)for(const v of f){vertices.set(v,n);vertices.set(v.n,n+3);n+=6}
+ return {vertices}
+})
+let program
+function setup(){
+ program=gl.createProgram()
+ function compile(type,src){
+  let s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s)
+  if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s))
+  gl.attachShader(program,s)
+ }
+ compile(gl.VERTEX_SHADER,`attribute vec3 pos,nor; uniform vec3 delta,origin,scale; uniform mat3 rot; varying vec3 normal,local;
+ void main(){local=pos;normal=rot*nor;gl_Position=vec4((rot*(pos+delta)-origin)*scale,1.);}`)
+ compile(gl.FRAGMENT_SHADER,`precision highp float; varying vec3 normal,local; uniform vec3 color; uniform float part;
+ void main(){vec3 n=normalize(normal);float li=max(0.,dot(n,vec3(-.42,.79,-.44)));float spec=.68*exp(-pow(abs((n.y-.64-n.x*.17)*24.),2.))+.38*exp(-pow(abs((n.x-.44)*28.),2.)); vec3 c=color*(.50+.60*li);
+ if(part<1.5){vec2 uv=vec2(dot(local,vec3(.83,.56,.48)),dot(local,vec3(-.56,.83,.35)))/2.3;float a=step(2.,mod(floor(uv.x)-floor(uv.y),4.));float weave=.7+.3*sin(3.14159*fract(mix(uv.x,uv.y,a)));c=vec3(.90,.97,1.)*(.06+(.11+.21*li)*weave*(.72+.28*a));if((part<.5&&local.z>0.&&n.z>0.)||(part>.5&&local.z<0.&&n.z>0.))c*=.46;}
+ gl_FragColor=vec4(c+vec3(spec*.53),1.);}`)
+ gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error()
+ gl.useProgram(program);gl.enable(gl.DEPTH_TEST)
+ for(const m of mesh){m.buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,m.buf);gl.bufferData(gl.ARRAY_BUFFER,m.vertices,gl.STATIC_DRAW)}
+}
+if(gl)try{setup()}catch(e){let copy=canvas.cloneNode();canvas.replaceWith(copy);canvas=copy;gl=null}
+function paint(){
+ frame=null
+ const W=canvas.width,H=canvas.height
+ if(!gl){canvas.getContext('2d').putImageData(new ImageData(draw(model,W,H,mode,yaw,angle),W,H),0,0);canvas.style.transform='scale('+zoom+')';return}
+ const c=Math.cos(yaw),s=Math.sin(yaw),a=Math.sin(angle),b=Math.cos(angle)
+ const rot=[c,s*a,s*b,-s,c*a,c*b,0,b,-a]
+ const loc=id=>gl.getUniformLocation(program,id)
+ gl.viewport(0,0,W,H);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT)
+ gl.uniformMatrix3fv(loc('rot'),false,rot)
+ let lo=Infinity,hi=-Infinity,down=Infinity,up=-Infinity
+ for(const k of parts[mode]){
+  let m=mesh[k],v=m.vertices
+  const dy=mode===2&&[4,5].includes(k)?-36:mode===3?({4:-85,5:-40,3:42,7:70}[k]||0):0
+  const dz=mode===2?[285,0,0,0,130,130,315,0,0,8][k]:0
+  m.delta=[0,dy,dz]
+  for(let i=0;i<v.length;i+=6){
+   let x=v[i]*c-(v[i+1]+dy)*s,y=(v[i]*s+(v[i+1]+dy)*c)*a+(v[i+2]+dz)*b
+   lo=Math.min(lo,x);hi=Math.max(hi,x);down=Math.min(down,y);up=Math.max(up,y)
+  }
+ }
+ const scale=1.84*zoom*Math.min(W/(hi-lo),H/(up-down))
+ gl.uniform3f(loc('origin'),(lo+hi)/2,(up+down)/2,0)
+ gl.uniform3f(loc('scale'),scale/W,scale/H,1/1000)
+ const colors=[[0],[0],[.22,.31,.36],[.66,.73,.77],[.85,.13,.09],[.86,.86,.84],[.92,.68,.22],[.92,.68,.22],[.08,.56,.56],[.1,.19,.16]]
+ for(const k of parts[mode]){
+  let m=mesh[k];gl.bindBuffer(gl.ARRAY_BUFFER,m.buf)
+  for(const name of ['pos','nor']){const i=gl.getAttribLocation(program,name);gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,3,gl.FLOAT,false,24,name==='pos'?0:12)}
+  gl.uniform3fv(loc('delta'),m.delta);gl.uniform1f(loc('part'),k);gl.uniform3fv(loc('color'),k<2?[0,0,0]:colors[k])
+  gl.drawArrays(gl.TRIANGLES,0,m.vertices.length/6)
+ }
+}
+function schedule(){if(!frame)frame=requestAnimationFrame(paint)}
+const buttons=[...document.querySelectorAll('nav button')]
+function select(i){
+ mode=i;zoom=1;[yaw,angle]=[[.14,.91],[.12,1.12],[-.45,.46],[2.36,.48]][i]
+ buttons.forEach((v,j)=>v.setAttribute('aria-pressed',j===i))
+ $('note').textContent=['Золотистые винты удерживают крышку. Бирюзовым выделены три точки крепления к кузову.','Под крышкой виден сменный фильтр на выходном патрубке.','Крышка снимается вверх. Основание и задняя стенка остаются на машине.','Фильтр надевается до упора и фиксируется хомутом. Фланец крепится четырьмя винтами.'][i]
+ schedule()
+}
+buttons.forEach((v,i)=>v.onclick=()=>select(i))
+function magnify(k){zoom=Math.min(3,Math.max(.55,zoom*k));schedule()}
+$('plus').onclick=()=>magnify(1.25);$('minus').onclick=()=>magnify(.8);$('reset').onclick=()=>select(mode)
+const pointers=new Map()
+function dist(){let [a,b]=pointers.values();return Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)||1}
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,e)}
+canvas.onpointermove=e=>{
+ const prev=pointers.get(e.pointerId);if(!prev)return
+ let before=pointers.size===2?dist():0;pointers.set(e.pointerId,e)
+ if(before){magnify(dist()/before);return}
+ yaw+=(e.clientX-prev.clientX)*.009;angle+=(e.clientY-prev.clientY)*.009;schedule()
+}
+canvas.onlostpointercapture=canvas.onpointercancel=canvas.onpointerup=e=>pointers.delete(e.pointerId)
+canvas.onwheel=e=>{e.preventDefault();magnify(Math.exp(-e.deltaY*.001))}
+$('share').onclick=async()=>{
+ try{if(navigator.share){await navigator.share({title:document.title,url:location.href});return}
+ await navigator.clipboard.writeText(location.href);$('share').textContent='Скопировано'
+ }catch(e){if(e.name!=='AbortError'){$('link').hidden=false;$('link').value=location.href;$('link').select()}}
+}
+function resize(){const d=gl?Math.min(devicePixelRatio,2):1;canvas.width=Math.round($('stage').clientWidth*d);canvas.height=Math.round($('stage').clientHeight*d);schedule()}
+$('stage').style.overflow='hidden';window.addEventListener('resize',resize);resize();select(0)
+</script></html>
